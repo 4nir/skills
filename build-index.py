@@ -71,6 +71,10 @@ PICK = """| I am about to | Start with |
 | Generate images or video | `integrations/black-forest-labs-skills`, `integrations/dojocodinglabs-remotion-superpowers` |
 | Transcribe or clean up audio | `integrations/kajisho5-transcription-skill`, `integrations/ai-coustics-skills` |
 | Take an app live | `release-ci/mikehasa-golive-skill` |
+| Build on Cloudflare | `devops/cloudflare-skills` |
+| Work a CTF or do OSINT recon | `security/ljagiello-ctf-skills`, `security/elementalsouls-claude-osint` |
+| Analyse a stock or portfolio | `data-ml/himself65-finance-skills`, `data-ml/alphagbm-skills` |
+| Apply book-grade engineering rules | `general/ciembor-agent-rules-books` |
 | Work on Terraform or infrastructure as code | `devops/terramate-io-agent-skills`, https://github.com/antonbabenko/terraform-skill |
 | Work on a server or cluster | `devops/chaterm-terminal-skills`, `devops/selvarajmurugesan90-ops-engineering-skills` |
 | Estimate what a cloud design will cost | https://github.com/OptimNow/cloud-finops-skills |
