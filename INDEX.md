@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 268 entries: 211 copied into this repo, 57 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 288 entries: 229 copied into this repo, 59 linked.
 
-- 211 repos are copied into this repo, each with its own LICENSE file. 70 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 57 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 229 repos are copied into this repo, each with its own LICENSE file. 72 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 59 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -12,6 +12,12 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | I am about to | Start with |
 | --- | --- |
 | Start an app or a feature from nothing | `general/obra-superpowers` (brainstorm, plan, execute), `general/addyosmani-agent-skills` |
+| Work on Android platform features | `android/android-skills` |
+| Build on Google Cloud or Gemini | `general/google-skills` |
+| Manage context in a long session | `general/parcadei-continuous-claude-v3` |
+| Validate a product idea | `general/jakeschincariol-founder-skill` |
+| Do SEO, GEO or ads work | `web/nowork-studio-notfair-plugin` |
+| Automate a mobile app | `mcp/mobile-next-mobile-mcp` |
 | Build an Android screen in Compose | `android/chrisbanes-skills`, `android/krutikjain-android-agent-skills` |
 | Fix a Compose screen that feels slow | `android/skydoves-compose-performance-skills`, `android/hamen-compose_skill` |
 | Set up Android architecture, DI, Gradle | `android/new-silvermoon-awesome-android-agent-skills`, `android/josephsanjaya-skills` |
@@ -132,6 +138,14 @@ Some packs keep their skills one level down (`skills/<name>/SKILL.md`, `.github/
 | `general/jakeschincariol-replica-skill` | https://github.com/Jakeschincariol/replica-skill | 11 skills that clone an app: recon, architecture, design, brand, backend, build, deploy, diff, launch. | MIT | 66 KB | You are rebuilding an app from the outside. |
 | `general/backnotprop-pstack` | https://github.com/backnotprop/pstack | 63 skills and principles for rigorous engineering across Claude, Codex, pi and Antigravity: blast radius, verification, formal verification, benchmarks. | MIT | 4 MB | Engineering rigour across more than one harness. |
 | `general/phuryn-pm-skills` | https://github.com/phuryn/pm-skills | 72 product management skills: discovery, OKRs, experiments, Ansoff matrix, feature request analysis, A/B analysis, business model. | MIT | 23 MB | Product decisions rather than code. |
+| `general/google-skills` | https://github.com/google/skills | 241 skills for Google products: the Gemini and Vertex agent platform (deploy, evals, registry, inference, migration), Firebase, Workspace, Android, Cloud. | Apache-2.0 | 9 MB | Building on Google Cloud, Gemini or Workspace. |
+| `general/obsidianmd-obsidian-skills` | https://github.com/obsidianmd/obsidian-skills | Seven official Obsidian skills: Markdown, Bases, JSON Canvas, CLI, headless and defuddle. | MIT | 196 KB | Working with an Obsidian vault. |
+| `general/tw93-waza` | https://github.com/tw93/Waza | 16 engineering habit skills: read, think, write, check, health, hunt, learn, ui. | MIT | 6 MB | You want habits rather than stack knowledge. |
+| `general/parcadei-continuous-claude-v3` | https://github.com/parcadei/Continuous-Claude-v3 | 160 skills and hooks for context management: ledgers, handoffs, agent context isolation, orchestration, MCP execution without context bloat. | MIT | 4 MB | Long sessions where context runs out. |
+| `general/davepoon-buildwithclaude` | https://github.com/davepoon/buildwithclaude | 479 skills, agents, commands, hooks and plugins collected in one hub. | MIT | 19 MB | Browsing a large hub of ready components. |
+| `general/appllama-appllama-skills` | https://github.com/Appllama/appllama-skills | Two skills that turn top-grossing app patterns into native-quality mobile design. | MIT | 118 KB | Designing an app that has to feel premium. |
+| `general/jakeschincariol-founder-skill` | https://github.com/Jakeschincariol/founder-skill | 11 skills that test a business before launch: board, CFO, competitors, consumer, offer, plan, marketing, ops, launch, brand. | MIT | 51 KB | Validating a product idea. |
+| `general/wondelai-skills` | https://github.com/wondelai/skills | 199 skills drawn from business and engineering books: the 37signals way, blue ocean, clean architecture, continuous discovery, conversion optimisation. | MIT | 3 MB | Frameworks for product and business decisions. |
 
 Linked only:
 
@@ -152,6 +166,7 @@ Linked only:
 | https://github.com/simota/agent-skills | 90 specialist agents plus extensions for Claude Code, Codex CLI and Antigravity: architect, builder, breach, canon and more. | MIT | 83 MB | Breadth of specialist roles. | 83 MB. |
 | https://github.com/uxuiprinciples/agent-skills | Five UX skills: interface auditor, UX-smell flow checker, AI interface reviewer, UX/UI evaluator, vibe-coding advisor. | None | 36 KB | A UX review without a designer. | No licence file. |
 | https://github.com/ConardLi/garden-skills | Seven skills for web design engineering, article writing, figure studio, image generation, knowledge retrieval, motion showreels and web video presentations. | MIT | 80 MB | Design and content production skills. | 80 MB. |
+| https://github.com/rebelytics/one-skill-to-rule-them-all | One meta-skill that improves other skills from corrections and judgement calls, including itself. | CC-BY-4.0 | 6 MB | Your skills keep repeating the same mistakes. | Attribution licence; linked. |
 
 ## Android and Kotlin
 
@@ -172,6 +187,7 @@ Linked only:
 | `android/aks-4125-kmp-glassmorphism-skill` | https://github.com/Aks-4125/kmp-glassmorphism-skill | A glassmorphism design system skill for Compose Multiplatform. | MIT | 2 MB | Giving a KMP app a glass surface style. |
 | `android/haidrrrry-compose-kotlin-agent-skills` | https://github.com/haidrrrry/compose-kotlin-agent-skills | Four Kotlin and Compose skills: architecture with strict MVI, Compose UI, testing, plus a top-level skill. | MIT | 1 MB | A Compose app with strict architecture. |
 | `android/small-snake-android-code-review-skills` | https://github.com/Small-snake/android-code-review-skills | Three diff-first review skills: Android, Compose and coroutines. | MIT | 57 KB | Reviewing an Android diff. |
+| `android/android-skills` | https://github.com/android/skills | 44 official Android skills: adaptive layouts, AGP 9 upgrade, the Android CLI, Automotive, intent and JNI security, permissions, profiler, ANR audit, app functions. | Apache-2.0 | 3 MB | Any Android platform work where you want Google own guidance. |
 
 Linked only:
 
@@ -245,6 +261,8 @@ Linked only:
 | `web/hixuanxuan-browser-automation` | https://github.com/hixuanxuan/browser-automation | Eight browser automation skills for quality verification: Chrome CDP, element screenshots, visual diff and verification, Figma to HTML. | MIT | 7 MB | Checking a web UI visually instead of assuming it renders. |
 | `web/squirrelscan-skills` | https://github.com/squirrelscan/skills | 13 website QA skills from squirrelscan, built on 360+ audit rules: accessibility, performance, SEO, security headers, broken links, agent-experience audit, launch checklist. | MIT | 398 KB | A pre-launch audit of a site. |
 | `web/stareezy-1-frontend-architecture-skill` | https://github.com/stareezy-1/frontend-architecture-skill | Six framework-agnostic frontend skills: architecture, data contracts, Lighthouse, observability, optimistic mutations, SEO. | MIT | 64 KB | Frontend structure decisions for React or React Native. |
+| `web/nowork-studio-notfair-plugin` | https://github.com/nowork-studio/notfair-plugin | 46 SEO, GEO and marketing skills: audits, backlinks, competitor pages, content planning and writing, e-commerce SEO, Google Ads, analytics. | MIT | 22 MB | Marketing a site you own. |
+| `web/jcodesmore-ai-website-cloner-template` | https://github.com/JCodesMore/ai-website-cloner-template | One skill that clones a website with a single command using a coding agent. | MIT | 2 MB | Rebuilding a site look quickly. |
 
 Linked only:
 
@@ -367,6 +385,8 @@ Payments, email, auth, image and video generation, audio and transcription. Thes
 | `integrations/remiconnesson-vercel-passport-skill` | https://github.com/remiconnesson/vercel-passport-skill | One skill for apps behind Vercel Passport: read the verified identity instead of building an auth layer. | MIT | 27 KB | A small app behind Vercel that needs identity. |
 | `integrations/nexscope-ai-ecommerce-skills` | https://github.com/nexscope-ai/eCommerce-Skills | 162 e-commerce skills: product research, pricing, brand protection across Amazon, eBay, Shopify, TikTok and Walmart, supply chain and marketing. | MIT | 9 MB | Selling or analysing a product online. |
 | `integrations/juneyaoo-gpt-image2-ppt-skills` | https://github.com/JuneYaooo/gpt-image2-ppt-skills | One skill that clones any .pptx layout into your own deck with gpt-image-2, plus 10 bundled styles. | Apache-2.0 | 38 MB | A deck that has to match a template. |
+| `integrations/oldcircle-geo-sleuth` | https://github.com/Oldcircle/geo-sleuth | One skill that finds where a photo was taken: OpenStreetMap geometry, elevation skylines, satellite imagery. | MIT | 18 MB | Geolocating an image. |
+| `integrations/jakeschincariol-linkedin-agent-skill` | https://github.com/Jakeschincariol/linkedin-agent-skill | 11 skills that run a LinkedIn account: posts from hook formulas, comments, replies, profile audit, DMs, inbox and planning. | MIT | 80 KB | Running LinkedIn content. |
 
 Linked only:
 
@@ -390,6 +410,8 @@ The web design links (impeccable, hallmark, taste-skill) under Web also apply he
 | `design/ar27111994-penpot-mcp` | https://github.com/ar27111994/penpot-mcp | One skill for Penpot, the open-source design tool: design systems, prototypes, tokens, design to code. | MIT | 169 KB | Design work without Figma. |
 | `design/kaankiziltug-logo-design-skill` | https://github.com/kaankiziltug/logo-design-skill | One deep logo design skill: principles, process and SVG output. | MIT | 7 MB | You need a logo, not a moodboard. |
 | `design/agents365-ai-drawio-skill` | https://github.com/Agents365-ai/drawio-skill | Two skills that turn natural language, code, Terraform, Kubernetes, SQL, OpenAPI, AsyncAPI, Protobuf or GraphQL into draw.io diagrams. | MIT | 7 MB | Diagramming an existing system. |
+| `design/ibelick-ui-skills` | https://github.com/ibelick/ui-skills | Design-engineer skills from ibelick: UI craft for people who build interfaces. | MIT | 3 MB | You want design-engineer level UI detail. |
+| `design/oil-oil-oil-ui` | https://github.com/oil-oil/oil-ui | Two skills: explore distinct UI directions and compare them, plus a motion effect skill. | MIT | 6 MB | Choosing a visual direction before building. |
 
 ## Testing and QA
 
@@ -429,6 +451,7 @@ Linked only:
 | `release-ci/mikehasa-golive-skill` | https://github.com/mikehasa/golive-skill | One skill that takes an app from repo to production on accounts the user owns: hosting, database, auth, payments, email, DNS, with approvals and recorded checks. | MIT | 3 MB | Deploying a finished app rather than just building it. |
 | `release-ci/capta1nraj-goshipit` | https://github.com/Capta1nRaj/goshipit | One skill that audits a codebase before every deploy: 210 checks across 15 categories. | Apache-2.0 | 159 KB | A pre-deploy gate. |
 | `release-ci/sudais-khalid-vibe-ship` | https://github.com/sudais-khalid/vibe-ship | One skill that makes any codebase deployable with docker compose: Dockerfile, compose file, environment, run steps. | MIT | 297 KB | Getting a project runnable and shippable. |
+| `release-ci/glitternetwork-pinme` | https://github.com/glitternetwork/pinme | Seven skills for pinme: deploy a frontend in one command, auth, email, LLM, R2 storage, sharing, payments. | MIT | 786 KB | Shipping a static frontend fast. |
 
 Linked only:
 
@@ -479,6 +502,7 @@ Model Context Protocol servers, directories of them, and skill packs built on to
 | `mcp/wong2-awesome-mcp-servers` | https://github.com/wong2/awesome-mcp-servers | Curated list of MCP servers, one line each, grouped by what they connect to. | MIT | 702 KB | Browsing which MCP servers exist for a service you already use. |
 | `mcp/punkpeye-awesome-remote-mcp-servers` | https://github.com/punkpeye/awesome-remote-mcp-servers | Directory of remote MCP servers you connect to without running anything locally. | MIT | 6 MB | You want a hosted MCP server instead of a local one. |
 | `mcp/yctimlin-mcp-excalidraw` | https://github.com/yctimlin/mcp_excalidraw | Excalidraw MCP server plus a skill: create, edit and export diagrams programmatically. | MIT | 4 MB | Drawing architecture or flow diagrams from a prompt. |
+| `mcp/mobile-next-mobile-mcp` | https://github.com/mobile-next/mobile-mcp | Mobile MCP plus a mobile automation skill: drive iOS and Android apps on simulators, emulators and real devices. | Apache-2.0 | 5 MB | Automating a mobile app. |
 
 Linked only:
 
@@ -526,6 +550,12 @@ These packs document offensive techniques. Use them only on systems you own or a
 | `security/milad-ahmd-api-auth-auditor` | https://github.com/milad-ahmd/api-auth-auditor | One skill that maps every API route auth, roles and rate limits, then flags anonymous writes, IDOR and unthrottled logins. | MIT | 43 KB | Auditing an API you own before shipping. |
 | `security/snailsploit-claude-red` | https://github.com/SnailSploit/Claude-Red | 79 offensive security skills: Active Directory, API abuse, AI security, Bluetooth, anti-forensics, exploitation, bug identification. | MIT | 2 MB | Authorized red-team work and study. |
 
+Linked only:
+
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/trailofbits/skills | 100 Trail of Bits security skills: audit prep and context, fuzzing with AFL++ and Atheris, address sanitizer, Burp project parsing, agentic action auditing. | CC-BY-SA-4.0 | 8 MB | Security research and audits. | Share-alike licence; linked. |
+
 ## Game development
 
 | Folder | Source | What it is | Licence | Size | Use when |
@@ -538,6 +568,7 @@ These packs document offensive techniques. Use them only on systems you own or a
 | `gamedev/chongdashu-unreal-5.9-skill` | https://github.com/chongdashu/unreal-5.9-skill | Field lessons for building and shipping a game in Unreal Engine 5.9 with a coding agent. | MIT | 22 MB | Starting an Unreal 5.9 project. |
 | `gamedev/el4cteo-godot-skills` | https://github.com/EL4CTEO/godot-skills | 27 Godot 4.7 skills: 2D and 3D gameplay, rendering, animation, audio, C#, addons, editor tooling, architecture, exact API lookup. | MIT | 395 KB | Building in Godot 4.7. |
 | `gamedev/arjun988-blender-skills` | https://github.com/arjun988/blender-skills | 94 Blender skills plus a director layer: modelling, animation, archviz, asset optimisation, world and style packs. | MIT | 576 KB | Producing 3D assets in Blender. |
+| `gamedev/htdt-godogen` | https://github.com/htdt/godogen | Two skills: asset generation and an engine guide for building games in Godot. | MIT | 637 KB | Generating game assets. |
 
 Linked only:
 

@@ -41,6 +41,12 @@ AREAS = [
 PICK = """| I am about to | Start with |
 | --- | --- |
 | Start an app or a feature from nothing | `general/obra-superpowers` (brainstorm, plan, execute), `general/addyosmani-agent-skills` |
+| Work on Android platform features | `android/android-skills` |
+| Build on Google Cloud or Gemini | `general/google-skills` |
+| Manage context in a long session | `general/parcadei-continuous-claude-v3` |
+| Validate a product idea | `general/jakeschincariol-founder-skill` |
+| Do SEO, GEO or ads work | `web/nowork-studio-notfair-plugin` |
+| Automate a mobile app | `mcp/mobile-next-mobile-mcp` |
 | Build an Android screen in Compose | `android/chrisbanes-skills`, `android/krutikjain-android-agent-skills` |
 | Fix a Compose screen that feels slow | `android/skydoves-compose-performance-skills`, `android/hamen-compose_skill` |
 | Set up Android architecture, DI, Gradle | `android/new-silvermoon-awesome-android-agent-skills`, `android/josephsanjaya-skills` |
