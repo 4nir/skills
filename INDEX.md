@@ -1,12 +1,11 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs) collected from GitHub on Dec 11, 2026, so they can be reused on any build without hunting for links again.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 91 entries: 66 copied into this repo, 25 linked.
 
 - 66 repos are copied into this repo, each with its own LICENSE file. 26 files carry redacted example credentials; see LOCAL-CHANGES.md.
 - 25 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
-- Every entry was checked against the GitHub API on Dec 11, 2026 (repo exists, licence, SKILL.md present). `sources.tsv` pins the exact commit of each copy.
-
-Folder names are `<owner>-<repo>`, lowercased. That is the GitHub repo the copy came from.
+- Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
+- Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
 ## Pick by task
 
@@ -46,204 +45,173 @@ Some packs keep their skills one level down (`skills/<name>/SKILL.md`, `.github/
 
 ## General
 
-| Folder | Source | What it is | Licence | Use when |
-| --- | --- | --- | --- | --- |
-| `general/obra-superpowers` | https://github.com/obra/superpowers | 15 skills for the work around the code: brainstorming, writing-plans, executing-plans, TDD, systematic debugging, requesting-code-review, git worktrees, dispatching parallel agents, subagent-driven development, writing skills. | MIT | Any build where you want the agent to plan before it types, and review after. Good default first install. |
-| `general/addyosmani-agent-skills` | https://github.com/addyosmani/agent-skills | 26 engineering skills: performance-optimization, security-and-hardening, context-engineering, observability-and-instrumentation, browser-testing-with-devtools, constraint-driven-development, deprecation-and-migration, ci-cd-and-automation, idea-refine, using-agent-skills. | MIT | Cross-cutting quality work: hardening, perf budgets, telemetry, migrations, CI. |
-| `general/wshobson-agents` | https://github.com/wshobson/agents | 185 skills and plugins: agent-teams (multi-reviewer, parallel feature work, task coordination), database-design (postgresql-table-design), avoid-ai-writing, content-marketing, startup-business-analyst, more. Skills sit under `plugins/<plugin>/skills/`. | MIT | You want a specific discipline pack (Postgres schema design, multi-agent review) and do not mind browsing plugins. |
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `general/obra-superpowers` | https://github.com/obra/superpowers | 15 skills for the work around the code: brainstorming, writing-plans, executing-plans, TDD, systematic debugging, requesting-code-review, git worktrees, dispatching parallel agents, subagent-driven development, writing skills. | MIT | 2 MB | Any build where you want the agent to plan before it types, and review after. Good default first install. |
+| `general/addyosmani-agent-skills` | https://github.com/addyosmani/agent-skills | 26 engineering skills: performance-optimization, security-and-hardening, context-engineering, observability-and-instrumentation, browser-testing-with-devtools, constraint-driven-development, deprecation-and-migration, ci-cd-and-automation, idea-refine, using-agent-skills. | MIT | 4 MB | Cross-cutting quality work: hardening, perf budgets, telemetry, migrations, CI. |
+| `general/wshobson-agents` | https://github.com/wshobson/agents | 185 skills and plugins: agent-teams (multi-reviewer, parallel feature work, task coordination), database-design (postgresql-table-design), avoid-ai-writing, content-marketing, startup-business-analyst, more. Skills sit under `plugins/<plugin>/skills/`. | MIT | 14 MB | You want a specific discipline pack (Postgres schema design, multi-agent review) and do not mind browsing plugins. |
 
 Linked only:
 
-| Source | What it is | Licence | Use when | Why linked |
-| --- | --- | --- | --- | --- |
-| https://github.com/anthropics/skills | Anthropic's public Agent Skills: docx, pdf, pptx, xlsx, artifacts-builder and more (20 skills). | No licence file | Generating or editing Office and PDF files, building artifacts. | No licence to copy; link to the source. |
-| https://github.com/anthropics/claude-plugins-official | Anthropic's official plugin directory, 62 skills across the listed plugins. | Apache-2.0 | You want the official, maintained plugins rather than a community pack. | Directory of plugins, installed from source. |
-| https://github.com/github/awesome-copilot | GitHub's community collection: 493 skills plus instructions, agents and prompts. | MIT | Looking for a Copilot instruction or agent for a specific stack. | 148 MB; keep it as a link. |
-| https://github.com/VoltAgent/awesome-agent-skills | Curated catalogue of 1000+ agent skills from official teams and the community. | MIT | Browsing what exists before picking a pack. | Catalogue, no skills of its own. |
-| https://github.com/sickn33/agentic-awesome-skills | 10,927 skills in one repo, filtered and tagged. | MIT | Searching a very large pool for one narrow task. | 500 MB. |
-| https://github.com/garrytan/gstack | Review, QA, destructive-command guard, and PR discipline for agent-written code (80 skills). | MIT | Shipping agent-written code you want checked before merge. | 317 MB. |
-| https://github.com/multica-ai/andrej-karpathy-skills | One CLAUDE.md that shapes how the agent reasons about code. | No licence file | You want a short behaviour file, not a skill pack. | No licence to copy. |
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/anthropics/skills | Anthropic's public Agent Skills: docx, pdf, pptx, xlsx, artifacts-builder and more (20 skills). | No licence file | 6 MB | Generating or editing Office and PDF files, building artifacts. | No licence to copy; link to the source. |
+| https://github.com/anthropics/claude-plugins-official | Anthropic's official plugin directory, 62 skills across the listed plugins. | Apache-2.0 | 22 MB | You want the official, maintained plugins rather than a community pack. | Directory of plugins, installed from source. |
+| https://github.com/github/awesome-copilot | GitHub's community collection: 493 skills plus instructions, agents and prompts. | MIT | 144 MB | Looking for a Copilot instruction or agent for a specific stack. | 148 MB; keep it as a link. |
+| https://github.com/VoltAgent/awesome-agent-skills | Curated catalogue of 1000+ agent skills from official teams and the community. | MIT | 2 MB | Browsing what exists before picking a pack. | Catalogue, no skills of its own. |
+| https://github.com/sickn33/agentic-awesome-skills | 10,927 skills in one repo, filtered and tagged. | MIT | 502 MB | Searching a very large pool for one narrow task. | 500 MB. |
+| https://github.com/garrytan/gstack | Review, QA, destructive-command guard, and PR discipline for agent-written code (80 skills). | MIT | 309 MB | Shipping agent-written code you want checked before merge. | 317 MB. |
+| https://github.com/multica-ai/andrej-karpathy-skills | One CLAUDE.md that shapes how the agent reasons about code. | No licence file | 20 KB | You want a short behaviour file, not a skill pack. | No licence to copy. |
 
 ## Android and Kotlin
 
-| Folder | Source | What it is | Licence | Use when |
-| --- | --- | --- | --- | --- |
-| `android/chrisbanes-skills` | https://github.com/chrisbanes/skills | 26 skills from Chris Banes: kotlin-api-design, compose-state-and-effects, compose-performance, android-benchmark-comparison, plus workflow skills (to-plan, deliver-issue, lead-task, sharpen, simplify-changes, changelog, orchestrate). | Apache-2.0 | Kotlin API design, Compose state and effects, macrobenchmarks. Highest signal for Android in this library. |
-| `android/skydoves-compose-performance-skills` | https://github.com/skydoves/compose-performance-skills | 26 skills on Compose performance: recomposition tracing, baseline profiles, R8 config for Compose, lazy list prefetch, modifier chain ordering, modifier nodes, safe flow collection, hot reload limits. | Apache-2.0 | The app stutters, scrolls badly, or you want performance measured rather than guessed. |
-| `android/hamen-compose_skill` | https://github.com/hamen/compose_skill | Two skills: a strict evidence-based Compose audit and a Compose coding agent. | MIT | Auditing an existing Compose codebase against its own rules. |
-| `android/meet-miyani-compose-skill` | https://github.com/Meet-Miyani/compose-skill | Seven skills covering Compose UI, data, architecture, feature, platform and project setup, including Compose Multiplatform. | MIT | Starting a Compose or Compose Multiplatform app with structure decided up front. |
-| `android/new-silvermoon-awesome-android-agent-skills` | https://github.com/new-silvermoon/awesome-android-agent-skills | 17 skills grouped by area: architecture (viewmodel, data layer), coroutines and Retrofit, Compose UI and navigation, accessibility, Coil, testing and emulator, Gradle build logic, build performance. Skills live under `.github/skills/`. | Apache-2.0 | You want one pack that covers a normal Android app end to end. |
-| `android/drjacky-claude-android-ninja` | https://github.com/Drjacky/claude-android-ninja | One skill for Android development with Kotlin and Compose: modular architecture and delivery workflow. | Apache-2.0 | You want a single opinionated Android skill rather than a pack. |
-| `android/piyushverma0-android-agent-skills` | https://github.com/piyushverma0/android-agent-skills | 27 skills: DataStore, Retrofit, permissions, biometrics, Firebase, notifications, security, design-system, adaptive UI, navigation, Gradle, setup. | MIT | Wiring a specific Android library or platform feature. |
-| `android/tawhidmonowar-android-design-skills` | https://github.com/tawhidmonowar/android-design-skills | 11 Android UI design skills: layout foundations, edge-to-edge, spacing rhythm, list and grid layouts, list-detail, forms, adaptive layouts, scaffold and navigation chrome, stateful screens. | MIT | Laying out an Android screen that should look deliberate. |
-| `android/mfskys-m3e-skills` | https://github.com/mfskys/M3E-Skills | One skill for Material 3 Expressive on Jetpack Compose. | Apache-2.0 | You want the newer M3 Expressive components and motion. |
-| `android/josephsanjaya-skills` | https://github.com/JosephSanjaya/skills | 37 skills: Kotlin coroutines, Hilt, Koin, Gradle convention plugins, Gradle tasks, SOLID, startup optimizer, Dagger, agent-md-expert, plus a few non-Android ones (python-expert). | MIT | Build setup, DI choice, or Gradle structure questions. |
-| `android/krutikjain-android-agent-skills` | https://github.com/krutikJain/android-agent-skills | 68 skills: WorkManager and notifications, Compose foundations, performance, accessibility, XML interop, serialization with offline sync, navigation and deep links, Material 3 design system, RxJava to coroutines migration, modernization, performance observability, release work. | MIT | Deep or legacy work: migrations, offline sync, accessibility, release hardening. |
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `android/chrisbanes-skills` | https://github.com/chrisbanes/skills | 26 skills from Chris Banes: kotlin-api-design, compose-state-and-effects, compose-performance, android-benchmark-comparison, plus workflow skills (to-plan, deliver-issue, lead-task, sharpen, simplify-changes, changelog, orchestrate). | Apache-2.0 | 14 MB | Kotlin API design, Compose state and effects, macrobenchmarks. Highest signal for Android in this library. |
+| `android/skydoves-compose-performance-skills` | https://github.com/skydoves/compose-performance-skills | 26 skills on Compose performance: recomposition tracing, baseline profiles, R8 config for Compose, lazy list prefetch, modifier chain ordering, modifier nodes, safe flow collection, hot reload limits. | Apache-2.0 | 872 KB | The app stutters, scrolls badly, or you want performance measured rather than guessed. |
+| `android/hamen-compose_skill` | https://github.com/hamen/compose_skill | Two skills: a strict evidence-based Compose audit and a Compose coding agent. | MIT | 668 KB | Auditing an existing Compose codebase against its own rules. |
+| `android/meet-miyani-compose-skill` | https://github.com/Meet-Miyani/compose-skill | Seven skills covering Compose UI, data, architecture, feature, platform and project setup, including Compose Multiplatform. | MIT | 16 MB | Starting a Compose or Compose Multiplatform app with structure decided up front. |
+| `android/new-silvermoon-awesome-android-agent-skills` | https://github.com/new-silvermoon/awesome-android-agent-skills | 17 skills grouped by area: architecture (viewmodel, data layer), coroutines and Retrofit, Compose UI and navigation, accessibility, Coil, testing and emulator, Gradle build logic, build performance. Skills live under `.github/skills/`. | Apache-2.0 | 316 KB | You want one pack that covers a normal Android app end to end. |
+| `android/drjacky-claude-android-ninja` | https://github.com/Drjacky/claude-android-ninja | One skill for Android development with Kotlin and Compose: modular architecture and delivery workflow. | Apache-2.0 | 3 MB | You want a single opinionated Android skill rather than a pack. |
+| `android/piyushverma0-android-agent-skills` | https://github.com/piyushverma0/android-agent-skills | 27 skills: DataStore, Retrofit, permissions, biometrics, Firebase, notifications, security, design-system, adaptive UI, navigation, Gradle, setup. | MIT | 1 MB | Wiring a specific Android library or platform feature. |
+| `android/tawhidmonowar-android-design-skills` | https://github.com/tawhidmonowar/android-design-skills | 11 Android UI design skills: layout foundations, edge-to-edge, spacing rhythm, list and grid layouts, list-detail, forms, adaptive layouts, scaffold and navigation chrome, stateful screens. | MIT | 140 KB | Laying out an Android screen that should look deliberate. |
+| `android/mfskys-m3e-skills` | https://github.com/mfskys/M3E-Skills | One skill for Material 3 Expressive on Jetpack Compose. | Apache-2.0 | 1 MB | You want the newer M3 Expressive components and motion. |
+| `android/josephsanjaya-skills` | https://github.com/JosephSanjaya/skills | 37 skills: Kotlin coroutines, Hilt, Koin, Gradle convention plugins, Gradle tasks, SOLID, startup optimizer, Dagger, agent-md-expert, plus a few non-Android ones (python-expert). | MIT | 3 MB | Build setup, DI choice, or Gradle structure questions. |
+| `android/krutikjain-android-agent-skills` | https://github.com/krutikJain/android-agent-skills | 68 skills: WorkManager and notifications, Compose foundations, performance, accessibility, XML interop, serialization with offline sync, navigation and deep links, Material 3 design system, RxJava to coroutines migration, modernization, performance observability, release work. | MIT | 4 MB | Deep or legacy work: migrations, offline sync, accessibility, release hardening. |
 
 Linked only:
 
-| Source | What it is | Licence | Use when | Why linked |
-| --- | --- | --- | --- | --- |
-| https://github.com/aldefy/compose-skill | Jetpack Compose guidance grounded in actual androidx source. | Custom (NOASSERTION) | You want Compose answers tied to androidx internals. | Licence is not a standard open licence. |
-| https://github.com/maxrave-dev/kotlin-footguns | 11 skills on Kotlin, Compose Multiplatform and desktop pitfalls. | GPL-3.0 | Reviewing Kotlin code for known traps. | Copyleft; linked instead of copied. |
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/aldefy/compose-skill | Jetpack Compose guidance grounded in actual androidx source. | Custom (NOASSERTION) | 970 KB | You want Compose answers tied to androidx internals. | Licence is not a standard open licence. |
+| https://github.com/maxrave-dev/kotlin-footguns | 11 skills on Kotlin, Compose Multiplatform and desktop pitfalls. | GPL-3.0 | 1 MB | Reviewing Kotlin code for known traps. | Copyleft; linked instead of copied. |
 
 ## iOS and Apple platforms
 
-| Folder | Source | What it is | Licence | Use when |
-| --- | --- | --- | --- | --- |
-| `ios/twostraws-swiftui-agent-skill` | https://github.com/twostraws/SwiftUI-Agent-Skill | Paul Hudson's `swiftui-pro` skill: SwiftUI review and best-practice guidance. | MIT | Any SwiftUI screen; good as a reviewer skill. |
-| `ios/avdlee-swiftui-agent-skill` | https://github.com/AvdLee/SwiftUI-Agent-Skill | SwiftUI expert skill plus an API update skill, from Antoine van der Lee. | MIT | SwiftUI best practices, and keeping up with new SwiftUI APIs. |
-| `ios/flowritescode-fwc-swiftui-skills` | https://github.com/FloWritesCode/fwc-swiftui-skills | Four skills: Liquid Glass, and an iPhone duo layout skill. | MIT | iOS 26 Liquid Glass work. |
-| `ios/prisma-labs-dev-apple-skills` | https://github.com/Prisma-Labs-Dev/apple-skills | 34 skills: ios-dev, UIKit, PhotosUI, Swift concurrency, SwiftData, plus disabled design skills (animations, view refactor, UI craft, design consultant). | MIT | Day to day iOS work across SwiftUI, UIKit and SwiftData. |
-| `ios/wholiver-swiftui-design-skill` | https://github.com/Wholiver/swiftui-design-skill | SwiftUI front-end design skill: rules against generic AI-looking UI, design direction. | MIT | A SwiftUI screen that should look designed, not default. |
-| `ios/ivan-magda-swift-security-skill` | https://github.com/ivan-magda/swift-security-skill | Keychain, credential storage and crypto on Apple platforms. | MIT | Storing tokens or passwords on iOS or macOS. |
-| `ios/xopoko-build-swift-apps` | https://github.com/Xopoko/build-swift-apps | 61 skills: Xcode build tuning, SwiftUI performance inspection, macOS window and AppKit bridging, notarization, App Store ASO audit, TestFlight coordination, profiling. | MIT | Building, profiling and shipping Swift apps on iOS and macOS. |
-| `ios/daveebbelaar-bama` | https://github.com/daveebbelaar/bama | 21 skills for native Mac apps: plan (research, clone, user stories), design (app icon, layout grid, mac design, UX), ship (build and verify, test, improve loop). | MIT | Building a native macOS app end to end. |
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `ios/twostraws-swiftui-agent-skill` | https://github.com/twostraws/SwiftUI-Agent-Skill | Paul Hudson's `swiftui-pro` skill: SwiftUI review and best-practice guidance. | MIT | 168 KB | Any SwiftUI screen; good as a reviewer skill. |
+| `ios/avdlee-swiftui-agent-skill` | https://github.com/AvdLee/SwiftUI-Agent-Skill | SwiftUI expert skill plus an API update skill, from Antoine van der Lee. | MIT | 2 MB | SwiftUI best practices, and keeping up with new SwiftUI APIs. |
+| `ios/flowritescode-fwc-swiftui-skills` | https://github.com/FloWritesCode/fwc-swiftui-skills | Four skills: Liquid Glass, and an iPhone duo layout skill. | MIT | 192 KB | iOS 26 Liquid Glass work. |
+| `ios/prisma-labs-dev-apple-skills` | https://github.com/Prisma-Labs-Dev/apple-skills | 34 skills: ios-dev, UIKit, PhotosUI, Swift concurrency, SwiftData, plus disabled design skills (animations, view refactor, UI craft, design consultant). | MIT | 9 MB | Day to day iOS work across SwiftUI, UIKit and SwiftData. |
+| `ios/wholiver-swiftui-design-skill` | https://github.com/Wholiver/swiftui-design-skill | SwiftUI front-end design skill: rules against generic AI-looking UI, design direction. | MIT | 104 KB | A SwiftUI screen that should look designed, not default. |
+| `ios/ivan-magda-swift-security-skill` | https://github.com/ivan-magda/swift-security-skill | Keychain, credential storage and crypto on Apple platforms. | MIT | 680 KB | Storing tokens or passwords on iOS or macOS. |
+| `ios/xopoko-build-swift-apps` | https://github.com/Xopoko/build-swift-apps | 61 skills: Xcode build tuning, SwiftUI performance inspection, macOS window and AppKit bridging, notarization, App Store ASO audit, TestFlight coordination, profiling. | MIT | 5 MB | Building, profiling and shipping Swift apps on iOS and macOS. |
+| `ios/daveebbelaar-bama` | https://github.com/daveebbelaar/bama | 21 skills for native Mac apps: plan (research, clone, user stories), design (app icon, layout grid, mac design, UX), ship (build and verify, test, improve loop). | MIT | 2 MB | Building a native macOS app end to end. |
 
 Linked only:
 
-| Source | What it is | Licence | Use when | Why linked |
-| --- | --- | --- | --- | --- |
-| https://github.com/signerlabs/ShipSwift | SwiftUI component library plus agent skills for animations, Metal shaders. | MIT | You want ready components and the skills that go with them. | 41 MB of assets. |
-| https://github.com/superagents-lab/xcode27-skills | Apple's Agent Skills as exported from Xcode 27 (7 skills). | No licence file | You want Apple's own skill wording. | No licence to copy. |
-| https://github.com/dpearson2699/swift-ios-skills | 86 skills for iOS 26+, Swift 6.3, SwiftUI and modern Apple frameworks. | Custom (NOASSERTION) | Very broad iOS coverage. | Licence is not a standard open licence. |
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/signerlabs/ShipSwift | SwiftUI component library plus agent skills for animations, Metal shaders. | MIT | 41 MB | You want ready components and the skills that go with them. | 41 MB of assets. |
+| https://github.com/superagents-lab/xcode27-skills | Apple's Agent Skills as exported from Xcode 27 (7 skills). | No licence file | 191 KB | You want Apple's own skill wording. | No licence to copy. |
+| https://github.com/dpearson2699/swift-ios-skills | 86 skills for iOS 26+, Swift 6.3, SwiftUI and modern Apple frameworks. | Custom (NOASSERTION) | 3 MB | Very broad iOS coverage. | Licence is not a standard open licence. |
 
 ## Flutter and Dart
 
-| Folder | Source | What it is | Licence | Use when |
-| --- | --- | --- | --- | --- |
-| `flutter/zakariaf-flutter-skills` | https://github.com/zakariaf/Flutter-Skills | 40 skills: Riverpod state management, codegen, testing strategy, feature module scaffolding, lint and style config, async safety, local notifications, architecture, conventions index. | MIT | Any real Flutter app; the most complete pack here. |
-| `flutter/evanca-flutter-ai-rules` | https://github.com/evanca/flutter-ai-rules | 35 skills: bloc, provider, architecture-feature-first, code review, error handling, and the Firebase set (crashlytics, database, in-app messaging, AI image generation). | MIT | Flutter with Firebase, or choosing between bloc and provider. |
-| `flutter/kevmoo-dash_skills` | https://github.com/kevmoo/dash_skills | 12 skills from Kevin Moore (Dart team): dart-best-practices, modern Dart features, package maintenance, test fundamentals, coverage, doc validation, profiling. | Apache-2.0 | Dart language and package hygiene rather than UI. |
-| `flutter/madteacher-mad-agents-skills` | https://github.com/MADTeacher/mad-agents-skills | 11 skills: navigation, architecture, animations, drift, adaptive UI, internationalization, testing, agents.md generation. | MIT | Navigation, i18n or Drift database work. |
-| `flutter/harishwarrior-flutter-claude-skills` | https://github.com/Harishwarrior/flutter-claude-skills | Three skills: mobile toolchain unifier, OWASP mobile security checker, flutter tester. | MIT | A security pass on a Flutter app before release. |
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `flutter/zakariaf-flutter-skills` | https://github.com/zakariaf/Flutter-Skills | 40 skills: Riverpod state management, codegen, testing strategy, feature module scaffolding, lint and style config, async safety, local notifications, architecture, conventions index. | MIT | 3 MB | Any real Flutter app; the most complete pack here. |
+| `flutter/evanca-flutter-ai-rules` | https://github.com/evanca/flutter-ai-rules | 35 skills: bloc, provider, architecture-feature-first, code review, error handling, and the Firebase set (crashlytics, database, in-app messaging, AI image generation). | MIT | 4 MB | Flutter with Firebase, or choosing between bloc and provider. |
+| `flutter/kevmoo-dash_skills` | https://github.com/kevmoo/dash_skills | 12 skills from Kevin Moore (Dart team): dart-best-practices, modern Dart features, package maintenance, test fundamentals, coverage, doc validation, profiling. | Apache-2.0 | 1 MB | Dart language and package hygiene rather than UI. |
+| `flutter/madteacher-mad-agents-skills` | https://github.com/MADTeacher/mad-agents-skills | 11 skills: navigation, architecture, animations, drift, adaptive UI, internationalization, testing, agents.md generation. | MIT | 924 KB | Navigation, i18n or Drift database work. |
+| `flutter/harishwarrior-flutter-claude-skills` | https://github.com/Harishwarrior/flutter-claude-skills | Three skills: mobile toolchain unifier, OWASP mobile security checker, flutter tester. | MIT | 272 KB | A security pass on a Flutter app before release. |
 
 Linked only:
 
-| Source | What it is | Licence | Use when | Why linked |
-| --- | --- | --- | --- | --- |
-| https://github.com/kamranbekirovyz/skills | Agentic skills for building Flutter apps. | No licence file | Extra Flutter design guidance. | No licence to copy. |
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/kamranbekirovyz/skills | Agentic skills for building Flutter apps. | No licence file | 1 MB | Extra Flutter design guidance. | No licence to copy. |
 
 ## Web and front end
 
-| Folder | Source | What it is | Licence | Use when |
-| --- | --- | --- | --- | --- |
-| `web/pymodel-react-frontend-skills` | https://github.com/PyModel/react-frontend-skills | 18 skills for React 19, Next.js 16 and TypeScript: components, data fetching, UI, testing, performance. | MIT | A modern React or Next app. |
-| `web/aurorascharff-nextjs-app-architecture-skill` | https://github.com/aurorascharff/nextjs-app-architecture-skill | One skill for building and auditing Next.js App Router architecture. | MIT | Deciding where code goes in a Next.js app, or auditing an existing one. |
-| `web/laguagu-claude-code-nextjs-skills` | https://github.com/laguagu/claude-code-nextjs-skills | 24 skills: nextjs-shadcn, nextjs-chatbot, postgres semantic search, OpenAI agents SDK, AI app, web design guidelines, handoff. | MIT | Next.js plus AI features and shadcn components. |
-| `web/justinebijupaul-frontend-ai-skills` | https://github.com/JustineBijuPaul/frontend-ai-skills | 70 numbered frontend skills: animation, pinned scroll, WebGL and GLSL shaders, image optimization, frontend performance, testing, visual regression, refactoring, data fetching. | MIT | A specific front-end effect or performance problem. |
-| `web/emilkowalski-skills` | https://github.com/emilkowalski/skills | 22 skills from Emil Kowalski: animate, choreograph, review-animations, prototype, pick-ui-library, break-ui, ask-emil, design engineering. | MIT | Motion, interaction detail, and picking a UI library. |
-| `web/leejpsd-typescript-react-nextjs-patterns` | https://github.com/leejpsd/typescript-react-nextjs-patterns | One skill: TypeScript, React and Next.js decision guides and hard rules. | MIT | You want short hard rules rather than a long course. |
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `web/pymodel-react-frontend-skills` | https://github.com/PyModel/react-frontend-skills | 18 skills for React 19, Next.js 16 and TypeScript: components, data fetching, UI, testing, performance. | MIT | 3 MB | A modern React or Next app. |
+| `web/aurorascharff-nextjs-app-architecture-skill` | https://github.com/aurorascharff/nextjs-app-architecture-skill | One skill for building and auditing Next.js App Router architecture. | MIT | 148 KB | Deciding where code goes in a Next.js app, or auditing an existing one. |
+| `web/laguagu-claude-code-nextjs-skills` | https://github.com/laguagu/claude-code-nextjs-skills | 24 skills: nextjs-shadcn, nextjs-chatbot, postgres semantic search, OpenAI agents SDK, AI app, web design guidelines, handoff. | MIT | 3 MB | Next.js plus AI features and shadcn components. |
+| `web/justinebijupaul-frontend-ai-skills` | https://github.com/JustineBijuPaul/frontend-ai-skills | 70 numbered frontend skills: animation, pinned scroll, WebGL and GLSL shaders, image optimization, frontend performance, testing, visual regression, refactoring, data fetching. | MIT | 656 KB | A specific front-end effect or performance problem. |
+| `web/emilkowalski-skills` | https://github.com/emilkowalski/skills | 22 skills from Emil Kowalski: animate, choreograph, review-animations, prototype, pick-ui-library, break-ui, ask-emil, design engineering. | MIT | 1 MB | Motion, interaction detail, and picking a UI library. |
+| `web/leejpsd-typescript-react-nextjs-patterns` | https://github.com/leejpsd/typescript-react-nextjs-patterns | One skill: TypeScript, React and Next.js decision guides and hard rules. | MIT | 216 KB | You want short hard rules rather than a long course. |
 
 Linked only:
 
-| Source | What it is | Licence | Use when | Why linked |
-| --- | --- | --- | --- | --- |
-| https://github.com/pbakaus/impeccable | Design vocabulary for coding agents (27 skills): steer with polish, review with critique. | Apache-2.0 | You want the agent to talk about design precisely. | 981 MB. |
-| https://github.com/Nutlope/hallmark | Anti-AI-slop design skill for Claude Code, Cursor and Codex. | MIT | A page that should not look AI-generated. | 233 MB. |
-| https://github.com/Leonxlnx/taste-skill | Art direction, reference images, browser check for taste. | MIT | Art direction for a product or landing page. | 186 MB. |
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/pbakaus/impeccable | Design vocabulary for coding agents (27 skills): steer with polish, review with critique. | Apache-2.0 | 958 MB | You want the agent to talk about design precisely. | 981 MB. |
+| https://github.com/Nutlope/hallmark | Anti-AI-slop design skill for Claude Code, Cursor and Codex. | MIT | 228 MB | A page that should not look AI-generated. | 233 MB. |
+| https://github.com/Leonxlnx/taste-skill | Art direction, reference images, browser check for taste. | MIT | 182 MB | Art direction for a product or landing page. | 186 MB. |
 
 ## Backend, data and platform
 
-| Folder | Source | What it is | Licence | Use when |
-| --- | --- | --- | --- | --- |
-| `backend/supabase-agent-skills` | https://github.com/supabase/agent-skills | Supabase's own skills for working with Supabase through an agent. | MIT | Any Supabase project (auth, RLS, edge functions). |
-| `backend/naimsulejmani-agent-skills-backend` | https://github.com/naimsulejmani/agent-skills-backend | 29 skills: system design and scaling, security hardening, observability, background jobs and workers, Redis caching, microservices and event driven, sharding and NoSQL, CI/CD, deprecation and migration, context engineering. | MIT | Backend design decisions before writing the service. |
-| `backend/sanjay3290-ai-skills` | https://github.com/sanjay3290/ai-skills | 25 cross-platform skills: MySQL and Postgres, Telegram, Gmail, Drive, Calendar, Slides, NotebookLM, ElevenLabs and Google TTS, Manus, Jules. | Apache-2.0 | Hooking an agent to a database or a Google or messaging API. |
-| `backend/open-mercato-skills` | https://github.com/open-mercato/skills | 77 enterprise engineering skills: PR review, issue fix, QA scenarios, synthetic users, harness setup, Figma with a design system, commit checks. | MIT | A large codebase where the agent needs process, not just knowledge. |
-| `backend/nitinjain999-platform-skills` | https://github.com/nitinjain999/platform-skills | 106 platform engineering skills: Kubernetes, GitOps, progressive delivery, Datadog, observability, Checkov, triage, debug, commit. Skills sit under `plugins/platform-skills/skills/`. | Apache-2.0 | Deploying or debugging services on Kubernetes. |
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `backend/supabase-agent-skills` | https://github.com/supabase/agent-skills | Supabase's own skills for working with Supabase through an agent. | MIT | 452 KB | Any Supabase project (auth, RLS, edge functions). |
+| `backend/naimsulejmani-agent-skills-backend` | https://github.com/naimsulejmani/agent-skills-backend | 29 skills: system design and scaling, security hardening, observability, background jobs and workers, Redis caching, microservices and event driven, sharding and NoSQL, CI/CD, deprecation and migration, context engineering. | MIT | 4 MB | Backend design decisions before writing the service. |
+| `backend/sanjay3290-ai-skills` | https://github.com/sanjay3290/ai-skills | 25 cross-platform skills: MySQL and Postgres, Telegram, Gmail, Drive, Calendar, Slides, NotebookLM, ElevenLabs and Google TTS, Manus, Jules. | Apache-2.0 | 2 MB | Hooking an agent to a database or a Google or messaging API. |
+| `backend/open-mercato-skills` | https://github.com/open-mercato/skills | 77 enterprise engineering skills: PR review, issue fix, QA scenarios, synthetic users, harness setup, Figma with a design system, commit checks. | MIT | 10 MB | A large codebase where the agent needs process, not just knowledge. |
+| `backend/nitinjain999-platform-skills` | https://github.com/nitinjain999/platform-skills | 106 platform engineering skills: Kubernetes, GitOps, progressive delivery, Datadog, observability, Checkov, triage, debug, commit. Skills sit under `plugins/platform-skills/skills/`. | Apache-2.0 | 20 MB | Deploying or debugging services on Kubernetes. |
 
 Linked only:
 
-| Source | What it is | Licence | Use when | Why linked |
-| --- | --- | --- | --- | --- |
-| https://github.com/jabrena/plinth | 126 skills for Java enterprise work: commands, agents and skills around a Java SDLC. | Apache-2.0 | Java or Spring backend work. | 145 MB. |
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/jabrena/plinth | 126 skills for Java enterprise work: commands, agents and skills around a Java SDLC. | Apache-2.0 | 142 MB | Java or Spring backend work. | 145 MB. |
 
 ## Design and UI
 
-| Folder | Source | What it is | Licence | Use when |
-| --- | --- | --- | --- | --- |
-| `design/dickwu-apple-design-skill` | https://github.com/dickwu/apple-design-skill | Apple Human Interface Guidelines distilled: type scale, spacing, contrast floors, hit targets, Liquid Glass, review checklists. | MIT | Any UI that should follow Apple's numbers. Also works as a general taste reference on Android. |
-| `design/nextlevelbuilder-ui-ux-pro-max-skill` | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | Searchable design intelligence: 80 styles, 194 product palettes, 74 font pairings, 141 UX rules, icon sets, stack guidance including Jetpack Compose. Skills under `.claude/skills/`. | MIT | Choosing a palette, style and font pairing for a new app. |
-| `design/cathrynlavery-diagram-design` | https://github.com/cathrynlavery/diagram-design | Editorial diagram design skill: how to draw diagrams that read like a designer made them. | MIT | Architecture diagrams, flows and one page explainers. |
-
 The web design links (impeccable, hallmark, taste-skill) under Web also apply here. `4nir/design-skills` keeps the original standalone copy of the first two entries.
-
-## Testing and QA
-
-| Folder | Source | What it is | Licence | Use when |
-| --- | --- | --- | --- | --- |
-| `testing/testdino-hq-playwright-skill` | https://github.com/testdino-hq/playwright-skill | Eight skills: core, frontend, page object model, CI, migration, CLI, QA. | MIT | Writing or fixing Playwright tests. |
-| `testing/currents-dev-playwright-best-practices-skill` | https://github.com/currents-dev/playwright-best-practices-skill | Playwright best practices from Currents. | MIT | Reviewing an existing Playwright suite. |
-| `testing/fugazi-test-automation-skills-agents` | https://github.com/fugazi/test-automation-skills-agents | 11 QA skills: Playwright and Selenium regression, accessibility testing, API testing, manual QA with ISTQB practice, investigation. | MIT | Broader QA than Playwright alone. |
-| `testing/jaktestowac-awesome-copilot-for-testers` | https://github.com/jaktestowac/awesome-copilot-for-testers | 104 skills and plugins for testers: quality gates, regression scope, exploratory testing, change coverage, manual verification, creating skills and hooks. | MIT | Setting up a testing process, not just tests. |
-
-Linked only:
-
-| Source | What it is | Licence | Use when | Why linked |
-| --- | --- | --- | --- | --- |
-| https://github.com/hyhmrright/brooks-lint | Portable code quality review skills for Codex, Cursor, Copilot: architecture, tech debt. | MIT | A review pass over a whole codebase. | 403 MB. |
-
-## Release and CI
-
-| Folder | Source | What it is | Licence | Use when |
-| --- | --- | --- | --- | --- |
-| `release-ci/erberkk-mobile-app-launch-skills` | https://github.com/erberkk/mobile-app-launch-skills | 13 skills for launching iOS and Android apps: accounts and tax, console automation, identity and signing, launch orchestrator, store listing. | MIT | The whole path from signed build to published listing, on either store. |
-| `release-ci/saizul-play-store-publishing-skills` | https://github.com/saizul/play-store-publishing-skills | Seven Google Play skills: console account choice, closed testing, data safety form, permission declarations, listing. | MIT | Play Console paperwork: data safety, permissions, closed testing tracks. |
-| `release-ci/rorkai-app-store-connect-cli-skills` | https://github.com/rorkai/app-store-connect-cli-skills | 26 skills around the `asc` CLI: release flow, build lifecycle, TestFlight orchestration, crash triage, pricing, analytics, subscription localization. | MIT | Shipping and maintaining an iOS app on App Store Connect. |
-| `release-ci/usejog-joggernaut` | https://github.com/usejog/joggernaut | Seven skills: CI diagnose, flaky tests, slow tests, cache, guard, workflow, measure. | MIT | A pipeline that fails randomly or takes too long. |
-| `release-ci/yuwen-cool-actions-speedup` | https://github.com/yuwen-cool/actions-speedup | One skill that finds why GitHub Actions is slow and proves the fix did not change results. | MIT | Android or web CI that crawls. |
-
-Linked only:
-
-| Source | What it is | Licence | Use when | Why linked |
-| --- | --- | --- | --- | --- |
-| https://github.com/The01Geek/prflow | 21 skills that turn an issue into a review-ready PR: implementation, tests, review. | MIT | You want the agent to run the whole PR loop. | 182 MB. |
-
-## Data and ML
-
-| Folder | Source | What it is | Licence | Use when |
-| --- | --- | --- | --- | --- |
-| `data-ml/aiopshwang-data-analysis-ml-agent-skills` | https://github.com/aiopshwang/data-analysis-ml-agent-skills | Seven evidence-first skills: auditing data and ground truth, designing leakage-safe experiments, diagnosing ML failures, modelling. | MIT | A data or ML task where a wrong number is worse than a slow answer. |
-| `data-ml/ml4t-skills` | https://github.com/ml4t/skills | 61 skills: leakage-safe machine learning for trading (quant research, backtesting), plus agent governance, agent state and memory, tool contracts. | Apache-2.0 | Backtesting a trading idea, or designing the tool contracts for an agent. |
-
-## Security
-
-These packs document offensive techniques. Use them only on systems you own or are authorized to test.
-
-| Folder | Source | What it is | Licence | Use when |
-| --- | --- | --- | --- | --- |
-| `security/mukul975-anthropic-cybersecurity-skills` | https://github.com/mukul975/Anthropic-Cybersecurity-Skills | 818 structured cybersecurity skills mapped to MITRE ATT&CK, NIST CSF 2.0 and four other frameworks: technique writeups, detection, compliance controls. | Apache-2.0 | Studying a technique or mapping it to a framework, and writing detection or control evidence. |
-| `security/noorqureshi-security-skills` | https://github.com/NoorQureshi/security-skills | 206 security skills: Active Directory attacks and abuse, web and cloud, CTF and bug bounty playbooks. | MIT | An authorized pentest or a CTF where you want the playbook for one technique. |
-| `security/elementalsouls-claude-bughunter` | https://github.com/elementalsouls/Claude-BugHunter | 85 skills and 16 commands for bug bounty and external red team work, including an APK red-team pipeline. | MIT | Bug bounty, or a security review of an app you are allowed to test. |
-
-## Game development
-
-| Folder | Source | What it is | Licence | Use when |
-| --- | --- | --- | --- | --- |
-| `gamedev/gamedev-skills-awesome-gamedev-agent-skills` | https://github.com/gamedev-skills/awesome-gamedev-agent-skills | 80 game-dev skills with a router that picks for Godot, Unity or Unreal: behaviour trees and utility AI, audio design, level and systems disciplines. | Apache-2.0 | Making a game and you want the engine-agnostic craft skills rather than one engine's API. |
-| `gamedev/jame581-godotprompter` | https://github.com/jame581/GodotPrompter | 70 skills for Godot 4.x: scene and script patterns, 2D and 3D workflows, release steps. | MIT | Building in Godot 4. |
-
-## Desktop apps
-
-| Folder | Source | What it is | Licence | Use when |
-| --- | --- | --- | --- | --- |
-| `desktop/fxckcode-tauri-skills` | https://github.com/fxckcode/tauri-skills | Nine skills for Tauri: architecture, frontend, mobile targets, security. | MIT | Building a Tauri desktop app. |
-| `desktop/agmmnn-desktop-feel` | https://github.com/agmmnn/desktop-feel | 11 skills that stop Electron and Tauri apps from feeling like websites: density, native conventions, a desktop-feel audit. | MIT | The app works but looks like a web page in a window. |
-
-## APIs and API collections
-
-Directories of public APIs, lists of services with free tiers, and agent skills for working with an API of your own. The three big lists are plain markdown, so a grep is the fastest way in: `grep -i -A2 "weather" apis/public-apis-public-apis/README.md`.
 
 | Folder | Source | What it is | Licence | Size | Use when |
 | --- | --- | --- | --- | --- | --- |
-| `apis/public-apis-public-apis` | https://github.com/public-apis/public-apis | The canonical free API list: 2,809 entries across dozens of categories, each row showing auth type, HTTPS and CORS support. Updated daily. | MIT | 3,200-line README, 1 MB copy | You need any public API and want auth and CORS at a glance. Start here. |
-| `apis/marcelscruz-public-apis` | https://github.com/marcelscruz/public-apis | Second collaborative list with 2,338 entries, refreshed the same day it was collected. Different curation from the one above. | MIT | 2,700-line README, 2 MB | The main list has no category for your domain. |
-| `apis/public-api-lists-public-api-lists` | https://github.com/public-api-lists/public-api-lists | Community list of 851 free APIs, grouped by category and kept searchable. | MIT | 1,200-line README, 1 MB | Cross-checking what already exists for a domain. |
-| `apis/255kb-stack-on-a-budget` | https://github.com/255kb/stack-on-a-budget | 235 services with usable free tiers across 34 pages: auth, database, CI, monitoring, storage, email. | MIT | 838 KB | Choosing a backend service that stays free while the app is small. |
-| `apis/postman-devrel-agent-skills` | https://github.com/Postman-Devrel/agent-skills | Postman's own agent skills: sync an API collection, generate code from it. | MIT | 2 skills | Driving Postman collections from an agent. |
-| `apis/neutree-ai-openapi-to-skills` | https://github.com/neutree-ai/openapi-to-skills | Turns an OpenAPI document into a compact agent skill, so an agent can call the API without loading the whole spec into context. | Apache-2.0 | 7 skills | You have an OpenAPI spec and want an agent to use that API reliably. |
-| `apis/speakeasy-api-sdk-generation-skills` | https://github.com/speakeasy-api/sdk-generation-skills | 14 skills for SDK generation and OpenAPI tooling around the Speakeasy CLI. | Apache-2.0 | 14 skills | Generating typed clients from a spec. |
+| `design/dickwu-apple-design-skill` | https://github.com/dickwu/apple-design-skill | Apple Human Interface Guidelines distilled: type scale, spacing, contrast floors, hit targets, Liquid Glass, review checklists. | MIT | 2 MB | Any UI that should follow Apple's numbers. Also works as a general taste reference on Android. |
+| `design/nextlevelbuilder-ui-ux-pro-max-skill` | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | Searchable design intelligence: 80 styles, 194 product palettes, 74 font pairings, 141 UX rules, icon sets, stack guidance including Jetpack Compose. Skills under `.claude/skills/`. | MIT | 25 MB | Choosing a palette, style and font pairing for a new app. |
+| `design/cathrynlavery-diagram-design` | https://github.com/cathrynlavery/diagram-design | Editorial diagram design skill: how to draw diagrams that read like a designer made them. | MIT | 31 MB | Architecture diagrams, flows and one page explainers. |
+
+## Testing and QA
+
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `testing/testdino-hq-playwright-skill` | https://github.com/testdino-hq/playwright-skill | Eight skills: core, frontend, page object model, CI, migration, CLI, QA. | MIT | 2 MB | Writing or fixing Playwright tests. |
+| `testing/currents-dev-playwright-best-practices-skill` | https://github.com/currents-dev/playwright-best-practices-skill | Playwright best practices from Currents. | MIT | 956 KB | Reviewing an existing Playwright suite. |
+| `testing/fugazi-test-automation-skills-agents` | https://github.com/fugazi/test-automation-skills-agents | 11 QA skills: Playwright and Selenium regression, accessibility testing, API testing, manual QA with ISTQB practice, investigation. | MIT | 2 MB | Broader QA than Playwright alone. |
+| `testing/jaktestowac-awesome-copilot-for-testers` | https://github.com/jaktestowac/awesome-copilot-for-testers | 104 skills and plugins for testers: quality gates, regression scope, exploratory testing, change coverage, manual verification, creating skills and hooks. | MIT | 7 MB | Setting up a testing process, not just tests. |
+
+Linked only:
+
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/hyhmrright/brooks-lint | Portable code quality review skills for Codex, Cursor, Copilot: architecture, tech debt. | MIT | 393 MB | A review pass over a whole codebase. | 403 MB. |
+
+## Release and CI
+
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `release-ci/erberkk-mobile-app-launch-skills` | https://github.com/erberkk/mobile-app-launch-skills | 13 skills for launching iOS and Android apps: accounts and tax, console automation, identity and signing, launch orchestrator, store listing. | MIT | 564 KB | The whole path from signed build to published listing, on either store. |
+| `release-ci/saizul-play-store-publishing-skills` | https://github.com/saizul/play-store-publishing-skills | Seven Google Play skills: console account choice, closed testing, data safety form, permission declarations, listing. | MIT | 444 KB | Play Console paperwork: data safety, permissions, closed testing tracks. |
+| `release-ci/rorkai-app-store-connect-cli-skills` | https://github.com/rorkai/app-store-connect-cli-skills | 26 skills around the `asc` CLI: release flow, build lifecycle, TestFlight orchestration, crash triage, pricing, analytics, subscription localization. | MIT | 576 KB | Shipping and maintaining an iOS app on App Store Connect. |
+| `release-ci/usejog-joggernaut` | https://github.com/usejog/joggernaut | Seven skills: CI diagnose, flaky tests, slow tests, cache, guard, workflow, measure. | MIT | 4 MB | A pipeline that fails randomly or takes too long. |
+| `release-ci/yuwen-cool-actions-speedup` | https://github.com/yuwen-cool/actions-speedup | One skill that finds why GitHub Actions is slow and proves the fix did not change results. | MIT | 156 KB | Android or web CI that crawls. |
+
+Linked only:
+
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/The01Geek/prflow | 21 skills that turn an issue into a review-ready PR: implementation, tests, review. | MIT | 178 MB | You want the agent to run the whole PR loop. | 182 MB. |
+
+## APIs and API collections
+
+Directories of public APIs, lists of services with free tiers, and agent skills for working with an API of your own. The big lists are plain markdown, so a grep is the fastest way in: `grep -i -A2 "weather" apis/public-apis-public-apis/README.md`.
+
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `apis/public-apis-public-apis` | https://github.com/public-apis/public-apis | The canonical free API list: 2,809 entries across dozens of categories, each row showing auth type, HTTPS and CORS support. Updated daily. | MIT | 636 KB | You need any public API and want auth and CORS at a glance. Start here. |
+| `apis/marcelscruz-public-apis` | https://github.com/marcelscruz/public-apis | Second collaborative list with 2,338 entries, refreshed the same day it was collected. Different curation from the one above. | MIT | 1 MB | The main list has no category for your domain. |
+| `apis/public-api-lists-public-api-lists` | https://github.com/public-api-lists/public-api-lists | Community list of 851 free APIs, grouped by category and kept searchable. | MIT | 472 KB | Cross-checking what already exists for a domain. |
+| `apis/255kb-stack-on-a-budget` | https://github.com/255kb/stack-on-a-budget | 235 services with usable free tiers across 34 pages: auth, database, CI, monitoring, storage, email. | MIT | 272 KB | Choosing a backend service that stays free while the app is small. |
+| `apis/postman-devrel-agent-skills` | https://github.com/Postman-Devrel/agent-skills | Postman's own agent skills: sync an API collection, generate code from it. | MIT | 92 KB | Driving Postman collections from an agent. |
+| `apis/neutree-ai-openapi-to-skills` | https://github.com/neutree-ai/openapi-to-skills | Turns an OpenAPI document into a compact agent skill, so an agent can call the API without loading the whole spec into context. | Apache-2.0 | 852 KB | You have an OpenAPI spec and want an agent to use that API reliably. |
+| `apis/speakeasy-api-sdk-generation-skills` | https://github.com/speakeasy-api/sdk-generation-skills | 14 skills for SDK generation and OpenAPI tooling around the Speakeasy CLI. | Apache-2.0 | 1 MB | Generating typed clients from a spec. |
 
 Linked only:
 
@@ -256,8 +224,40 @@ Linked only:
 | https://github.com/Lap-Platform/LAP | "Agent-Native API" spec plus two skills: describe an API so agents can call it. | Apache-2.0 | 7.6 MB | You want an API your own agent can consume. | Large example specs; kept linked. |
 | https://github.com/apifox/apifox-cli-skills | Eight skills for the Apifox CLI: API projects, tests, environments. | No licence file | 8 skills | You already use Apifox. | No licence to copy. |
 
+## Data and ML
+
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `data-ml/aiopshwang-data-analysis-ml-agent-skills` | https://github.com/aiopshwang/data-analysis-ml-agent-skills | Seven evidence-first skills: auditing data and ground truth, designing leakage-safe experiments, diagnosing ML failures, modelling. | MIT | 1 MB | A data or ML task where a wrong number is worse than a slow answer. |
+| `data-ml/ml4t-skills` | https://github.com/ml4t/skills | 61 skills: leakage-safe machine learning for trading (quant research, backtesting), plus agent governance, agent state and memory, tool contracts. | Apache-2.0 | 968 KB | Backtesting a trading idea, or designing the tool contracts for an agent. |
+
+## Security
+
+These packs document offensive techniques. Use them only on systems you own or are authorized to test.
+
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `security/mukul975-anthropic-cybersecurity-skills` | https://github.com/mukul975/Anthropic-Cybersecurity-Skills | 818 structured cybersecurity skills mapped to MITRE ATT&CK, NIST CSF 2.0 and four other frameworks: technique writeups, detection, compliance controls. | Apache-2.0 | 50 MB | Studying a technique or mapping it to a framework, and writing detection or control evidence. |
+| `security/noorqureshi-security-skills` | https://github.com/NoorQureshi/security-skills | 206 security skills: Active Directory attacks and abuse, web and cloud, CTF and bug bounty playbooks. | MIT | 4 MB | An authorized pentest or a CTF where you want the playbook for one technique. |
+| `security/elementalsouls-claude-bughunter` | https://github.com/elementalsouls/Claude-BugHunter | 85 skills and 16 commands for bug bounty and external red team work, including an APK red-team pipeline. | MIT | 7 MB | Bug bounty, or a security review of an app you are allowed to test. |
+
+## Game development
+
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `gamedev/gamedev-skills-awesome-gamedev-agent-skills` | https://github.com/gamedev-skills/awesome-gamedev-agent-skills | 80 game-dev skills with a router that picks for Godot, Unity or Unreal: behaviour trees and utility AI, audio design, level and systems disciplines. | Apache-2.0 | 6 MB | Making a game and you want the engine-agnostic craft skills rather than one engine's API. |
+| `gamedev/jame581-godotprompter` | https://github.com/jame581/GodotPrompter | 70 skills for Godot 4.x: scene and script patterns, 2D and 3D workflows, release steps. | MIT | 7 MB | Building in Godot 4. |
+
+## Desktop apps
+
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `desktop/fxckcode-tauri-skills` | https://github.com/fxckcode/tauri-skills | Nine skills for Tauri: architecture, frontend, mobile targets, security. | MIT | 172 KB | Building a Tauri desktop app. |
+| `desktop/agmmnn-desktop-feel` | https://github.com/agmmnn/desktop-feel | 11 skills that stop Electron and Tauri apps from feeling like websites: density, native conventions, a desktop-feel audit. | MIT | 380 KB | The app works but looks like a web page in a window. |
+
 ## What is not here
 
 - GPL and AGPL packs, and repos with no licence file, are linked only. Copying them into a public repo would force their terms onto everything here.
 - Nothing was copied from a repo whose copy was over 40 MB; those stay as links.
-- No dedicated skill was found for Kotlin backend services, for Android Play Console API automation beyond the two Play packs above, for Xcode project generation, or for C and C++ toolchains. If one turns up later, add a row and a folder.
+- No dedicated skill was found for Kotlin backend services, for Android Play Console API automation beyond the two Play packs, for Xcode project generation, or for C and C++ toolchains.
+- Stale repos are left out on purpose: anything whose last push is more than about a year old does not go in, however many stars it has.
