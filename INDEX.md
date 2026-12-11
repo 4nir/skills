@@ -1,8 +1,8 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 530 entries: 449 copied into this repo, 81 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 550 entries: 469 copied into this repo, 81 linked.
 
-- 449 repos are copied into this repo, each with its own LICENSE file. 110 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 469 repos are copied into this repo, each with its own LICENSE file. 110 files carry redacted example credentials; see LOCAL-CHANGES.md.
 - 81 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
@@ -29,6 +29,10 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Build a Python backend | `languages/full-stack-skills-python-skills`, `languages/vivekshevale-eight-eye` |
 | Build a Node or TypeScript backend | `languages/hasaneks-node-craft` |
 | Write or review Rust | `languages/morganlinton-beautifulrust`, `languages/leonardomso-rust-skills` |
+| Work in .NET or C# | `languages/postpartum-genushyacinthus29-dotnet-skills`, `languages/faysilalshareef-dotnet-ai-kit` |
+| Work in Kotlin Multiplatform | `android/felipechaux-kmp-compose-multiplatform-skill`, `android/kushpawan-kmp-mobile-skills` |
+| Design a gRPC API | `backend/rustlanglatam-aip-proto` |
+| Automate a website | `web/browser-act-skills` |
 | Write a Python service | `backend/denyszhak-pystack-skills`, `backend/saizul-python-dev-skills` |
 | Work on Redis | `databases/redis-agent-skills`, `databases/upstash-skills` |
 | Work on MySQL or MariaDB | `databases/mariadb-skills`, `databases/evgeniypatlan-percona-mysql-skills` |
@@ -317,6 +321,11 @@ Linked only:
 | `android/android-skills` | https://github.com/android/skills | 44 official Android skills: adaptive layouts, AGP 9 upgrade, the Android CLI, Automotive, intent and JNI security, permissions, profiler, ANR audit, app functions. | Apache-2.0 | 3 MB | Any Android platform work where you want Google own guidance. |
 | `android/mertkanfirlar-claude-mobile-skills` | https://github.com/MertkanFirlar/claude-mobile-skills | Five React Native skills: signed Android release, Play Store shipping, AdMob integration, debug build failures, new architecture migration. | MIT | 105 KB | Shipping a React Native app to Play. |
 | `android/sunvali-play-store-review-skill` | https://github.com/sunvali/play-store-review-skill | One skill that checks an Android app against Google Play policies and release requirements before upload. | MIT | 871 KB | Before a Play Store submission. |
+| `android/felipechaux-kmp-compose-multiplatform-skill` | https://github.com/felipechaux/kmp-compose-multiplatform-skill | One skill for Kotlin and Compose Multiplatform with clean architecture, Koin, Ktor and Room. | MIT | 109 KB | Starting a KMP app. |
+| `android/kushpawan-kmp-mobile-skills` | https://github.com/Kushpawan/kmp-mobile-skills | 39 KMP skills: Android-to-KMP migration, Compose screens, navigation, localisation, UI testing, design system components, build failure triage. | Apache-2.0 | 1.1 MB | Shipping a KMP app on both stores. |
+| `android/sosmex-kmp-spec-driven-skills` | https://github.com/SOSMex/kmp-spec-driven-skills | Two skills for spec-driven Kotlin Multiplatform design and a proof-of-parity check across platforms. | Apache-2.0 | 864 KB | Keeping Android and iOS behaviour in step. |
+| `android/malpv-kmp-skills-plugin` | https://github.com/MALPV/kmp-skills-plugin | 9 KMP and Compose Multiplatform skills: modular architecture, Koin, Ktor, Room, navigation, encrypted storage, presentation, mobile design. | MIT | 68 KB | KMP architecture decisions. |
+| `android/ronyaburaihan-android-kmp-development` | https://github.com/ronyaburaihan/android-kmp-development | One skill that keeps agents reliable on existing Android and KMP codebases rather than greenfield demos. | MIT | 814 KB | Joining an existing Android or KMP codebase. |
 
 Linked only:
 
@@ -355,6 +364,9 @@ Linked only:
 | `ios/jasoncolapietro-ios-app-dev-skills` | https://github.com/JasonColapietro/ios-app-dev-skills | 7 skills to turn a website into a shipped iOS app: SwiftUI product, Capacitor shell, screenshots, ASO launch, App Store release. | MIT | 1 MB | Shipping an iOS app fast. |
 | `ios/grapeot-ios-development-skill` | https://github.com/grapeot/ios-development-skill | Skills for iOS development from the command line: simulator testing, running on a paired device, watch development, App Store release. | MIT | 103 KB | Testing iOS builds from a terminal. |
 | `ios/hristo2612-aso-cli` | https://github.com/hristo2612/aso-cli | 8 App Store Optimisation skills plus a local CLI: keyword research and difficulty, ranks, conversion, localisation, metadata audit. | MIT | 188 KB | Improving App Store discovery. |
+| `ios/talissonvitorino-kmp-ios-skills` | https://github.com/TalissonVitorino/kmp-ios-skills | 108 skills for Kotlin Multiplatform and iOS: Android patterns, Koin DI, intent security, profiler work, accessibility, ActivityKit, analytics. | MIT | 1.5 MB | KMP work that spans Android and iOS. |
+| `ios/sorunokoe-swift-kmp-skill` | https://github.com/sorunokoe/swift-kmp-skill | One skill for the Kotlin Multiplatform to Swift bridge layer. | MIT | 100 KB | Exposing Kotlin code to Swift. |
+| `ios/sorunokoe-swiftui-compose-skill` | https://github.com/sorunokoe/swiftui-compose-skill | One skill for bidirectional Compose Multiplatform and SwiftUI interop. | MIT | 82 KB | Mixing SwiftUI and Compose. |
 
 Linked only:
 
@@ -424,6 +436,7 @@ Linked only:
 | `web/d9beud-symfony-skills` | https://github.com/d9beuD/symfony-skills | 8 Symfony 8.1 skills built from the official docs: basics, advanced, architecture, security, frontend, production, utilities, AI. | MIT | 76 KB | Symfony from the docs. |
 | `web/bkr-57-symfony-ux-skills` | https://github.com/BKR-57/symfony-ux-skills | 5 Symfony UX skills: Twig components, Live Components, Turbo, Stimulus. | MIT | 630 KB | Symfony frontend work. |
 | `web/fabiojonathanarifin-mobile-release` | https://github.com/fabiojonathanarifin/mobile-release | One skill with an EAS preflight for a first Expo submission to the App Store or Google Play. | MIT | 30 KB | Submitting an Expo app. |
+| `web/browser-act-skills` | https://github.com/browser-act/skills | 103 browser-automation skills plus a CLI built for agents: site-specific flows for Amazon, Airbnb, 1688 and more, with anti-bot handling and human handoff. | MIT | 2.5 MB | Automating a website with an agent. |
 
 Linked only:
 
@@ -491,6 +504,14 @@ Per-language and per-framework packs. These are the ones to install when the wor
 | `languages/altair-bueno-effective-rust` | https://github.com/Altair-Bueno/effective-rust | One skill that steers agents toward idiomatic Rust: reuse std and known crates, the patterns and antipatterns that matter. | Apache-2.0 | 92 KB | Writing idiomatic Rust. |
 | `languages/rizalaslams-laravel-rust-skill` | https://github.com/rizalaslams/laravel-rust-skill | One skill for Laravel-style Rust on Axum, Tokio and SQLx. | MIT | 41 KB | Building a Rust web API with Laravel habits. |
 | `languages/embedded-unfiltered-embedded-ai-skills` | https://github.com/embedded-unfiltered/embedded-ai-skills | 45 embedded skills: STM32 and ESP32 drivers, FreeRTOS, Cortex-M fault analysis, bootloader OTA, cellular, Bluetooth, cross-compilation, datasheet analysis, CI. | Apache-2.0 | 201 KB | Firmware and IoT work. |
+| `languages/dotnet-arcade-skills` | https://github.com/dotnet/arcade-skills | 15 skills from the .NET team for its own repos: MSBuild binlog failure analysis, BinSkim scans, CI crash dumps, Helix investigations, cross-repo validation. | MIT | 659 KB | Debugging .NET build infrastructure. |
+| `languages/postpartum-genushyacinthus29-dotnet-skills` | https://github.com/Postpartum-genushyacinthus29/dotnet-skills | 83 .NET skills: ASP.NET Core, EF Core, Blazor, MAUI, Aspire, analyzers, architecture, profiling. | MIT | 3.7 MB | Any .NET feature work. |
+| `languages/svetkis-agentic-acceptance-dotnet` | https://github.com/svetkis/agentic-acceptance-dotnet | 32 acceptance skills for agent-written .NET code: API design audit, allocation budgets, complexity, DBA and business risk audits, code review. | MIT | 2.4 MB | Accepting agent-written .NET code. |
+| `languages/faysilalshareef-dotnet-ai-kit` | https://github.com/FaysilAlshareef/dotnet-ai-kit | 124 skills, 13 agents and 27 commands across the .NET lifecycle: ADRs, aggregates, architectural fitness, Aspire orchestration, API docs, audits. | MIT | 13 MB | A full .NET workflow. |
+| `languages/dprakash2101-dotnet-production-agent-skills` | https://github.com/dprakash2101/dotnet-production-agent-skills | 39 .NET skills aimed at production: API contract safety, endpoint deprecation, background services, dependency management, deployment readiness, bug investigation. | MIT | 319 KB | Hardening a .NET service. |
+| `languages/vzubcu-dotnet-48-master-architect-skill` | https://github.com/vzubcu/dotnet-48-master-architect-skill | One orchestrator with six sub-agents for .NET Framework 4.8 legacy work: desktop, web, data. | MIT | 228 KB | Maintaining a .NET Framework app. |
+| `languages/tunahanaliozturk-secure-dotnet-skills` | https://github.com/tunahanaliozturk/secure-dotnet-skills | 16 judgement-style .NET skills for Azure: security and EF Core review, auth flows, async concurrency, container deployment, dependency supply chain. | MIT | 209 KB | Security review of a .NET app. |
+| `languages/mishamx-go-service-forge` | https://github.com/mishamx/go-service-forge | One skill that scaffolds production Go services, workers and CLIs with Cobra and Viper. | MIT | 67 KB | Starting a Go service. |
 
 Linked only:
 
@@ -524,6 +545,8 @@ Linked only:
 | `backend/kulykivska-claude-plugins` | https://github.com/kulykivska/claude-plugins | 19 plugins used daily across a Python backend, React app and SwiftUI client: feature change, debug, deploy, conversion review, engineering standards, app factory. | MIT | 633 KB | A multi-stack product team setup. |
 | `backend/alcadramin-backslop` | https://github.com/Alcadramin/backslop | 8 skills plus a dependency-free diff scanner that catch backend code agents write before they claim done: fake-done loops, N+1 queries, swallowed errors, structure. | MIT | 548 KB | Reviewing backend work an agent finished. |
 | `backend/ithummanoid-grpc-testkit-testing` | https://github.com/ItHummanoid/grpc-testkit-testing | One skill for writing pytest tests for gRPC services with grpc-testkit. | MIT | 15 KB | Testing a gRPC service. |
+| `backend/rustlanglatam-aip-proto` | https://github.com/RustLangLatam/aip-proto | Two skills to design and audit protobuf and gRPC APIs against Google's API Improvement Proposals. | MIT | 45 KB | Designing a gRPC API. |
+| `backend/divyesh01-secure-review-skills` | https://github.com/divyesh01/secure-review-skills | 4 evidence-first API authorisation review skills: BOLA and BFLA coverage for REST and GraphQL, threat modelling, security test plans. | MIT | 742 KB | Reviewing API authorisation. |
 
 Linked only:
 
@@ -893,6 +916,7 @@ Linked only:
 | `gamedev/flxnsee-gamedev-toolkit` | https://github.com/flxnsee/gamedev-toolkit | 21 game-dev skills across Godot, Unity, Unreal, Roblox and Blender, plus checks that run on build: game feel, perf budget, localisation, headless CI. | MIT | 933 KB | Multi-engine game projects. |
 | `gamedev/ilyasgamedev-codex-gamedev-kit` | https://github.com/IlyasGamedev/codex-gamedev-kit | 49 agents and 74 game-dev skills: art bible, asset specs and audits, balance checks, bug triage, architecture review. | MIT | 2.7 MB | Running a game project with Codex. |
 | `gamedev/thomaslimited-game-shipping-skills` | https://github.com/thomaslimited/game-shipping-skills | 5 skills for shipping mobile games: in-app purchases, ads, auth, store listings, release pipelines. | MIT | 68 KB | Shipping a mobile game. |
+| `gamedev/vuthelong-unity-csharp-skills` | https://github.com/vuthelong/unity-csharp-skills | 90 Unity 6 and C# skills: Addressables, animation and sequencer, audio mixers, Blender pipeline, 2D pixel-perfect, accessibility, codebase audit. | MIT | 2.1 MB | Unity 6 projects. |
 
 Linked only:
 

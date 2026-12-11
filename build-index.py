@@ -58,6 +58,10 @@ PICK = """| I am about to | Start with |
 | Build a Python backend | `languages/full-stack-skills-python-skills`, `languages/vivekshevale-eight-eye` |
 | Build a Node or TypeScript backend | `languages/hasaneks-node-craft` |
 | Write or review Rust | `languages/morganlinton-beautifulrust`, `languages/leonardomso-rust-skills` |
+| Work in .NET or C# | `languages/postpartum-genushyacinthus29-dotnet-skills`, `languages/faysilalshareef-dotnet-ai-kit` |
+| Work in Kotlin Multiplatform | `android/felipechaux-kmp-compose-multiplatform-skill`, `android/kushpawan-kmp-mobile-skills` |
+| Design a gRPC API | `backend/rustlanglatam-aip-proto` |
+| Automate a website | `web/browser-act-skills` |
 | Write a Python service | `backend/denyszhak-pystack-skills`, `backend/saizul-python-dev-skills` |
 | Work on Redis | `databases/redis-agent-skills`, `databases/upstash-skills` |
 | Work on MySQL or MariaDB | `databases/mariadb-skills`, `databases/evgeniypatlan-percona-mysql-skills` |
