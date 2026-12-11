@@ -1,0 +1,57 @@
+# Skills library
+
+مكتبة مهارات جاهزة للاستخدام في أي تطبيق أو مشروع، متجمعة من جيت هاب في مكان واحد.
+
+A working library of agent skills (SKILL.md packs) for building apps and software: Android and Kotlin, iOS and Swift, Flutter, web, backend, design, testing, release and CI. Every pack here is a copy of a public GitHub repo, kept so a build can start from good guidance instead of a blank chat.
+
+- **Start at [INDEX.md](INDEX.md).** It lists every pack with its source, licence and when to use it, plus a "pick by task" table.
+- 50 packs are copied into this repo, each with its own LICENSE. Seven files carry redacted example credentials, listed in [LOCAL-CHANGES.md](LOCAL-CHANGES.md).
+- 19 more are linked in INDEX.md only, because their licence does not allow copying or the repo is too big.
+
+## Layout
+
+```
+android/    Kotlin, Jetpack Compose, Gradle, Android release
+ios/        SwiftUI, UIKit, SwiftData, macOS apps
+flutter/    Flutter and Dart
+web/        React, Next.js, TypeScript, motion, front end performance
+backend/    Supabase, databases, services, Kubernetes
+design/     UI/UX and diagram design systems
+testing/    Playwright, QA process, accessibility testing
+release-ci/ App Store, Google Play, GitHub Actions
+general/    planning, review, security, context engineering
+sources.tsv area, repo, vendored or linked, licence, pinned commit
+LOCAL-CHANGES.md  the seven files whose example credentials were redacted
+sync.sh     refresh the copies from upstream
+```
+
+Folder names are `<owner>-<repo>` from GitHub, lowercased.
+
+## Using a pack
+
+Copy the skill folder you need into the project, then let the agent pick it up:
+
+```
+.claude/skills/<skill-name>/SKILL.md     # Claude Code
+.agents/skills/<skill-name>/SKILL.md     # Codex, Cursor, Copilot and other Agent Skills readers
+```
+
+Copy the single skill, not the whole pack, unless the pack's README says otherwise. Several packs keep skills one level down (`skills/`, `.github/skills/`, `plugins/<plugin>/skills/`).
+
+## Licences
+
+Each copied pack keeps its own LICENSE and copyright. Nothing here relicenses anyone's work: MIT and Apache-2.0 packs are copied as they are, and packs with a custom, GPL or missing licence are linked in INDEX.md instead. If you reuse a pack in something you ship, follow its licence.
+
+## Provenance and refreshing
+
+Collected Dec 11, 2026. `sources.tsv` records the commit each copy came from, so a diff against upstream is always possible. To refresh:
+
+```
+./sync.sh
+```
+
+It re-clones every vendored row of `sources.tsv` at the latest commit, drops `.git`, prunes files over 2 MB, and prints the linked-only rows so they can be checked by hand. Review the diff before committing: upstream packs change.
+
+## Related
+
+`4nir/design-skills` holds the original two design skills (apple-design-skill, ui-ux-pro-max-skill) that started this collection. Both are also copied here under `design/`.
