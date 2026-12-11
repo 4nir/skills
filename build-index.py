@@ -29,6 +29,7 @@ AREAS = [
     ("testing", "Testing and QA", ""),
     ("release-ci", "Release and CI", ""),
     ("apis", "APIs and API collections", "Directories of public APIs, lists of services with free tiers, and agent skills for working with an API of your own. The big lists are plain markdown, so a grep is the fastest way in: `grep -i -A2 \"weather\" apis/public-apis-public-apis/README.md`."),
+    ("mcp", "MCP servers and packs", "Model Context Protocol servers, directories of them, and skill packs built on top of them. The directories are lists; the servers are installed from their own repo or npm, which is why most are linked."),
     ("data-ml", "Data and ML", ""),
     ("security", "Security", "These packs document offensive techniques. Use them only on systems you own or are authorized to test."),
     ("gamedev", "Game development", ""),
@@ -66,6 +67,8 @@ PICK = """| I am about to | Start with |
 | Make a game | `gamedev/gamedev-skills-awesome-gamedev-agent-skills`, `gamedev/jame581-godotprompter` |
 | Build a desktop app | `desktop/fxckcode-tauri-skills`, `desktop/agmmnn-desktop-feel` |
 | Work with data or a model | `data-ml/aiopshwang-data-analysis-ml-agent-skills`, `data-ml/ml4t-skills` |
+| Connect an agent to a service over MCP | `mcp/wong2-awesome-mcp-servers`, `mcp/punkpeye-awesome-remote-mcp-servers` |
+| Check a third-party skill or MCP server before installing it | https://github.com/NVIDIA/SkillSpector |
 | Find a public API for something | `apis/public-apis-public-apis`, `apis/marcelscruz-public-apis` |
 | Pick a service with a free tier | `apis/255kb-stack-on-a-budget` |
 | Give an agent a real API to call | `apis/neutree-ai-openapi-to-skills`, `apis/speakeasy-api-sdk-generation-skills` |"""

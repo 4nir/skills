@@ -105,3 +105,15 @@ databases	Chris-Graffagnino/database-design	vendored	MIT	fa07bd7f80ae
 databases	qdrant/skills	vendored	Apache-2.0	256352348c58
 backend	apollographql/skills	vendored	MIT	02e1fc572a83
 backend	wundergraph/graphql-federation-skill	vendored	Apache-2.0	966c31a172c7
+mcp	microsoft/skills	vendored	MIT	97ff865966d6
+mcp	google-labs-code/stitch-skills	vendored	Apache-2.0	953d8f86cb1d
+mcp	wong2/awesome-mcp-servers	vendored	MIT	39eb1d76d76e
+mcp	punkpeye/awesome-remote-mcp-servers	vendored	MIT	f9d3c6cdff10
+mcp	yctimlin/mcp_excalidraw	vendored	MIT	4104b33b0c8b
+mcp	punkpeye/awesome-mcp-servers	link-only	MIT	f4bde9c68903
+mcp	aws/agent-toolkit-for-aws	link-only	Apache-2.0	1d88ac4e73ec
+mcp	ChromeDevTools/chrome-devtools-mcp	link-only	Apache-2.0	8581652e14b9
+mcp	upstash/context7	link-only	MIT	bd79dd99ee92
+mcp	NVIDIA/SkillSpector	link-only	Apache-2.0	59827668ac62
+mcp	TensorBlock/awesome-mcp-servers	link-only	MIT	3bd418be4ec3
+mcp	chatmcp/mcpso	link-only	Apache-2.0	e14f33850f44

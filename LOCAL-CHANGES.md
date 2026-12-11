@@ -1,10 +1,10 @@
 # Local changes
 
-Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 33 files that were edited before publishing.
+Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 37 files that were edited before publishing.
 
 GitHub refuses a push that contains strings shaped like live API keys, and these upstream files use real-looking example credentials in their documentation, tests and secret-scanning fixtures. Only the credential-shaped literal was replaced, with a placeholder (`sk_live_EXAMPLE_REDACTED`, `AKIAEXAMPLEREDACT`, `ghp_EXAMPLE_REDACTED`, `github_pat_EXAMPLE_REDACTED`, `xoxb-EXAMPLE-REDACTED`). Nothing else in those files changed. Diff against upstream to confirm.
 
-Most of them are in the security and backend packs, which is expected: a secret scanner, or a skill about secret handling, has to contain fake secrets to illustrate the rule.
+Most of them sit in the security, backend and MCP packs, which is expected: a secret scanner, or a skill about secret handling, has to contain fake secrets to illustrate the rule.
 
 | File | What was replaced |
 | --- | --- |
@@ -22,6 +22,10 @@ Most of them are in the security and backend packs, which is expected: a secret 
 | `languages/asyrafhussin-agent-skills/skills/technical-debt/AGENTS.md` | AWS-shaped access key id, Stripe-shaped example key |
 | `languages/asyrafhussin-agent-skills/skills/technical-debt/rules/security-secrets-in-code.md` | AWS-shaped access key id, Stripe-shaped example key |
 | `languages/samber-cc-skills-golang/skills/golang-security/references/secrets.md` | AWS-shaped access key id |
+| `mcp/microsoft-skills/.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/experts/bridge/rest-only-integration-ts.md` | Slack-shaped bot token |
+| `mcp/microsoft-skills/.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/experts/deploy/aws-bot-deploy-ts.md` | Slack-shaped bot token |
+| `mcp/microsoft-skills/.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/experts/deploy/azure-bot-deploy-ts.md` | Slack-shaped bot token |
+| `mcp/microsoft-skills/.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/toolkit/environments.md` | Slack-shaped bot token |
 | `security/elementalsouls-claude-bughunter/docs/verification/phase2j-cloud-localstack.md` | AWS-shaped access key id, Stripe-shaped example key |
 | `security/elementalsouls-claude-bughunter/engine/test_verifier.py` | AWS-shaped access key id |
 | `security/elementalsouls-claude-bughunter/engine/test_verifier_redaction.py` | AWS-shaped access key id |

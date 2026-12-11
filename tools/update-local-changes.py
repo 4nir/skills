@@ -1,0 +1,88 @@
+#!/usr/bin/env python3
+"""Redact credential-shaped strings in the copied files and rewrite LOCAL-CHANGES.md.
+
+GitHub's push protection refuses commits that contain strings shaped like live API
+keys. Upstream skill packs often use real-looking example keys in their docs,
+tests and secret-scanning fixtures, so the literal is replaced with a placeholder
+and every edit is recorded here. Nothing else in those files changes.
+
+Idempotent: already-redacted text no longer matches. Run it before every commit.
+
+  python3 tools/update-local-changes.py
+"""
+import os
+import re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SKIP_DIRS = {".git"}
+
+PATTERNS = [
+    (re.compile(r"sk_live_[A-Za-z0-9]{10,}"), "sk_live_EXAMPLE_REDACTED", "Stripe-shaped example key"),
+    (re.compile(r"sk_test_[A-Za-z0-9]{10,}"), "sk_test_EXAMPLE_REDACTED", "Stripe-shaped test key"),
+    (re.compile(r"ghp_[A-Za-z0-9]{20,}"), "ghp_EXAMPLE_REDACTED", "GitHub-shaped token"),
+    (re.compile(r"github_pat_[A-Za-z0-9_]{20,}"), "github_pat_EXAMPLE_REDACTED", "GitHub fine-grained token"),
+    (re.compile(r"AKIA[0-9A-Z]{16}"), "AKIAEXAMPLEREDACT", "AWS-shaped access key id"),
+    (re.compile(r"xox[baprs]-[A-Za-z0-9-]{10,}"), "xoxb-EXAMPLE-REDACTED", "Slack-shaped bot token"),
+]
+
+GENERATED = {"LOCAL-CHANGES.md"}
+
+
+def existing():
+    out = {}
+    path = os.path.join(ROOT, "LOCAL-CHANGES.md")
+    if not os.path.exists(path):
+        return out
+    for line in open(path, encoding="utf-8"):
+        if line.startswith("| `"):
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if len(cells) >= 2:
+                out[cells[0].strip("`")] = set(x.strip() for x in cells[1].split(","))
+    return out
+
+
+def main():
+    changed = existing()
+    for root, dirs, files in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
+        for fn in files:
+            path = os.path.join(root, fn)
+            rel = os.path.relpath(path, ROOT)
+            if rel in GENERATED or not os.path.isfile(path) or os.path.islink(path):
+                continue
+            try:
+                text = open(path, encoding="utf-8", errors="ignore").read()
+            except OSError:
+                continue
+            new, hits = text, set()
+            for rx, rep, label in PATTERNS:
+                replaced = rx.sub(rep, new)
+                if replaced != new:
+                    hits.add(label)
+                    new = replaced
+            if new != text:
+                open(path, "w", encoding="utf-8").write(new)
+                changed[rel] = hits
+                print("redacted", rel)
+
+    rows = "\n".join(f"| `{p}` | {', '.join(sorted(h))} |" for p, h in sorted(changed.items()))
+    body = f"""# Local changes
+
+Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except {len(changed)} files that were edited before publishing.
+
+GitHub refuses a push that contains strings shaped like live API keys, and these upstream files use real-looking example credentials in their documentation, tests and secret-scanning fixtures. Only the credential-shaped literal was replaced, with a placeholder (`sk_live_EXAMPLE_REDACTED`, `AKIAEXAMPLEREDACT`, `ghp_EXAMPLE_REDACTED`, `github_pat_EXAMPLE_REDACTED`, `xoxb-EXAMPLE-REDACTED`). Nothing else in those files changed. Diff against upstream to confirm.
+
+Most of them sit in the security, backend and MCP packs, which is expected: a secret scanner, or a skill about secret handling, has to contain fake secrets to illustrate the rule.
+
+| File | What was replaced |
+| --- | --- |
+{rows}
+
+If you need the original text, fetch it from the upstream repo at the commit in `sources.tsv`.
+"""
+    open(os.path.join(ROOT, "LOCAL-CHANGES.md"), "w", encoding="utf-8").write(body)
+    print(f"{len(changed)} files documented")
+
+
+if __name__ == "__main__":
+    main()

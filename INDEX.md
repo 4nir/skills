@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 106 entries: 81 copied into this repo, 25 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 118 entries: 86 copied into this repo, 32 linked.
 
-- 81 repos are copied into this repo, each with its own LICENSE file. 33 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 25 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 86 repos are copied into this repo, each with its own LICENSE file. 37 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 32 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -40,6 +40,8 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Make a game | `gamedev/gamedev-skills-awesome-gamedev-agent-skills`, `gamedev/jame581-godotprompter` |
 | Build a desktop app | `desktop/fxckcode-tauri-skills`, `desktop/agmmnn-desktop-feel` |
 | Work with data or a model | `data-ml/aiopshwang-data-analysis-ml-agent-skills`, `data-ml/ml4t-skills` |
+| Connect an agent to a service over MCP | `mcp/wong2-awesome-mcp-servers`, `mcp/punkpeye-awesome-remote-mcp-servers` |
+| Check a third-party skill or MCP server before installing it | https://github.com/NVIDIA/SkillSpector |
 | Find a public API for something | `apis/public-apis-public-apis`, `apis/marcelscruz-public-apis` |
 | Pick a service with a free tier | `apis/255kb-stack-on-a-budget` |
 | Give an agent a real API to call | `apis/neutree-ai-openapi-to-skills`, `apis/speakeasy-api-sdk-generation-skills` |
@@ -260,6 +262,30 @@ Linked only:
 | https://github.com/arainho/awesome-api-security | API security tools and resources: testing, fuzzing, auth, gateways. | GPL-3.0 | 255 KB | Security-testing an API you own. | Copyleft. |
 | https://github.com/Lap-Platform/LAP | "Agent-Native API" spec plus two skills: describe an API so agents can call it. | Apache-2.0 | 7.6 MB | You want an API your own agent can consume. | Large example specs; kept linked. |
 | https://github.com/apifox/apifox-cli-skills | Eight skills for the Apifox CLI: API projects, tests, environments. | No licence file | 8 skills | You already use Apifox. | No licence to copy. |
+
+## MCP servers and packs
+
+Model Context Protocol servers, directories of them, and skill packs built on top of them. The directories are lists; the servers are installed from their own repo or npm, which is why most are linked.
+
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `mcp/microsoft-skills` | https://github.com/microsoft/skills | 216 skills, MCP servers and custom agents from Microsoft: Azure, AKS, App Insights, the Agent Framework, .NET and SDK grounding. | MIT | 23 MB | Any Azure or Microsoft stack work, or when you need an MCP server for an Azure service. |
+| `mcp/google-labs-code-stitch-skills` | https://github.com/google-labs-code/stitch-skills | 16 skills for the Stitch MCP server: generate a design, extract design.md, code to design, React, React Native and Vite dashboards. | Apache-2.0 | 489 KB | Turning a design into code, or existing code into a design system, with Stitch. |
+| `mcp/wong2-awesome-mcp-servers` | https://github.com/wong2/awesome-mcp-servers | Curated list of MCP servers, one line each, grouped by what they connect to. | MIT | 702 KB | Browsing which MCP servers exist for a service you already use. |
+| `mcp/punkpeye-awesome-remote-mcp-servers` | https://github.com/punkpeye/awesome-remote-mcp-servers | Directory of remote MCP servers you connect to without running anything locally. | MIT | 6 MB | You want a hosted MCP server instead of a local one. |
+| `mcp/yctimlin-mcp-excalidraw` | https://github.com/yctimlin/mcp_excalidraw | Excalidraw MCP server plus a skill: create, edit and export diagrams programmatically. | MIT | 4 MB | Drawing architecture or flow diagrams from a prompt. |
+
+Linked only:
+
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/punkpeye/awesome-mcp-servers | The largest MCP server directory, thousands of entries with search. | MIT | 680 MB | Searching the whole MCP ecosystem. | Too large to copy. |
+| https://github.com/aws/agent-toolkit-for-aws | Official AWS MCP servers, 234 skills and plugins: build, deploy, debug, harden and optimize agents on AWS. | Apache-2.0 | 22 MB | Shipping anything on AWS. | Servers install from source; kept linked. |
+| https://github.com/ChromeDevTools/chrome-devtools-mcp | Chrome DevTools MCP server with 8 skills: performance traces, LCP, memory leaks, cookies, accessibility debugging. | Apache-2.0 | 15 MB | Debugging how a web app behaves at runtime, from an agent. | Server code; install from npm. |
+| https://github.com/upstash/context7 | Context7: current library documentation for agents, as an MCP server plus 4 skills. | MIT | 53 MB | The agent needs current docs for a library instead of its training memory. | Service plus server code. |
+| https://github.com/NVIDIA/SkillSpector | Security scanner for agent skills and MCP servers: malicious patterns, prompt injection, over-privileged tools, with 34 test fixtures. | Apache-2.0 | 18 MB | Before installing a third-party skill or MCP server. | Scanner code; run from source. |
+| https://github.com/TensorBlock/awesome-mcp-servers | Community MCP server index with install-config previews and a public API. | MIT | 27 MB | You want install snippets rather than bare links. | Large generated index. |
+| https://github.com/chatmcp/mcpso | Directory site for MCP servers. | Apache-2.0 | 776 KB | Browsing MCP servers in a web UI. | Site code, not a reusable pack. |
 
 ## Data and ML
 
