@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.1",
+  "id": "night-operations",
+  "name": "Night Operations",
+  "mode": "dark",
+  "intent": "operations",
+  "ui": {
+    "background": "#121C25", "surface": "#1C2A36", "text": "#EEF5F9",
+    "mutedText": "#ADBFCB", "border": "#3A5060", "accent": "#63D8BE",
+    "accentText": "#0D2823", "focusRing": "#84C8FF",
+    "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+    "radiusPx": 8, "spacingPx": 8
+  },
+  "cartography": {
+    "land": "#1C2C36", "water": "#0C1A23", "park": "#243F3B",
+    "road": "#3B505B", "roadCasing": "#101B22", "boundary": "#5F7A80",
+    "label": "#C2D4D9", "labelHalo": "#1C2C36",
+    "categorical": ["#63D8BE", "#F2B870", "#A8B1FF", "#F29AB7"],
+    "sequential": ["#21413D", "#2C675A", "#3C9580", "#63C3A6", "#AAE8CE"],
+    "route": { "color": "#63D8BE", "casingColor": "#122820", "widthPx": 4, "casingWidthPx": 7 },
+    "site": { "color": "#63D8BE", "radiusPx": 6, "strokeColor": "#15262C", "strokeWidthPx": 2 },
+    "selection": { "color": "#FFFFFF", "haloColor": "#15262C", "widthPx": 3, "keepClassVisible": true },
+    "area": { "fillOpacity": 0.5, "boundaryColor": "#5F7A80", "boundaryWidthPx": 1 },
+    "missing": { "color": "#3A4A52", "fillOpacity": 0.55, "pattern": "cross-hatch", "label": "无数据" },
+    "diverging": { "ramp": ["#7FD0F2", "#3D7E9C", "#1C2C36", "#C08A4E", "#F2C57C"], "midpoint": "mean" },
+    "classes": [
+      { "id": "配送站", "color": "#63D8BE" },
+      { "id": "集散点", "color": "#A8B1FF" },
+      { "id": "驿站", "color": "#F2B870" }
+    ],
+    "states": { "hover": "#84C8FF", "alert": "#FF8A7A", "disabled": "#5C6E78" },
+    "labels": { "sizePx": 12, "haloWidthPx": 2, "density": "sparse" },
+    "scale": { "detailBelowMpp": 8, "overviewAboveMpp": 24 }
+  }
+}

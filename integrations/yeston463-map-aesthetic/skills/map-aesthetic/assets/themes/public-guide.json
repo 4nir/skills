@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.1",
+  "id": "public-guide",
+  "name": "Public Guide",
+  "mode": "light",
+  "intent": "public",
+  "ui": {
+    "background": "#F0F3F8", "surface": "#FFFFFF", "text": "#172B46",
+    "mutedText": "#52657D", "border": "#CDD8E4", "accent": "#245C9C",
+    "accentText": "#FFFFFF", "focusRing": "#A25316",
+    "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+    "radiusPx": 12, "spacingPx": 8
+  },
+  "cartography": {
+    "land": "#F3F1EB", "water": "#C3DDED", "park": "#D7E7CE",
+    "road": "#FFFFFF", "roadCasing": "#DDD9CD", "boundary": "#A8B7C3",
+    "label": "#425970", "labelHalo": "#FFFFFF",
+    "categorical": ["#245C9C", "#94702C", "#5E7E45", "#885479"],
+    "sequential": ["#E1ECF6", "#B4CFE7", "#7CA9CF", "#477FAD", "#245C9C"],
+    "route": { "color": "#245C9C", "casingColor": "#FFFFFF", "widthPx": 4, "casingWidthPx": 7 },
+    "site": { "color": "#245C9C", "radiusPx": 7, "strokeColor": "#FFFFFF", "strokeWidthPx": 2 },
+    "selection": { "color": "#2C2C34", "haloColor": "#FFFFFF", "widthPx": 3, "keepClassVisible": true },
+    "area": { "fillOpacity": 0.55, "boundaryColor": "#A8B7C3", "boundaryWidthPx": 1 },
+    "missing": { "color": "#C6C6BF", "fillOpacity": 0.5, "pattern": "diagonal-hatch", "label": "无数据" },
+    "diverging": { "ramp": ["#1F5E86", "#9CC3DE", "#F2F1EC", "#E0AE86", "#9A4E22"], "midpoint": "mean" },
+    "classes": [
+      { "id": "配送站", "color": "#245C9C" },
+      { "id": "集散点", "color": "#5E7E45" },
+      { "id": "驿站", "color": "#94702C" }
+    ],
+    "states": { "hover": "#A25316", "alert": "#A62B22", "disabled": "#9AA6B2" },
+    "labels": { "sizePx": 13, "haloWidthPx": 2, "density": "balanced" },
+    "scale": { "detailBelowMpp": 8, "overviewAboveMpp": 24 }
+  }
+}

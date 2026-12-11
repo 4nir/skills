@@ -77,6 +77,12 @@ PICK = """| I am about to | Start with |
 | Fix slow or flaky CI | `release-ci/usejog-joggernaut`, `release-ci/yuwen-cool-actions-speedup` |
 | Write a skill of my own | `general/obra-superpowers` (`writing-skills`), `testing/jaktestowac-awesome-copilot-for-testers` (`creating-skills`) |
 | Run a security review on an app I own | `security/noorqureshi-security-skills`, `security/elementalsouls-claude-bughunter` |
+| Make a game in Unity | https://github.com/Unity-Technologies/skills, `gamedev/luccacerfz-character-factory-skills` |
+| Make a game in Unreal | `gamedev/quodsoler-unreal-engine-skills`, `gamedev/chongdashu-unreal-5.9-skill` |
+| Add map or routing features | `integrations/mapmapai-mapmap-agent-skills`, `integrations/yeston463-map-aesthetic` |
+| Drive a real browser tab | `web/tonyhzk-chrome-agent-skill` |
+| Work on WordPress or SEO | `web/jdevalk-skills`, https://github.com/WordPress/agent-skills |
+| Turn a PDF or DOCX into text | `general/zwt0204-scribe-md` |
 | Make a game | `gamedev/gamedev-skills-awesome-gamedev-agent-skills`, `gamedev/jame581-godotprompter` |
 | Build a desktop app | `desktop/fxckcode-tauri-skills`, `desktop/agmmnn-desktop-feel` |
 | Work with data or a model | `data-ml/aiopshwang-data-analysis-ml-agent-skills`, `data-ml/ml4t-skills` |

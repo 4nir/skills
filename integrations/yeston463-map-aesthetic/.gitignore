@@ -1,0 +1,21 @@
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.tmp/
+test-results/
+playwright-report/
+.DS_Store
+Thumbs.db
+evals/ab-reviews/*/replay/
+evals/ab-reviews/*/replay-settled/
+evals/ab-reviews/*/replay-final/
+citations.log
+
+# runtime scratch from the browser tooling and local servers
+.playwright-cli/
+output/srv.log

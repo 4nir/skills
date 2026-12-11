@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 161 entries: 118 copied into this repo, 43 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 176 entries: 128 copied into this repo, 48 linked.
 
-- 118 repos are copied into this repo, each with its own LICENSE file. 50 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 43 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 128 repos are copied into this repo, each with its own LICENSE file. 51 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 48 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -48,6 +48,12 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Fix slow or flaky CI | `release-ci/usejog-joggernaut`, `release-ci/yuwen-cool-actions-speedup` |
 | Write a skill of my own | `general/obra-superpowers` (`writing-skills`), `testing/jaktestowac-awesome-copilot-for-testers` (`creating-skills`) |
 | Run a security review on an app I own | `security/noorqureshi-security-skills`, `security/elementalsouls-claude-bughunter` |
+| Make a game in Unity | https://github.com/Unity-Technologies/skills, `gamedev/luccacerfz-character-factory-skills` |
+| Make a game in Unreal | `gamedev/quodsoler-unreal-engine-skills`, `gamedev/chongdashu-unreal-5.9-skill` |
+| Add map or routing features | `integrations/mapmapai-mapmap-agent-skills`, `integrations/yeston463-map-aesthetic` |
+| Drive a real browser tab | `web/tonyhzk-chrome-agent-skill` |
+| Work on WordPress or SEO | `web/jdevalk-skills`, https://github.com/WordPress/agent-skills |
+| Turn a PDF or DOCX into text | `general/zwt0204-scribe-md` |
 | Make a game | `gamedev/gamedev-skills-awesome-gamedev-agent-skills`, `gamedev/jame581-godotprompter` |
 | Build a desktop app | `desktop/fxckcode-tauri-skills`, `desktop/agmmnn-desktop-feel` |
 | Work with data or a model | `data-ml/aiopshwang-data-analysis-ml-agent-skills`, `data-ml/ml4t-skills` |
@@ -74,6 +80,7 @@ Some packs keep their skills one level down (`skills/<name>/SKILL.md`, `.github/
 | `general/addyosmani-agent-skills` | https://github.com/addyosmani/agent-skills | 26 engineering skills: performance-optimization, security-and-hardening, context-engineering, observability-and-instrumentation, browser-testing-with-devtools, constraint-driven-development, deprecation-and-migration, ci-cd-and-automation, idea-refine, using-agent-skills. | MIT | 4 MB | Cross-cutting quality work: hardening, perf budgets, telemetry, migrations, CI. |
 | `general/wshobson-agents` | https://github.com/wshobson/agents | 185 skills and plugins: agent-teams (multi-reviewer, parallel feature work, task coordination), database-design (postgresql-table-design), avoid-ai-writing, content-marketing, startup-business-analyst, more. Skills sit under `plugins/<plugin>/skills/`. | MIT | 14 MB | You want a specific discipline pack (Postgres schema design, multi-agent review) and do not mind browsing plugins. |
 | `general/karanb192-awesome-claude-skills` | https://github.com/karanb192/awesome-claude-skills | A verified catalogue of 50+ Claude skills with install instructions. | MIT | 303 KB | Browsing what skills exist before picking one. |
+| `general/zwt0204-scribe-md` | https://github.com/zwt0204/scribe-md | One skill that converts local PDF, DOCX, PPTX, EPUB, HTML and spreadsheets into Markdown. | MIT | 110 KB | You need a document as text before the agent can read it. |
 
 Linked only:
 
@@ -164,6 +171,9 @@ Linked only:
 | `web/justinebijupaul-frontend-ai-skills` | https://github.com/JustineBijuPaul/frontend-ai-skills | 70 numbered frontend skills: animation, pinned scroll, WebGL and GLSL shaders, image optimization, frontend performance, testing, visual regression, refactoring, data fetching. | MIT | 656 KB | A specific front-end effect or performance problem. |
 | `web/emilkowalski-skills` | https://github.com/emilkowalski/skills | 22 skills from Emil Kowalski: animate, choreograph, review-animations, prototype, pick-ui-library, break-ui, ask-emil, design engineering. | MIT | 1 MB | Motion, interaction detail, and picking a UI library. |
 | `web/leejpsd-typescript-react-nextjs-patterns` | https://github.com/leejpsd/typescript-react-nextjs-patterns | One skill: TypeScript, React and Next.js decision guides and hard rules. | MIT | 216 KB | You want short hard rules rather than a long course. |
+| `web/tonyhzk-chrome-agent-skill` | https://github.com/Tonyhzk/chrome-agent-skill | One skill for browser automation through a Chrome extension over WebSocket: navigate, click, type, screenshot. | Apache-2.0 | 5 MB | The agent has to drive a real browser tab. |
+| `web/velvetabyss-browser-agent-recorder` | https://github.com/VelvetAbyss/browser-agent-recorder | Records browser workflows and exports them as human SOPs or machine-readable skill packs. | MIT | 143 KB | Turning a manual web task into a repeatable skill. |
+| `web/jdevalk-skills` | https://github.com/jdevalk/skills | 12 skills from Joost de Valk: GitHub repos and profiles, WordPress and EmDash plugins, Astro SEO, metadata and readability checks, GitHub Actions. | MIT | 415 KB | SEO, metadata or WordPress plugin work. |
 
 Linked only:
 
@@ -172,6 +182,8 @@ Linked only:
 | https://github.com/pbakaus/impeccable | Design vocabulary for coding agents (27 skills): steer with polish, review with critique. | Apache-2.0 | 958 MB | You want the agent to talk about design precisely. | 981 MB. |
 | https://github.com/Nutlope/hallmark | Anti-AI-slop design skill for Claude Code, Cursor and Codex. | MIT | 228 MB | A page that should not look AI-generated. | 233 MB. |
 | https://github.com/Leonxlnx/taste-skill | Art direction, reference images, browser check for taste. | MIT | 182 MB | Art direction for a product or landing page. | 186 MB. |
+| https://github.com/wpacademy/wordpress-dev-skills | Three WordPress skills: plugin development, plugin review, theme development. | GPL-2.0 | 108 KB | Writing or reviewing a WordPress plugin. | Copyleft. |
+| https://github.com/WordPress/agent-skills | 20 official WordPress skills: blocks, block themes, plugins, wp-env, the Abilities API, the Interactivity API. | NOASSERTION | 268 KB | Block or plugin development on current WordPress. | Custom licence. |
 
 ## Languages and frameworks
 
@@ -251,6 +263,8 @@ Payments, email, auth, image and video generation, audio and transcription. Thes
 | `integrations/ai-coustics-skills` | https://github.com/ai-coustics/skills | Three official ai-coustics skills: speech enhancement, audio insight, and voice activity detection with per-block probabilities and speech segments. | MIT | 90 KB | Cleaning up speech audio, or detecting where speech starts and stops. |
 | `integrations/kajisho5-transcription-skill` | https://github.com/kajisho5/transcription-skill | One skill that transcribes speech in audio and video locally with faster-whisper into validated transcripts. | MIT | 5 MB | You need a transcript of a recording without sending it to a service. |
 | `integrations/l4r-s-xdevplatform-skills` | https://github.com/l4r-s/xdevplatform-skills | One skill for the X API using the official TypeScript and Python XDKs: setup, auth, pagination, streaming. | Apache-2.0 | 32 KB | Posting to or reading from X from an app. |
+| `integrations/mapmapai-mapmap-agent-skills` | https://github.com/Mapmapai/mapmap-agent-skills | 11 MapMap skills: truck and ADR routing, web maps, offline territories, fleet sync and optimisation, MCP setup, migration from Google Maps or Mapbox. | MIT | 134 KB | Routing, fleet or self-hosted map work. |
+| `integrations/yeston463-map-aesthetic` | https://github.com/yeston463/map-aesthetic | One cartographic design skill for Leaflet, ArcGIS, Mapbox, AMap and Baidu Maps: styling and visual refinement. | MIT | 32 MB | A map that has to look designed. |
 
 Linked only:
 
@@ -258,6 +272,7 @@ Linked only:
 | --- | --- | --- | --- | --- | --- |
 | https://github.com/kajisho5/ffmpeg-skill | 41 FFmpeg tools with a machine-readable contract and an MCP server: a local video editor an agent can drive. | MIT | 137 MB | Cutting, converting or captioning video locally. | 137 MB; kept linked. |
 | https://github.com/MojoAuth/skills | 14 authentication skills: passwordless login, MFA, and OIDC hosted pages with per-framework guides for Android, iOS, Angular, Next.js, Go, Java, Laravel and .NET. | None | 45 KB | Adding login and MFA to an app. | No licence file. |
+| https://github.com/scenario-labs/skills | 192 skills for generating images, video, audio and 3D with the right model per job, priced before it runs, including 3ds Max, Blender and archviz workflows. | MIT | 52 MB | Producing game or product assets with AI models. | 52 MB. |
 
 ## Design and UI
 
@@ -393,6 +408,17 @@ These packs document offensive techniques. Use them only on systems you own or a
 | --- | --- | --- | --- | --- | --- |
 | `gamedev/gamedev-skills-awesome-gamedev-agent-skills` | https://github.com/gamedev-skills/awesome-gamedev-agent-skills | 80 game-dev skills with a router that picks for Godot, Unity or Unreal: behaviour trees and utility AI, audio design, level and systems disciplines. | Apache-2.0 | 6 MB | Making a game and you want the engine-agnostic craft skills rather than one engine's API. |
 | `gamedev/jame581-godotprompter` | https://github.com/jame581/GodotPrompter | 70 skills for Godot 4.x: scene and script patterns, 2D and 3D workflows, release steps. | MIT | 7 MB | Building in Godot 4. |
+| `gamedev/quodsoler-unreal-engine-skills` | https://github.com/quodsoler/unreal-engine-skills | 27 Unreal Engine C++ skills: gameplay, rendering, networking, animation, audio, AI navigation, async threading, Blueprint and C++ interop, editor tools. | MIT | 1 MB | Unreal work in C++. |
+| `gamedev/kanaworksai-hue-effekseer-vfx-skill` | https://github.com/kanaworksai-hue/effekseer-vfx-skill | Two skills for real-time game VFX: procedural Effekseer effects and video-model flipbooks, plus a review pass. | MIT | 6 MB | Adding effects to a game. |
+| `gamedev/luccacerfz-character-factory-skills` | https://github.com/luccacerfz/character-factory-skills | Seven skills that take a character from a one-page brief to an animated, measured Unity prefab: design, rig, clips, engine, review, show. | MIT | 327 KB | You need a game character, not just code. |
+| `gamedev/chongdashu-unreal-5.9-skill` | https://github.com/chongdashu/unreal-5.9-skill | Field lessons for building and shipping a game in Unreal Engine 5.9 with a coding agent. | MIT | 22 MB | Starting an Unreal 5.9 project. |
+
+Linked only:
+
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/MRCalderon3D/everything-game-dev-code | 86 skills, 42 agents and 51 commands for AI-assisted game development across Unity, Unreal and Godot: art bibles, animation pipelines, asset management, accessibility. | MIT | 102 MB | A full game project with many disciplines. | 102 MB. |
+| https://github.com/Unity-Technologies/skills | 37 official Unity skills: 2D pixel perfect, tile rules, physics, UI, XR, multiplayer, live game builds. | NOASSERTION | 2 MB | Unity work where you want Unity own guidance. | Custom licence. |
 
 ## Desktop apps
 
