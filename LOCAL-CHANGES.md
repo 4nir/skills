@@ -1,6 +1,6 @@
 # Local changes
 
-Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 93 files that were edited before publishing.
+Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 109 files that were edited before publishing.
 
 GitHub refuses a push that contains strings shaped like live API keys, and these upstream files use real-looking example credentials in their documentation, tests and secret-scanning fixtures. Only the credential-shaped literal was replaced, with a placeholder (`sk_live_EXAMPLE_REDACTED`, `AKIAEXAMPLEREDACT`, `ghp_EXAMPLE_REDACTED`, `github_pat_EXAMPLE_REDACTED`, `xoxb-EXAMPLE-REDACTED`, `dt0c01.EXAMPLE_REDACTED.EXAMPLE`, and a similar placeholder for each provider). Nothing else in those files changed. Diff against upstream to confirm.
 
@@ -13,12 +13,16 @@ Most of them sit in the security, backend and MCP packs, which is expected: a se
 | `backend/nitinjain999-platform-skills/references/kingfisher.md` | AWS-shaped access key id, GitHub-shaped token |
 | `backend/nitinjain999-platform-skills/skills/kingfisher/SKILL.md` | AWS-shaped access key id |
 | `design/cathrynlavery-diagram-design/scripts/test-report-issue.py` | Anthropic-shaped key |
+| `devops/anmolnagpal-devops-skills/skills/gitlab-ci/evals/cases/bad-ci-shared-job-static-keys/.gitlab-ci.yml` | AWS-shaped access key id |
+| `devops/anmolnagpal-devops-skills/skills/kubernetes/evals/cases/bad-values-secret-latest-noprobes/values.yaml` | AWS-shaped access key id |
+| `devops/awslabs-agent-plugins/tools/evals/databases-on-aws/dsql/scripts/test_run_functional_evals.py` | AWS-shaped access key id, Anthropic-shaped key, GitHub fine-grained token |
 | `devops/bagelhole-devops-security-agent-skills/infrastructure/it/startup-it-troubleshooting/SKILL.md` | Slack-shaped bot token |
 | `devops/docker-skills/scripts/test_content_risk.py` | AWS-shaped access key id, GitHub-shaped token |
 | `devops/dynatrace-dynatrace-for-ai/skills/dt-alerting/references/anomaly-detectors.md` | OpenAI-shaped key |
 | `devops/dynatrace-dynatrace-for-ai/skills/dt-sec-insights/references/detections.md` | OpenAI-shaped key |
 | `devops/dynatrace-dynatrace-for-ai/skills/dt-upgrade/references/shared/metric-transpiler/.dtmigration.example` | Dynatrace API token |
 | `devops/getsentry-skills/skills/security-review/references/supply-chain.md` | AWS-shaped access key id |
+| `devops/kyunghwankim-devs-kubegap/tests/test_collect_tools.py` | AWS-shaped access key id |
 | `devops/modulestf-modulestf/.agents/skills/terraform-module-pr-review/references/plan-runner/smoke.sh` | AWS-shaped access key id |
 | `devops/modulestf-modulestf/tests/render-comment-test.sh` | AWS-shaped access key id |
 | `devops/terramate-io-agent-skills/skills/terraform-best-practices/AGENTS.md` | AWS-shaped access key id |
@@ -39,6 +43,9 @@ Most of them sit in the security, backend and MCP packs, which is expected: a se
 | `general/microsoft-skill-recorder/evals/sensitive/fixtures/templates.ts` | AWS-shaped access key id, GitHub-shaped token |
 | `general/microsoft-skill-recorder/evals/sensitive/frames.ts` | GitHub-shaped token |
 | `general/microsoft-skill-recorder/evals/sensitive/ocr-images.ts` | GitHub-shaped token |
+| `general/sangrokjung-claude-forge/.github/workflows/validate.yml` | AWS-shaped access key id, GitHub-shaped token |
+| `general/sangrokjung-claude-forge/scripts/install-precommit.sh` | AWS-shaped access key id |
+| `general/sangrokjung-claude-forge/skills/security-compliance/reference/security-architecture.md` | AWS-shaped access key id |
 | `general/tw93-waza/tests/python/test_health_conversations.py` | GitHub fine-grained token |
 | `general/tw93-waza/tests/python/test_health_skill_security_scan.py` | GitHub fine-grained token |
 | `general/wanshuiyin-auto-claude-code-research-in-sleep/tests/test_threat_scan.py` | AWS-shaped access key id |
@@ -48,12 +55,15 @@ Most of them sit in the security, backend and MCP packs, which is expected: a se
 | `integrations/kajisho5-transcription-skill/tests/test_vocab.py` | AWS-shaped access key id |
 | `ios/ivan-magda-swift-security-skill/swift-security-expert/references/compliance-owasp-mapping.md` | Stripe-shaped example key |
 | `ios/ivan-magda-swift-security-skill/swift-security-expert/references/credential-storage-patterns.md` | Stripe-shaped example key |
+| `languages/anyorgname-php-skills/knowledge/atoms/audit/security/security.example-owasp-findings.yaml` | Stripe-shaped example key |
+| `languages/anyorgname-php-skills/skills/audit/security/references/examples.md` | Stripe-shaped example key |
 | `languages/asyrafhussin-agent-skills/skills/api-design-patterns/AGENTS.md` | Stripe-shaped example key |
 | `languages/asyrafhussin-agent-skills/skills/api-design-patterns/rules/sec-sensitive-data.md` | Stripe-shaped example key |
 | `languages/asyrafhussin-agent-skills/skills/react-vite-best-practices/AGENTS.md` | Stripe-shaped example key |
 | `languages/asyrafhussin-agent-skills/skills/react-vite-best-practices/rules/env-sensitive-data.md` | Stripe-shaped example key |
 | `languages/asyrafhussin-agent-skills/skills/technical-debt/AGENTS.md` | AWS-shaped access key id, Stripe-shaped example key |
 | `languages/asyrafhussin-agent-skills/skills/technical-debt/rules/security-secrets-in-code.md` | AWS-shaped access key id, Stripe-shaped example key |
+| `languages/matdev83-golang-curated-agent-skills/skills/golang-security/references/secrets.md` | AWS-shaped access key id |
 | `languages/samber-cc-skills-golang/skills/golang-security/references/secrets.md` | AWS-shaped access key id |
 | `languages/zakariaf-reactnative-skills/skills/app-variants-and-environment/tests/fixtures/check-variant-bundle/CASES.json` | OpenAI-shaped key |
 | `mcp/microsoft-skills/.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/experts/bridge/rest-only-integration-ts.md` | Slack-shaped bot token |
@@ -100,6 +110,12 @@ Most of them sit in the security, backend and MCP packs, which is expected: a se
 | `testing/testland-qa/dist/anthropic-evals/qa-payment/stripe-test-cards-and-webhooks/stripe-raw-body/files/.env.local` | Stripe-shaped test key |
 | `testing/testland-qa/plugins/qa-defect-management/skills/bug-tracker-workflow/evals/ci-filer-duplicate-storm/task.md` | GitHub-shaped token |
 | `testing/testland-qa/plugins/qa-payment/skills/stripe-test-cards-and-webhooks/evals/stripe-raw-body/task.md` | Stripe-shaped test key |
+| `testing/uipath-coder_eval/.github/workflows/pr-checks.yml` | Anthropic-shaped key |
+| `testing/uiverify-uiverify/packages/cli/src/history.test.ts` | GitHub fine-grained token |
+| `testing/willcoliveira-qualiow-exploratory-testing-skills/tests/unit/hooks.test.ts` | AWS-shaped access key id, GitHub-shaped token, Slack-shaped bot token |
+| `testing/willcoliveira-qualiow-exploratory-testing-skills/tests/unit/redact-hardening.test.ts` | AWS-shaped access key id, Slack-shaped bot token |
+| `testing/willcoliveira-qualiow-exploratory-testing-skills/tests/unit/redact.test.ts` | AWS-shaped access key id, GitHub-shaped token, Slack-shaped bot token |
+| `testing/willcoliveira-qualiow-exploratory-testing-skills/tests/unit/triage-scrub.test.ts` | GitHub-shaped token |
 | `web/ethanplusai-astro-conversion-kit/test/convert/media.test.mjs` | AWS-shaped access key id |
 
 If you need the original text, fetch it from the upstream repo at the commit in `sources.tsv`.

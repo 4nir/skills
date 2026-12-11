@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 397 entries: 320 copied into this repo, 77 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 439 entries: 361 copied into this repo, 78 linked.
 
-- 320 repos are copied into this repo, each with its own LICENSE file. 93 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 77 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 361 repos are copied into this repo, each with its own LICENSE file. 109 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 78 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -47,6 +47,20 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Work a CTF or do OSINT recon | `security/ljagiello-ctf-skills`, `security/elementalsouls-claude-osint` |
 | Analyse a stock or portfolio | `data-ml/himself65-finance-skills`, `data-ml/alphagbm-skills` |
 | Apply book-grade engineering rules | `general/ciembor-agent-rules-books` |
+| Write or review Go | `languages/matdev83-golang-curated-agent-skills`, `languages/saifoelloh-golang-best-practices-skill` |
+| Write or review TypeScript | `languages/mkosir-typescript-style-guide` |
+| Work in PHP or Laravel | `languages/anyorgname-php-skills` |
+| Write modern C++ | `languages/sumimi-modern-cpp-agent-skills`, `languages/petrguan-cpp-agent-skill` |
+| Tune or audit Postgres | `databases/gburd-postgres-agent-skills`, `databases/soudai-postgresql-use-improve-agents-skill` |
+| Fix a slow SQL query | `databases/scops-sql-optimization-patterns` |
+| Debug Kubernetes | `devops/k8s-servant-k8s-skills`, `devops/kyunghwankim-devs-kubegap` |
+| Work on AWS | `devops/awslabs-agent-plugins`, `devops/zxkane-aws-skills`, `devops/aws-samples-sample-well-architected-skills-and-steering` |
+| Write end-to-end tests | `testing/neonwatty-qa-skills`, `testing/willcoliveira-qualiow-playwright-skills` |
+| Check a UI visually | `testing/uiverify-uiverify` |
+| Build a React Native app | `web/callstackincubator-agent-skills` |
+| Refactor a tangled codebase | `general/mrsavage92-codebase-untangler`, `general/muhiminosim-code-refactoring-skill` |
+| Make a game | `gamedev/ilyasgamedev-codex-gamedev-kit`, `gamedev/tjboudreaux-cc-plugin-unity-gamedev` |
+| Run a whole project with agents | `general/dzhng-skills`, `general/sno-ai-sno-station-skills` |
 | Work on a Gradle build | `languages/gradle-gradle-skills` |
 | Containerise an app | `devops/docker-skills` |
 | Speed up Xcode builds | `ios/avdlee-xcode-build-optimization-agent-skill` |
@@ -107,7 +121,7 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Fix slow or flaky CI | `release-ci/usejog-joggernaut`, `release-ci/yuwen-cool-actions-speedup` |
 | Read the Agent Skills spec | `general/agentskills-agentskills` |
 | Plan work that outlives one context window | `general/othmanadi-planning-with-files` |
-| Delegate a task to a second agent | `general/amelangdy-delegate-skills` |
+| Delegate a task to a second agent | `general/amelnagdy-delegate-skills` |
 | Cut the token bill | `general/jaypokale-chisle` |
 | Run a structured research task | `general/weizhena-deep-research-skills` |
 | Train or evaluate a model | `data-ml/orchestra-research-ai-research-skills` |
@@ -159,7 +173,7 @@ Some packs keep their skills one level down (`skills/<name>/SKILL.md`, `.github/
 | `general/alirezarezvani-claude-skills` | https://github.com/alirezarezvani/claude-skills | 502 skills and 120+ agents across engineering, product, marketing and operations, with commands and reference material. | MIT | 30 MB | A broad library when nothing narrower fits. |
 | `general/jeffallan-claude-skills` | https://github.com/Jeffallan/claude-skills | 73 full-stack skills: architecture and API designers, Angular architect, cloud architect, chaos engineer, CLI developer, code reviewer, documenter, Atlassian MCP. | MIT | 17 MB | Full-stack work with role-style skills. |
 | `general/othmanadi-planning-with-files` | https://github.com/OthmanAdi/planning-with-files | 19 skills for persistent file-based planning: crash-proof markdown plans, session recovery, in several languages. | MIT | 31 MB | Long tasks that must survive a context reset. |
-| `general/amelangdy-delegate-skills` | https://github.com/amElnagdy/delegate-skills | 22 skills that delegate a coding task to another agent CLI (Codex, Cursor, Copilot, Aider, Cline, Devin and more), review the diff, and land the commit yourself. | MIT | 3 MB | You want a second agent to do a task while you review. |
+| `general/amelnagdy-delegate-skills` | https://github.com/amElnagdy/delegate-skills | 22 skills that delegate a coding task to another agent CLI (Codex, Cursor, Copilot, Aider, Cline, Devin and more), review the diff, and land the commit yourself. | MIT | 3 MB | You want a second agent to do a task while you review. |
 | `general/weizhena-deep-research-skills` | https://github.com/Weizhena/Deep-Research-skills | 20 skills for structured deep research with human-in-the-loop control: research plans, field and item expansion, reports. | MIT | 7 MB | A research task that needs structure, not one prompt. |
 | `general/jaypokale-chisle` | https://github.com/JayPokale/Chisle | Five skills that cut an agent token bill: terse prose, YAGNI-first code, tool-output compression, plus audit and review. | MIT | 6 MB | The agent context or bill is too large. |
 | `general/jakeschincariol-replica-skill` | https://github.com/Jakeschincariol/replica-skill | 11 skills that clone an app: recon, architecture, design, brand, backend, build, deploy, diff, launch. | MIT | 66 KB | You are rebuilding an app from the outside. |
@@ -208,6 +222,13 @@ Some packs keep their skills one level down (`skills/<name>/SKILL.md`, `.github/
 | `general/leonardnju-code-humanizer` | https://github.com/LeonardNJU/code-humanizer | One skill that removes AI-generated code slop: duplicated helpers, defensive try-imports, noise. | MIT | 135 KB | Generated code that smells machine-made. |
 | `general/fvadicamo-dev-agent-skills` | https://github.com/fvadicamo/dev-agent-skills | Seven skills: git commit, GitHub PR creation, review and merge, decision records, privacy guard, skill authoring. | MIT | 335 KB | The git and pull request loop. |
 | `general/wanshuiyin-auto-claude-code-research-in-sleep` | https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep | 197 markdown skills for autonomous ML research: ablation planning, citation audit, paper improvement loops, review loops, result analysis. | MIT | 38 MB | Running ML research with agents. |
+| `general/khasky-awesome-agent-skills` | https://github.com/khasky/awesome-agent-skills | 50 skills: code review, debugging, security audit, refactoring, cleaning up AI-written code, docs, explainers, API design, architecture audit, accessibility audit. | MIT | 3.8 MB | General engineering passes. |
+| `general/sangrokjung-claude-forge` | https://github.com/sangrokjung/claude-forge | 33 skills plus 16 agents, 35 commands and 21 safety hooks: debugging strategies, build systems, dependency upgrades, eval harnesses, blind-spot passes. | MIT | 22 MB | A fuller Claude Code setup. |
+| `general/dzhng-skills` | https://github.com/dzhng/skills | 38 skills for running a software farm: specs, unattended builds, audits for tests, performance, decisions and agents, code review. | MIT | 19 MB | Spec-driven agentic development. |
+| `general/unlockers-ai-unlockers-skills-library` | https://github.com/unlockers-ai/unlockers-skills-library | 19 language-agnostic skills: code review, complexity review, architecture review, quality gates, root-cause debugging, port refactoring, adapter contract testing. | MIT | 324 KB | Reviewing a codebase in any language. |
+| `general/muhiminosim-code-refactoring-skill` | https://github.com/MuhiminOsim/code-refactoring-skill | One stable refactoring skill: safe, incremental, behaviour-preserving changes. | MIT | 117 KB | Refactoring legacy code. |
+| `general/mrsavage92-codebase-untangler` | https://github.com/Mrsavage92/codebase-untangler | One stateful skill for refactoring tangled, multi-agent-built codebases without breaking work in progress. | MIT | 93 KB | A codebase built by several agents. |
+| `general/sno-ai-sno-station-skills` | https://github.com/sno-ai/sno-station-skills | 53 skills for senior engineering habits: charters, walkthroughs, review, end-to-end environment preflight, triage, watch loops. | Apache-2.0 | 1.9 MB | Working with an agent all day. |
 
 Linked only:
 
@@ -343,6 +364,8 @@ Linked only:
 | `web/anysearch-ai-anysearch-skill` | https://github.com/anysearch-ai/anysearch-skill | One real-time search skill: general web search, vertical domain search, parameterised queries. | Apache-2.0 | 289 KB | The agent needs live search. |
 | `web/plannotator-effective-html` | https://github.com/plannotator/effective-html | Eight skills for useful HTML artifacts: wireframes, prototypes, plans, diagrams, one-pagers, big-picture explainers. | MIT | 20 MB | You need a visual artifact rather than a document. |
 | `web/rampstackco-claude-skills` | https://github.com/rampstackco/claude-skills | 330 stack-agnostic skills across the whole website lifecycle: brand, art direction, design, content, SEO, dev, ops, analytics, ads, backup and disaster recovery. | MIT | 9 MB | A website from brand to growth. |
+| `web/callstackincubator-agent-skills` | https://github.com/callstackincubator/agent-skills | 13 React Native skills from Callstack: best practices, testing, navigation, brownfield migration, library creation, TV. | MIT | 11 MB | React Native work. |
+| `web/suleimanodetoro-skills` | https://github.com/suleimanodetoro/skills | 8 skills for interface design, React and React Native engineering and review, plus security review. | MIT | 235 KB | React or React Native feature work. |
 
 Linked only:
 
@@ -387,6 +410,21 @@ Per-language and per-framework packs. These are the ones to install when the wor
 | `languages/madflojo-go-style-agent-skill` | https://github.com/madflojo/go-style-agent-skill | One Go style guide skill. | Apache-2.0 | 129 KB | A quick Go style check. |
 | `languages/gradle-gradle-skills` | https://github.com/gradle/gradle-skills | Two official Gradle skills: build best practices and wrapper upgrades. | Apache-2.0 | 442 KB | Gradle build work. |
 | `languages/asxiangeshennan-embedded-agent-skills` | https://github.com/Asxiangeshennan/embedded-agent-skills | 16 embedded C and C++ skills: CMake, Makefile, Keil, IAR, PlatformIO, ESP-IDF build, flash and debug with gdb and J-Link, cppcheck. | MIT | 190 KB | Embedded firmware work. |
+| `languages/saifoelloh-golang-best-practices-skill` | https://github.com/saifoelloh/golang-best-practices-skill | 10 Go review skills: idiomatic Go, clean architecture, concurrency safety, GORM query patterns, Postgres syntax and query performance, migration safety. | MIT | 233 KB | Reviewing a Go service backed by Postgres. |
+| `languages/matdev83-golang-curated-agent-skills` | https://github.com/matdev83/golang-curated-agent-skills | 38 Go skills: style, concurrency, context, data structures, dependency injection, dependency management, benchmarks, CLI, CI, database. | MIT | 441 KB | Any Go feature work. |
+| `languages/henriqueatila-golang-gin-best-practices` | https://github.com/henriqueatila/golang-gin-best-practices | 8 skills for Go REST APIs with Gin: architecture, auth, database, Postgres DBA, Swagger, testing, deploy. | MIT | 2 MB | Building a Gin API. |
+| `languages/agnogad-ohmyrust` | https://github.com/agnogad/ohmyrust | Rust build caching and fast iteration: a zero-dependency CLI plus a skill for strict Clippy lints and GPU-aware builds. | MIT | 907 KB | Slow Rust builds. |
+| `languages/mkosir-typescript-style-guide` | https://github.com/mkosir/typescript-style-guide | TypeScript style guide plus 9 skills: types, naming, functions, discriminated unions, source organisation, React, tests. | MIT | 13 MB | Writing or reviewing TypeScript. |
+| `languages/anyorgname-php-skills` | https://github.com/AnyOrgName/php-skills | 120 PHP skills across Laravel, Symfony, Bitrix, WordPress and PHPStan: autoloading, autowiring, caching, CI, attributes. | MIT | 3 MB | PHP or Laravel work. |
+| `languages/petrguan-cpp-agent-skill` | https://github.com/PetrGuan/Cpp-Agent-Skill | One C++ expert skill: memory, concurrency, performance, error handling, API design. | MIT | 38 KB | C++ design decisions. |
+| `languages/sumimi-modern-cpp-agent-skills` | https://github.com/sumimi/modern-cpp-agent-skills | 7 modern C++ skills: architecture, CMake, formatting, GoogleTest, docs, modern idioms. | MIT | 48 KB | C++ projects built with CMake and GoogleTest. |
+| `languages/parasoft-cpptest-ai-agent-skills` | https://github.com/parasoft/cpptest-ai-agent-skills | Two skills to fix Parasoft C/C++test static analysis violations, one at a time or in bulk. | Apache-2.0 | 21 KB | Working with Parasoft C/C++test. |
+
+Linked only:
+
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/h0rn3t/golang-skills | 25 Go skills: idiomatic code, concurrency, context, errors, data structures, database, docs, review and refactor, distilled from Google and Uber style guides. | Apache-2.0 | 51 MB | Go code review and idiomatic style. | 51 MB. |
 
 ## Backend, data and platform
 
@@ -421,6 +459,13 @@ Linked only:
 | `databases/neondatabase-agent-skills` | https://github.com/neondatabase/agent-skills | 30 Neon skills: serverless Postgres, auth, functions, object storage, realtime, AI gateway, plus Postgres best practices. | Apache-2.0 | 1 MB | Building on Neon Postgres. |
 | `databases/microsoft-postgres-skills` | https://github.com/microsoft/postgres-skills | Four skills: Postgres best practices, pg-graph, Oracle application migration, plugin release updates. | MIT | 1 MB | Postgres work, especially moving an app off Oracle. |
 | `databases/timescale-pg-aiguide` | https://github.com/timescale/pg-aiguide | 11 Postgres skills plus an MCP server: table design, PostGIS, hypertables, migrations, pgvector semantic search, hybrid text search, schema exploration. | Apache-2.0 | 1 MB | Postgres or Timescale work. |
+| `databases/brynary-postgres-style-guide` | https://github.com/brynary/postgres-style-guide | A PostgreSQL style guide packaged as a skill for schema and query conventions. | MIT | 359 KB | Designing Postgres schemas. |
+| `databases/soudai-postgresql-use-improve-agents-skill` | https://github.com/soudai/postgresql-use-improve-agents-skill | 5 skills: config tuning, performance diagnostics, schema review, security review, workload validation. | MIT | 719 KB | Postgres is slow or needs hardening. |
+| `databases/gburd-postgres-agent-skills` | https://github.com/gburd/postgres-agent-skills | 28 Postgres skills from a Postgres core developer: benchmarking, checkpoints, instance sizing, DBA and developer tracks, extension work. | CC0-1.0 | 543 KB | Deep Postgres work. |
+| `databases/cedillin-postgres-production-survival-skill` | https://github.com/Cedillin/postgres-production-survival-skill | One evidence-first skill for production Postgres diagnosis, hardening and online schema changes. | MIT | 19 KB | Touching a live Postgres database. |
+| `databases/scops-sql-optimization-patterns` | https://github.com/scops/sql-optimization-patterns | One skill for safe SQL diagnosis: EXPLAIN analysis, index recommendations, database health reviews. | MIT | 286 KB | A query is slow. |
+| `databases/amthomas46-azure-sql-best-practices` | https://github.com/amthomas46/azure-sql-best-practices | Azure SQL best practices from the SQL Assessment API and Microsoft guidance, as one skill. | MIT | 61 KB | Working with Azure SQL. |
+| `databases/cskwork-postgres-intelligence` | https://github.com/cskwork/postgres-intelligence | A PostgreSQL intelligence skill for query analysis and tuning. | MIT | 890 KB | Postgres query tuning. |
 
 ## DevOps, cloud and infrastructure
 
@@ -443,6 +488,14 @@ Infrastructure, cloud CLIs, Kubernetes, CI/CD and cost. Several of these are ope
 | `devops/cloudflare-skills` | https://github.com/cloudflare/skills | 25 official Cloudflare skills: Workers, Durable Objects, Agents SDK, email service, Cloudflare One and its migrations, CLI, artifacts, basin. | Apache-2.0 | 2 MB | Building on Cloudflare. |
 | `devops/itsmostafa-aws-agent-skills` | https://github.com/itsmostafa/aws-agent-skills | 18 AWS skills: EC2, ECS, EKS, DynamoDB, API Gateway, Bedrock, CloudFormation, CloudWatch, Cognito, EventBridge and more. | MIT | 9 MB | Building on AWS. |
 | `devops/docker-skills` | https://github.com/docker/skills | 11 official Docker skills: Dockerfile strategies, compose patterns, project foundations, build, deploy and run, sandboxes, destructive-command guardrails, docs. | Apache-2.0 | 1 MB | Containerising an app. |
+| `devops/k8s-servant-k8s-skills` | https://github.com/k8s-servant/k8s-skills | 31 read-only Kubernetes troubleshooting skills, one per component: CoreDNS, Cilium, cert-manager, ArgoCD, autoscaling, CloudNativePG, cluster review. | Apache-2.0 | 1 MB | Debugging a Kubernetes cluster. |
+| `devops/notharshhaa-devops-skills` | https://github.com/NotHarshhaa/devops-skills | 15 DevOps skills: incident response, infrastructure audit, cost, database review, Docker review, disaster-recovery review, GitOps review, observability, pipeline review. | MIT | 159 KB | Ops review passes. |
+| `devops/kyunghwankim-devs-kubegap` | https://github.com/KyungHwanKim-devs/kubegap | Read-only Kubernetes operations audit: 411 checks with a human-readable report. | MIT | 33 MB | Auditing cluster hygiene. |
+| `devops/anmolnagpal-devops-skills` | https://github.com/anmolnagpal/devops-skills | 21 DevOps and security skills: Terraform, Ansible, Docker, GitHub Actions, GitLab CI, FinOps, deploy readiness, ADRs, app security scan. | MIT | 1.8 MB | CI/CD and infrastructure work. |
+| `devops/stackguardian-stackguardian-mcp` | https://github.com/StackGuardian/stackguardian-mcp | MCP server plus 10 skills to deploy Terraform, OpenTofu and Ansible through StackGuardian: stacks, workflows, policies, secrets, roles. | Apache-2.0 | 1.6 MB | Running Terraform through StackGuardian. |
+| `devops/aws-samples-sample-well-architected-skills-and-steering` | https://github.com/aws-samples/sample-well-architected-skills-and-steering | Six skills applying the AWS Well-Architected Framework: reviews, migration readiness, guardrails, facilitator, builder. | MIT-0 | 7.8 MB | Reviewing an AWS architecture. |
+| `devops/zxkane-aws-skills` | https://github.com/zxkane/aws-skills | 6 AWS skills: CDK, SST, serverless event-driven design, cost operations, MCP setup, Bedrock AgentCore. | MIT | 325 KB | AWS CDK or serverless work. |
+| `devops/awslabs-agent-plugins` | https://github.com/awslabs/agent-plugins | 34 official AWS agent plugins: Lambda, Step Functions, API Gateway, Amplify, architecture diagrams, serverless deployment and operations. | Apache-2.0 | 2.5 MB | Building on AWS with an agent. |
 
 Linked only:
 
@@ -476,7 +529,7 @@ Payments, email, auth, image and video generation, audio and transcription. Thes
 | `integrations/scalekit-inc-authstack` | https://github.com/scalekit-inc/authstack | 24 skills for adding auth to agent tooling: API auth, MCP OAuth, access control, connector discovery, delegated auth, self-hosted deploy. | MIT | 504 KB | Giving an agent authenticated access to third-party tools. |
 | `integrations/remiconnesson-vercel-passport-skill` | https://github.com/remiconnesson/vercel-passport-skill | One skill for apps behind Vercel Passport: read the verified identity instead of building an auth layer. | MIT | 27 KB | A small app behind Vercel that needs identity. |
 | `integrations/nexscope-ai-ecommerce-skills` | https://github.com/nexscope-ai/eCommerce-Skills | 162 e-commerce skills: product research, pricing, brand protection across Amazon, eBay, Shopify, TikTok and Walmart, supply chain and marketing. | MIT | 9 MB | Selling or analysing a product online. |
-| `integrations/juneyaoo-gpt-image2-ppt-skills` | https://github.com/JuneYaooo/gpt-image2-ppt-skills | One skill that clones any .pptx layout into your own deck with gpt-image-2, plus 10 bundled styles. | Apache-2.0 | 38 MB | A deck that has to match a template. |
+| `integrations/juneyaooo-gpt-image2-ppt-skills` | https://github.com/JuneYaooo/gpt-image2-ppt-skills | One skill that clones any .pptx layout into your own deck with gpt-image-2, plus 10 bundled styles. | Apache-2.0 | 38 MB | A deck that has to match a template. |
 | `integrations/oldcircle-geo-sleuth` | https://github.com/Oldcircle/geo-sleuth | One skill that finds where a photo was taken: OpenStreetMap geometry, elevation skylines, satellite imagery. | MIT | 18 MB | Geolocating an image. |
 | `integrations/jakeschincariol-linkedin-agent-skill` | https://github.com/Jakeschincariol/linkedin-agent-skill | 11 skills that run a LinkedIn account: posts from hook formulas, comments, replies, profile audit, DMs, inbox and planning. | MIT | 80 KB | Running LinkedIn content. |
 | `integrations/bitwize-music-studio-claude-ai-music-skills` | https://github.com/bitwize-music-studio/claude-ai-music-skills | 63 skills for music production with Suno: album concepts, art direction, takes, uploads. | CC0-1.0 | 14 MB | Making music with AI tools. |
@@ -557,6 +610,11 @@ Linked only:
 | `testing/zhen-bo-smell-check` | https://github.com/Zhen-Bo/smell-check | One skill that audits code and test smells, with evidence-ranked findings from Refactoring and Clean Code. | MIT | 254 KB | Code that needs a smell audit. |
 | `testing/suresofttechnologies-statica-plugin` | https://github.com/SuresoftTechnologies/statica-plugin | 13 skills for STATIC static analysis: project setup, changed-code analysis, rulesets, reports, server upload. | MIT | 354 KB | Static analysis in CI. |
 | `testing/suresofttechnologies-covera-plugin` | https://github.com/SuresoftTechnologies/covera-plugin | Three skills for code coverage with COVER: build setup, measurement, embedded coverage. | MIT | 818 KB | Coverage measurement. |
+| `testing/neonwatty-qa-skills` | https://github.com/neonwatty/qa-skills | 14 QA skills: workflow to Playwright conversion for desktop, mobile and multi-user flows, adversarial audit, resilience audit, Playwright runner. | MIT | 1.4 MB | Writing end-to-end tests. |
+| `testing/willcoliveira-qualiow-playwright-skills` | https://github.com/willcoliveira/qualiow-playwright-skills | A CLI that scaffolds a Playwright E2E skill into a project, with the skill text bundled as templates: locators, fixtures, flake triage, review gates. | MIT | 442 KB | Setting up Playwright conventions once per project. |
+| `testing/willcoliveira-qualiow-exploratory-testing-skills` | https://github.com/willcoliveira/qualiow-exploratory-testing-skills | 22 skills for exploratory testing that has to prove its bugs: explore, gather evidence, knowledge base, reports, mobile and quick passes. | MIT | 1.4 MB | Exploratory testing a web or mobile app. |
+| `testing/uiverify-uiverify` | https://github.com/uiverify/uiverify | Visual testing for agents: CLI, Vitest and Playwright SDKs, 28 skills for design checks, visual diffs, E2E verification, Figma implementation. | MIT | 1.7 MB | Visual regression checks. |
+| `testing/uipath-coder-eval` | https://github.com/UiPath/coder_eval | Playwright for coding agents: a harness plus skills to test whether skills, MCP servers and CLIs actually work when an agent uses them. | Apache-2.0 | 21 MB | Validating a skill or MCP server. |
 
 Linked only:
 
@@ -710,6 +768,9 @@ Linked only:
 | `gamedev/arjun988-blender-skills` | https://github.com/arjun988/blender-skills | 94 Blender skills plus a director layer: modelling, animation, archviz, asset optimisation, world and style packs. | MIT | 576 KB | Producing 3D assets in Blender. |
 | `gamedev/htdt-godogen` | https://github.com/htdt/godogen | Two skills: asset generation and an engine guide for building games in Godot. | MIT | 637 KB | Generating game assets. |
 | `gamedev/el4cteo-blender-skills` | https://github.com/EL4CTEO/blender-skills | 28 Blender 5.3 skills: modelling, rigging, shape keys, clothing, environment kits, export pipelines, game optimisation, addon development, asset QA. | MIT | 6 MB | Serious Blender production work. |
+| `gamedev/tjboudreaux-cc-plugin-unity-gamedev` | https://github.com/tjboudreaux/cc-plugin-unity-gamedev | 21 Unity skills: Addressables, Behaviour Designer, Cinemachine, gameplay ability system, NavMesh, object pooling, animation, mobile optimisation. | MIT | 82 KB | Unity game work. |
+| `gamedev/flxnsee-gamedev-toolkit` | https://github.com/flxnsee/gamedev-toolkit | 21 game-dev skills across Godot, Unity, Unreal, Roblox and Blender, plus checks that run on build: game feel, perf budget, localisation, headless CI. | MIT | 933 KB | Multi-engine game projects. |
+| `gamedev/ilyasgamedev-codex-gamedev-kit` | https://github.com/IlyasGamedev/codex-gamedev-kit | 49 agents and 74 game-dev skills: art bible, asset specs and audits, balance checks, bug triage, architecture review. | MIT | 2.7 MB | Running a game project with Codex. |
 
 Linked only:
 

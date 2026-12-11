@@ -76,6 +76,20 @@ PICK = """| I am about to | Start with |
 | Work a CTF or do OSINT recon | `security/ljagiello-ctf-skills`, `security/elementalsouls-claude-osint` |
 | Analyse a stock or portfolio | `data-ml/himself65-finance-skills`, `data-ml/alphagbm-skills` |
 | Apply book-grade engineering rules | `general/ciembor-agent-rules-books` |
+| Write or review Go | `languages/matdev83-golang-curated-agent-skills`, `languages/saifoelloh-golang-best-practices-skill` |
+| Write or review TypeScript | `languages/mkosir-typescript-style-guide` |
+| Work in PHP or Laravel | `languages/anyorgname-php-skills` |
+| Write modern C++ | `languages/sumimi-modern-cpp-agent-skills`, `languages/petrguan-cpp-agent-skill` |
+| Tune or audit Postgres | `databases/gburd-postgres-agent-skills`, `databases/soudai-postgresql-use-improve-agents-skill` |
+| Fix a slow SQL query | `databases/scops-sql-optimization-patterns` |
+| Debug Kubernetes | `devops/k8s-servant-k8s-skills`, `devops/kyunghwankim-devs-kubegap` |
+| Work on AWS | `devops/awslabs-agent-plugins`, `devops/zxkane-aws-skills`, `devops/aws-samples-sample-well-architected-skills-and-steering` |
+| Write end-to-end tests | `testing/neonwatty-qa-skills`, `testing/willcoliveira-qualiow-playwright-skills` |
+| Check a UI visually | `testing/uiverify-uiverify` |
+| Build a React Native app | `web/callstackincubator-agent-skills` |
+| Refactor a tangled codebase | `general/mrsavage92-codebase-untangler`, `general/muhiminosim-code-refactoring-skill` |
+| Make a game | `gamedev/ilyasgamedev-codex-gamedev-kit`, `gamedev/tjboudreaux-cc-plugin-unity-gamedev` |
+| Run a whole project with agents | `general/dzhng-skills`, `general/sno-ai-sno-station-skills` |
 | Work on a Gradle build | `languages/gradle-gradle-skills` |
 | Containerise an app | `devops/docker-skills` |
 | Speed up Xcode builds | `ios/avdlee-xcode-build-optimization-agent-skill` |
@@ -136,7 +150,7 @@ PICK = """| I am about to | Start with |
 | Fix slow or flaky CI | `release-ci/usejog-joggernaut`, `release-ci/yuwen-cool-actions-speedup` |
 | Read the Agent Skills spec | `general/agentskills-agentskills` |
 | Plan work that outlives one context window | `general/othmanadi-planning-with-files` |
-| Delegate a task to a second agent | `general/amelangdy-delegate-skills` |
+| Delegate a task to a second agent | `general/amelnagdy-delegate-skills` |
 | Cut the token bill | `general/jaypokale-chisle` |
 | Run a structured research task | `general/weizhena-deep-research-skills` |
 | Train or evaluate a model | `data-ml/orchestra-research-ai-research-skills` |
