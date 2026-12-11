@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 147 entries: 107 copied into this repo, 40 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 161 entries: 118 copied into this repo, 43 linked.
 
-- 107 repos are copied into this repo, each with its own LICENSE file. 43 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 40 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 118 repos are copied into this repo, each with its own LICENSE file. 50 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 43 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -88,6 +88,7 @@ Linked only:
 | https://github.com/multica-ai/andrej-karpathy-skills | One CLAUDE.md that shapes how the agent reasons about code. | No licence file | 20 KB | You want a short behaviour file, not a skill pack. | No licence to copy. |
 | https://github.com/davila7/claude-code-templates | Registry and CLI for Claude Code components: 934 skills plus agents, commands, hooks, MCP configs and settings. | MIT | 340 MB | Installing a ready-made skill or agent for a stack. | 340 MB; kept linked. |
 | https://github.com/FlorianBruniaux/claude-code-ultimate-guide | A long guide to Claude Code with 107 skills: agentic workflows, hooks, MCP, audits, productivity patterns. | CC-BY-SA-4.0 | 60 MB | Learning the tool itself rather than a stack. | Share-alike licence; kept linked. |
+| https://github.com/borghei/Claude-Skills | 411 skills, 16 agents and a large standard-library Python toolset spanning engineering, design, product and marketing. | NOASSERTION | 47 MB | Breadth when nothing else here covers a niche. | Custom licence; 47 MB. |
 
 ## Android and Kotlin
 
@@ -278,6 +279,8 @@ The web design links (impeccable, hallmark, taste-skill) under Web also apply he
 | `testing/currents-dev-playwright-best-practices-skill` | https://github.com/currents-dev/playwright-best-practices-skill | Playwright best practices from Currents. | MIT | 956 KB | Reviewing an existing Playwright suite. |
 | `testing/fugazi-test-automation-skills-agents` | https://github.com/fugazi/test-automation-skills-agents | 11 QA skills: Playwright and Selenium regression, accessibility testing, API testing, manual QA with ISTQB practice, investigation. | MIT | 2 MB | Broader QA than Playwright alone. |
 | `testing/jaktestowac-awesome-copilot-for-testers` | https://github.com/jaktestowac/awesome-copilot-for-testers | 104 skills and plugins for testers: quality gates, regression scope, exploratory testing, change coverage, manual verification, creating skills and hooks. | MIT | 7 MB | Setting up a testing process, not just tests. |
+| `testing/fishzjp-qa-skills` | https://github.com/fishzjp/qa-skills | 14 QA skills: test strategy, executable cases, Playwright and API testing, regression, exploratory testing, bug analysis, AI system testing. | MIT | 10 MB | Testing an app end to end. |
+| `testing/testland-qa` | https://github.com/testland/qa | 329 reviewed QA skills and agents: test automation, API and load testing, security, accessibility gates, Appium, Allure reports, chaos runs, spec coverage. | MIT | 20 MB | You want a wide QA toolbox rather than one framework. |
 
 Linked only:
 
@@ -302,9 +305,9 @@ Linked only:
 | --- | --- | --- | --- | --- | --- |
 | https://github.com/The01Geek/prflow | 21 skills that turn an issue into a review-ready PR: implementation, tests, review. | MIT | 178 MB | You want the agent to run the whole PR loop. | 182 MB. |
 
-## APIs and API collections
+## APIs, datasets and collections
 
-Directories of public APIs, lists of services with free tiers, and agent skills for working with an API of your own. The big lists are plain markdown, so a grep is the fastest way in: `grep -i -A2 "weather" apis/public-apis-public-apis/README.md`.
+Directories of public APIs, free-tier services, free model endpoints, open datasets, and agent skills for working with an API of your own. The big lists are plain markdown, so a grep is the fastest way in: `grep -i -A2 "weather" apis/public-apis-public-apis/README.md`.
 
 | Folder | Source | What it is | Licence | Size | Use when |
 | --- | --- | --- | --- | --- | --- |
@@ -315,6 +318,10 @@ Directories of public APIs, lists of services with free tiers, and agent skills 
 | `apis/postman-devrel-agent-skills` | https://github.com/Postman-Devrel/agent-skills | Postman's own agent skills: sync an API collection, generate code from it. | MIT | 92 KB | Driving Postman collections from an agent. |
 | `apis/neutree-ai-openapi-to-skills` | https://github.com/neutree-ai/openapi-to-skills | Turns an OpenAPI document into a compact agent skill, so an agent can call the API without loading the whole spec into context. | Apache-2.0 | 852 KB | You have an OpenAPI spec and want an agent to use that API reliably. |
 | `apis/speakeasy-api-sdk-generation-skills` | https://github.com/speakeasy-api/sdk-generation-skills | 14 skills for SDK generation and OpenAPI tooling around the Speakeasy CLI. | Apache-2.0 | 1 MB | Generating typed clients from a spec. |
+| `apis/awesomedata-awesome-public-datasets` | https://github.com/awesomedata/awesome-public-datasets | Topic-centric list of open datasets across dozens of domains, from agriculture to transportation. | MIT | 2 MB | You need data rather than an API: training sets, statistics, sample corpora. |
+| `apis/bytewax-awesome-public-real-time-datasets` | https://github.com/bytewax/awesome-public-real-time-datasets | List of public datasets that stream in real time, maintained by the Bytewax team. | CC0-1.0 | 281 KB | Testing a streaming or real-time feature against live public data. |
+| `apis/shaikhwarsi-free-ai-tools` | https://github.com/ShaikhWarsi/free-ai-tools | Curated list of free and low-cost AI tools, LLM APIs, IDEs, agents and infrastructure. | MIT | 339 KB | Building an AI feature with little or no budget. |
+| `apis/clawlabsai-free-ai-models` | https://github.com/ClawLabsAI/free-ai-models | Daily-updated list of free LLM APIs ranked by quality with live status, plus an OpenAI-compatible client. | MIT | 244 KB | You need a free model endpoint to develop against. |
 
 Linked only:
 
@@ -326,6 +333,7 @@ Linked only:
 | https://github.com/arainho/awesome-api-security | API security tools and resources: testing, fuzzing, auth, gateways. | GPL-3.0 | 255 KB | Security-testing an API you own. | Copyleft. |
 | https://github.com/Lap-Platform/LAP | "Agent-Native API" spec plus two skills: describe an API so agents can call it. | Apache-2.0 | 7.6 MB | You want an API your own agent can consume. | Large example specs; kept linked. |
 | https://github.com/apifox/apifox-cli-skills | Eight skills for the Apifox CLI: API projects, tests, environments. | No licence file | 8 skills | You already use Apifox. | No licence to copy. |
+| https://github.com/12britz/awesome-free-models | Curated list of free AI models, APIs and tools. | NOASSERTION | 321 KB | Another angle on free model access. | Custom licence. |
 
 ## MCP servers and packs
 
@@ -357,6 +365,16 @@ Linked only:
 | --- | --- | --- | --- | --- | --- |
 | `data-ml/aiopshwang-data-analysis-ml-agent-skills` | https://github.com/aiopshwang/data-analysis-ml-agent-skills | Seven evidence-first skills: auditing data and ground truth, designing leakage-safe experiments, diagnosing ML failures, modelling. | MIT | 1 MB | A data or ML task where a wrong number is worse than a slow answer. |
 | `data-ml/ml4t-skills` | https://github.com/ml4t/skills | 61 skills: leakage-safe machine learning for trading (quant research, backtesting), plus agent governance, agent state and memory, tool contracts. | Apache-2.0 | 968 KB | Backtesting a trading idea, or designing the tool contracts for an agent. |
+| `data-ml/vaquarkhan-data-engineering-agent-skills` | https://github.com/vaquarkhan/data-engineering-agent-skills | 73 data engineering workflows: Airflow, Beam, Hudi, ClickHouse, BigQuery and Dataform, CDC and incremental loads, schema registries, data contracts, safe backfills. | MIT | 10 MB | Building or repairing a data pipeline. |
+| `data-ml/marcinmiklitz-jupyter-notebooks-skill` | https://github.com/marcinmiklitz/jupyter-notebooks-skill | Two skills for building, executing and version-controlling Jupyter notebooks programmatically. | MIT | 47 KB | An agent has to work inside a notebook. |
+| `data-ml/datalayer-jupyter-ai-agents` | https://github.com/datalayer/jupyter-ai-agents | JupyterLab extension that gives notebooks MCP tools and skills, so an agent can chat with and run a notebook. | BSD-3-Clause | 1.5 MB | Running an agent inside JupyterLab. |
+| `data-ml/monte-carlo-data-mc-agent-toolkit` | https://github.com/monte-carlo-data/mc-agent-toolkit | Official Monte Carlo skills: data and agent observability, root-cause analysis, incident response, asset health, validation notebooks. | Apache-2.0 | 4 MB | Data quality or agent observability work with Monte Carlo. |
+
+Linked only:
+
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/Unknown-333/awesome-data-engineering-skills | 36 data engineering skills: dbt, Airflow, Dagster, Prefect, Spark, Snowflake, BigQuery, Iceberg, Kafka. | NOASSERTION | 2 MB | A second set of pipeline skills when the first misses your tool. | Custom licence. |
 
 ## Security
 
@@ -367,6 +385,7 @@ These packs document offensive techniques. Use them only on systems you own or a
 | `security/mukul975-anthropic-cybersecurity-skills` | https://github.com/mukul975/Anthropic-Cybersecurity-Skills | 818 structured cybersecurity skills mapped to MITRE ATT&CK, NIST CSF 2.0 and four other frameworks: technique writeups, detection, compliance controls. | Apache-2.0 | 50 MB | Studying a technique or mapping it to a framework, and writing detection or control evidence. |
 | `security/noorqureshi-security-skills` | https://github.com/NoorQureshi/security-skills | 206 security skills: Active Directory attacks and abuse, web and cloud, CTF and bug bounty playbooks. | MIT | 4 MB | An authorized pentest or a CTF where you want the playbook for one technique. |
 | `security/elementalsouls-claude-bughunter` | https://github.com/elementalsouls/Claude-BugHunter | 85 skills and 16 commands for bug bounty and external red team work, including an APK red-team pipeline. | MIT | 7 MB | Bug bounty, or a security review of an app you are allowed to test. |
+| `security/goldenwing-360-claude-security-skills` | https://github.com/GoldenWing-360/claude-security-skills | 38 defensive security skills: Android security, API security, auth hardening, Cloudflare, VPS and WordPress hardening, codebase audits, backups, compliance. | MIT | 2 MB | Hardening an app or a server you own. |
 
 ## Game development
 

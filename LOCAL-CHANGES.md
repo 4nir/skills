@@ -1,6 +1,6 @@
 # Local changes
 
-Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 43 files that were edited before publishing.
+Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 50 files that were edited before publishing.
 
 GitHub refuses a push that contains strings shaped like live API keys, and these upstream files use real-looking example credentials in their documentation, tests and secret-scanning fixtures. Only the credential-shaped literal was replaced, with a placeholder (`sk_live_EXAMPLE_REDACTED`, `AKIAEXAMPLEREDACT`, `ghp_EXAMPLE_REDACTED`, `github_pat_EXAMPLE_REDACTED`, `xoxb-EXAMPLE-REDACTED`). Nothing else in those files changed. Diff against upstream to confirm.
 
@@ -39,6 +39,8 @@ Most of them sit in the security, backend and MCP packs, which is expected: a se
 | `security/elementalsouls-claude-bughunter/skills/offensive-osint/references/helpers-and-automation.md` | AWS-shaped access key id |
 | `security/elementalsouls-claude-bughunter/skills/offensive-osint/scripts/secret_scan.py` | AWS-shaped access key id |
 | `security/elementalsouls-claude-bughunter/tests/test_secret_scan_skip_dirs.py` | AWS-shaped access key id |
+| `security/goldenwing-360-claude-security-skills/object-storage-security/SKILL.md` | AWS-shaped access key id |
+| `security/goldenwing-360-claude-security-skills/secret-hygiene/SKILL.md` | AWS-shaped access key id |
 | `security/mukul975-anthropic-cybersecurity-skills/skills/deploying-ransomware-canary-files/scripts/agent.py` | AWS-shaped access key id |
 | `security/mukul975-anthropic-cybersecurity-skills/skills/detecting-aws-credential-exposure-with-trufflehog/SKILL.md` | AWS-shaped access key id |
 | `security/mukul975-anthropic-cybersecurity-skills/skills/detecting-aws-credential-exposure-with-trufflehog/references/api-reference.md` | AWS-shaped access key id |
@@ -51,5 +53,10 @@ Most of them sit in the security, backend and MCP packs, which is expected: a se
 | `security/mukul975-anthropic-cybersecurity-skills/skills/implementing-secret-scanning-with-gitleaks/assets/template.md` | AWS-shaped access key id |
 | `security/mukul975-anthropic-cybersecurity-skills/skills/implementing-secret-scanning-with-gitleaks/references/api-reference.md` | AWS-shaped access key id |
 | `security/mukul975-anthropic-cybersecurity-skills/skills/testing-for-sensitive-data-exposure/references/api-reference.md` | AWS-shaped access key id |
+| `testing/fishzjp-qa-skills/tests/test_memory_validator.py` | AWS-shaped access key id |
+| `testing/testland-qa/dist/anthropic-evals/qa-defect-management/bug-tracker-workflow/ci-filer-duplicate-storm/files/ci/file-bug.js` | GitHub-shaped token |
+| `testing/testland-qa/dist/anthropic-evals/qa-payment/stripe-test-cards-and-webhooks/stripe-raw-body/files/.env.local` | Stripe-shaped test key |
+| `testing/testland-qa/plugins/qa-defect-management/skills/bug-tracker-workflow/evals/ci-filer-duplicate-storm/task.md` | GitHub-shaped token |
+| `testing/testland-qa/plugins/qa-payment/skills/stripe-test-cards-and-webhooks/evals/stripe-raw-body/task.md` | Stripe-shaped test key |
 
 If you need the original text, fetch it from the upstream repo at the commit in `sources.tsv`.

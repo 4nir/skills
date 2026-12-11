@@ -146,3 +146,17 @@ release-ci	mikehasa/golive-skill	vendored	MIT	8fd3d8e96844
 general	karanb192/awesome-claude-skills	vendored	MIT	4debdae27862
 general	davila7/claude-code-templates	link-only	MIT	df43207a0f3e
 general	FlorianBruniaux/claude-code-ultimate-guide	link-only	CC-BY-SA-4.0	90eaf36e4784
+apis	awesomedata/awesome-public-datasets	vendored	MIT	37ddbb1e5780
+apis	bytewax/awesome-public-real-time-datasets	vendored	CC0-1.0	3d64f50bc868
+apis	ShaikhWarsi/free-ai-tools	vendored	MIT	4e2c00c31b0e
+apis	ClawLabsAI/free-ai-models	vendored	MIT	0c31739664a4
+apis	12britz/awesome-free-models	link-only	NOASSERTION	af7b98729648
+data-ml	vaquarkhan/data-engineering-agent-skills	vendored	MIT	421ef57e8d42
+data-ml	marcinmiklitz/jupyter-notebooks-skill	vendored	MIT	c79b57d93adb
+data-ml	Unknown-333/awesome-data-engineering-skills	link-only	NOASSERTION	1a9bde3c514e
+data-ml	datalayer/jupyter-ai-agents	vendored	BSD-3-Clause	708e76d566e1
+data-ml	monte-carlo-data/mc-agent-toolkit	vendored	Apache-2.0	59cc1b31d7e0
+testing	fishzjp/qa-skills	vendored	MIT	9651c12c9757
+testing	testland/qa	vendored	MIT	900f609d285a
+security	GoldenWing-360/claude-security-skills	vendored	MIT	9e08941695d2
+general	borghei/Claude-Skills	link-only	NOASSERTION	8af464db1719

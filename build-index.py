@@ -30,7 +30,7 @@ AREAS = [
     ("design", "Design and UI", "The web design links (impeccable, hallmark, taste-skill) under Web also apply here. `4nir/design-skills` keeps the original standalone copy of the first two entries."),
     ("testing", "Testing and QA", ""),
     ("release-ci", "Release and CI", ""),
-    ("apis", "APIs and API collections", "Directories of public APIs, lists of services with free tiers, and agent skills for working with an API of your own. The big lists are plain markdown, so a grep is the fastest way in: `grep -i -A2 \"weather\" apis/public-apis-public-apis/README.md`."),
+    ("apis", "APIs, datasets and collections", "Directories of public APIs, free-tier services, free model endpoints, open datasets, and agent skills for working with an API of your own. The big lists are plain markdown, so a grep is the fastest way in: `grep -i -A2 \"weather\" apis/public-apis-public-apis/README.md`."),
     ("mcp", "MCP servers and packs", "Model Context Protocol servers, directories of them, and skill packs built on top of them. The directories are lists; the servers are installed from their own repo or npm, which is why most are linked."),
     ("data-ml", "Data and ML", ""),
     ("security", "Security", "These packs document offensive techniques. Use them only on systems you own or are authorized to test."),
