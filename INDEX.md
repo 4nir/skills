@@ -1,8 +1,8 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 504 entries: 423 copied into this repo, 81 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 530 entries: 449 copied into this repo, 81 linked.
 
-- 423 repos are copied into this repo, each with its own LICENSE file. 110 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 449 repos are copied into this repo, each with its own LICENSE file. 110 files carry redacted example credentials; see LOCAL-CHANGES.md.
 - 81 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
@@ -29,6 +29,14 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Build a Python backend | `languages/full-stack-skills-python-skills`, `languages/vivekshevale-eight-eye` |
 | Build a Node or TypeScript backend | `languages/hasaneks-node-craft` |
 | Write or review Rust | `languages/morganlinton-beautifulrust`, `languages/leonardomso-rust-skills` |
+| Write a Python service | `backend/denyszhak-pystack-skills`, `backend/saizul-python-dev-skills` |
+| Work on Redis | `databases/redis-agent-skills`, `databases/upstash-skills` |
+| Work on MySQL or MariaDB | `databases/mariadb-skills`, `databases/evgeniypatlan-percona-mysql-skills` |
+| Design a database schema | `databases/vstlmkh-designing-databases` |
+| Do firmware or IoT work | `languages/embedded-unfiltered-embedded-ai-skills` |
+| Run an incident or write an RCA | `devops/shaiknoorullah-opsbench`, `devops/ngpayyappilly-author-your-incident-rca` |
+| Work on Terraform | `devops/saizul-terraform-iac-skills`, `devops/letur-iac-review` |
+| Write idiomatic Rust | `languages/altair-bueno-effective-rust` |
 | Work in Symfony | `web/yoanbernabeu-symfony-yoandev-skills`, `web/d9beud-symfony-skills` |
 | Start a FastAPI service | `backend/ewtryocb-fastapi-claude-template` |
 | Write shell scripts | `backend/saizul-bash-shell-skills` |
@@ -480,6 +488,9 @@ Per-language and per-framework packs. These are the ones to install when the wor
 | `languages/0avi-skills` | https://github.com/0avi/skills | 12 production skills: modern Java, Spring Boot, Angular, NgRx signal store, TypeScript, CSS, PostgreSQL, SSO and accessibility. | MIT | 1.3 MB | Java plus Angular stacks. |
 | `languages/rafapeixer-java-skills` | https://github.com/rafapeixer/java-skills | 26 Java skills for JDK 25+: structured logging, migrations, outbox pattern, AOT startup, container tuning, exceptions, CI guardrails. | MIT | 687 KB | Modern Java services. |
 | `languages/dongzy0617-javafx-skill` | https://github.com/DongZY0617/javafx-skill | 7 JavaFX skills: architecture, FXML design, MVC and MVVM, Spring Boot integration, packaging, review, refactoring. | Apache-2.0 | 6.6 MB | Desktop Java apps. |
+| `languages/altair-bueno-effective-rust` | https://github.com/Altair-Bueno/effective-rust | One skill that steers agents toward idiomatic Rust: reuse std and known crates, the patterns and antipatterns that matter. | Apache-2.0 | 92 KB | Writing idiomatic Rust. |
+| `languages/rizalaslams-laravel-rust-skill` | https://github.com/rizalaslams/laravel-rust-skill | One skill for Laravel-style Rust on Axum, Tokio and SQLx. | MIT | 41 KB | Building a Rust web API with Laravel habits. |
+| `languages/embedded-unfiltered-embedded-ai-skills` | https://github.com/embedded-unfiltered/embedded-ai-skills | 45 embedded skills: STM32 and ESP32 drivers, FreeRTOS, Cortex-M fault analysis, bootloader OTA, cellular, Bluetooth, cross-compilation, datasheet analysis, CI. | Apache-2.0 | 201 KB | Firmware and IoT work. |
 
 Linked only:
 
@@ -508,6 +519,11 @@ Linked only:
 | `backend/vstorm-co-production-stack-skills` | https://github.com/vstorm-co/production-stack-skills | 11 skills that turn an agent into a production reviewer: FastAPI structure, Postgres, Docker, monitoring, error handling, deploy, a production check pass. | MIT | 217 KB | Hardening a service before it ships. |
 | `backend/ewtryocb-fastapi-claude-template` | https://github.com/ewtryocb/fastapi-claude-template | An agent-first FastAPI template with six skills covering endpoints, repositories, use cases, migrations, API clients and tests. | MIT | 729 KB | Starting a FastAPI service. |
 | `backend/saizul-bash-shell-skills` | https://github.com/saizul/bash-shell-skills | 9 shell skills: script templates, POSIX portability, safe file operations, cron-safe scripts, text processing recipes, lint with ShellCheck, dotfile and task-runner review. | MIT | 150 KB | Writing shell scripts. |
+| `backend/saizul-python-dev-skills` | https://github.com/saizul/python-dev-skills | 9 Python skills: pyproject packaging, dependency hygiene, typing adoption, pytest patterns, logging and errors, profiling, CLI design, project scaffold. | MIT | 140 KB | Python project upkeep. |
+| `backend/denyszhak-pystack-skills` | https://github.com/denyszhak/pystack-skills | 12 skills for typed Python backends with pragmatic DDD: pure domain layer, aggregates and repositories, service and schema cohesion, outbox and message bus, structlog, test pyramid, antipattern cheat sheet. | MIT | 1.2 MB | Structuring a typed Python service. |
+| `backend/kulykivska-claude-plugins` | https://github.com/kulykivska/claude-plugins | 19 plugins used daily across a Python backend, React app and SwiftUI client: feature change, debug, deploy, conversion review, engineering standards, app factory. | MIT | 633 KB | A multi-stack product team setup. |
+| `backend/alcadramin-backslop` | https://github.com/Alcadramin/backslop | 8 skills plus a dependency-free diff scanner that catch backend code agents write before they claim done: fake-done loops, N+1 queries, swallowed errors, structure. | MIT | 548 KB | Reviewing backend work an agent finished. |
+| `backend/ithummanoid-grpc-testkit-testing` | https://github.com/ItHummanoid/grpc-testkit-testing | One skill for writing pytest tests for gRPC services with grpc-testkit. | MIT | 15 KB | Testing a gRPC service. |
 
 Linked only:
 
@@ -535,6 +551,15 @@ Linked only:
 | `databases/amthomas46-azure-sql-best-practices` | https://github.com/amthomas46/azure-sql-best-practices | Azure SQL best practices from the SQL Assessment API and Microsoft guidance, as one skill. | MIT | 61 KB | Working with Azure SQL. |
 | `databases/cskwork-postgres-intelligence` | https://github.com/cskwork/postgres-intelligence | A PostgreSQL intelligence skill for query analysis and tuning. | MIT | 890 KB | Postgres query tuning. |
 | `databases/dhdtech-dba-reviewer` | https://github.com/dhdtech/dba-reviewer | One review skill that catches N+1 queries, missing indexes, migration risks and SQL injection across Django, Rails and raw SQL. | MIT | 87 KB | Reviewing database code. |
+| `databases/mariadb-skills` | https://github.com/MariaDB/skills | 8 official MariaDB skills: query optimisation, replication and HA, system-versioned tables, vector search, MCP, Oracle and MySQL migrations. | MIT | 133 KB | Working on MariaDB. |
+| `databases/evgeniypatlan-percona-mysql-skills` | https://github.com/EvgeniyPatlan/percona-mysql-skills | 14 Percona skills: query optimisation, replication, encryption, masking, audit logging, the operator, migrations from MySQL and Oracle. | MIT | 79 KB | Running Percona Server. |
+| `databases/vstlmkh-designing-databases` | https://github.com/vstlmkh/designing-databases | One evidence-based skill to design, audit and tune PostgreSQL and MySQL/InnoDB schemas. | MIT | 107 KB | Designing a schema. |
+| `databases/apisql-dev-apisql-skill` | https://github.com/apisql-dev/apisql-skill | One skill for agents to work with many database engines through one API: MySQL, Oracle, SQL Server, PostgreSQL, SQLite, Doris, StarRocks, TiDB. | MIT | 8 KB | A multi-engine database task. |
+| `databases/redis-agent-skills` | https://github.com/redis/agent-skills | 28 official Redis skills: core data modelling, connections, clustering, plus agent memory, context gateway, intent router, playbooks. | MIT | 652 KB | Redis work, including agent memory. |
+| `databases/upstash-skills` | https://github.com/upstash/skills | 29 Upstash skills: Redis best practices, QStash queues, rate limiting, vector, blob, box. | MIT | 733 KB | Serverless Redis and queues. |
+| `databases/dragonflydb-redis-audit-skill` | https://github.com/dragonflydb/redis-audit-skill | One read-only skill that audits how code uses Redis, Valkey or Dragonfly and checks the live instance. | Apache-2.0 | 1.1 MB | Auditing Redis usage. |
+| `databases/azuremanagedredis-amr-migration-skill` | https://github.com/AzureManagedRedis/amr-migration-skill | One skill for migrating from Azure Cache for Redis to Azure Managed Redis. | MIT | 408 KB | Migrating a Redis cache on Azure. |
+| `databases/azure-documentdb-agent-kit` | https://github.com/Azure/documentdb-agent-kit | 18 skills for Azure DocumentDB with MongoDB compatibility: data modelling, indexing, vector and full-text search, high availability, framework integrations, deployment. | MIT | 1.1 MB | MongoDB-style work on Azure. |
 
 ## DevOps, cloud and infrastructure
 
@@ -567,6 +592,15 @@ Infrastructure, cloud CLIs, Kubernetes, CI/CD and cost. Several of these are ope
 | `devops/awslabs-agent-plugins` | https://github.com/awslabs/agent-plugins | 34 official AWS agent plugins: Lambda, Step Functions, API Gateway, Amplify, architecture diagrams, serverless deployment and operations. | Apache-2.0 | 2.5 MB | Building on AWS with an agent. |
 | `devops/n0an-observability-agent-skill` | https://github.com/n0an/Observability-Agent-Skill | One Swift observability skill: unified logging, signposts, Metrics, correct instrumentation. | MIT | 120 KB | Instrumenting an Apple app. |
 | `devops/opensuse-opensuse-packaging-skill` | https://github.com/openSUSE/openSUSE-packaging-skill | One skill for authoring, updating, building and submitting openSUSE RPM packages through OBS and the Git packaging workflow. | Apache-2.0 | 6.7 MB | Packaging for openSUSE. |
+| `devops/sinzin91-awesome-sre-skills` | https://github.com/sinzin91/awesome-sre-skills | A curated index of SRE agent skills: monitoring, incident response, observability, on-call. | CC0-1.0 | 5.1 MB | Finding SRE skills to borrow. |
+| `devops/shaiknoorullah-opsbench` | https://github.com/shaiknoorullah/opsbench | 11 chained skills for evidence-driven incident response: evidence collection and cataloguing, parallel hypothesis debugging, timeline, quarantine, forensic synthesis. | MIT | 4.7 MB | Working an incident with evidence discipline. |
+| `devops/ngpayyappilly-author-your-incident-rca` | https://github.com/ngpayyappilly/author-your-incident-rca | One skill that drafts Google SRE-style RCA and postmortem documents from an owner's notes. | MIT | 694 KB | Writing a postmortem. |
+| `devops/haison123-holmes-sre-skills` | https://github.com/haison123/holmes-sre-skills | 4 skills for a HolmesGPT SRE agent: incident analysis, Kafka consumer lag, Kafka service flow, RCA drafts, plus reviewed RCA records. | MIT | 47 KB | Kafka or Kubernetes incident triage. |
+| `devops/siteborne-popperian-sre` | https://github.com/SiteBorne/popperian-sre | One OpenSearch skill that investigates incidents by falsifying hypotheses, with a code-enforced sufficiency gate. | Apache-2.0 | 167 KB | Investigating an incident in OpenSearch. |
+| `devops/saizul-terraform-iac-skills` | https://github.com/saizul/terraform-iac-skills | 9 Terraform and OpenTofu skills: plan review, offline HCL security scan, module design, state operations, drift and cost review, version pinning, CI pipelines. | MIT | 155 KB | Terraform work. |
+| `devops/lestermarch-azure-avm-terraform-copilot-skills` | https://github.com/lestermarch/azure-avm-terraform-copilot-skills | 11 skills for AzAPI-first Azure Verified Modules in Terraform: interfaces, submodules, lifecycle, telemetry, migration, docs, code style. | MIT | 121 KB | Writing Azure Verified Modules. |
+| `devops/letur-iac-review` | https://github.com/LeTuR/iac-review | One forge-agnostic skill for reviewing Terraform pull requests: Azure Verified Module conformance, plan review. | MIT | 134 KB | Reviewing infrastructure PRs. |
+| `devops/chris18191819-terrasuite-skills` | https://github.com/chris18191819/terrasuite-skills | Three skills for Terraform authors: a gate before apply, module structure, drift detection. | MIT | 22 KB | Guarding Terraform changes. |
 
 Linked only:
 

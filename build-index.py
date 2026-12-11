@@ -58,6 +58,14 @@ PICK = """| I am about to | Start with |
 | Build a Python backend | `languages/full-stack-skills-python-skills`, `languages/vivekshevale-eight-eye` |
 | Build a Node or TypeScript backend | `languages/hasaneks-node-craft` |
 | Write or review Rust | `languages/morganlinton-beautifulrust`, `languages/leonardomso-rust-skills` |
+| Write a Python service | `backend/denyszhak-pystack-skills`, `backend/saizul-python-dev-skills` |
+| Work on Redis | `databases/redis-agent-skills`, `databases/upstash-skills` |
+| Work on MySQL or MariaDB | `databases/mariadb-skills`, `databases/evgeniypatlan-percona-mysql-skills` |
+| Design a database schema | `databases/vstlmkh-designing-databases` |
+| Do firmware or IoT work | `languages/embedded-unfiltered-embedded-ai-skills` |
+| Run an incident or write an RCA | `devops/shaiknoorullah-opsbench`, `devops/ngpayyappilly-author-your-incident-rca` |
+| Work on Terraform | `devops/saizul-terraform-iac-skills`, `devops/letur-iac-review` |
+| Write idiomatic Rust | `languages/altair-bueno-effective-rust` |
 | Work in Symfony | `web/yoanbernabeu-symfony-yoandev-skills`, `web/d9beud-symfony-skills` |
 | Start a FastAPI service | `backend/ewtryocb-fastapi-claude-template` |
 | Write shell scripts | `backend/saizul-bash-shell-skills` |
