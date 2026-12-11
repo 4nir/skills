@@ -215,3 +215,17 @@ testing	loop/ios-simulator-testing-skill	vendored	MIT	55752a1c49a7
 testing	relux-works/skill-android-testing-tools	vendored	Apache-2.0	47a30e33da0e
 testing	Kofiloski/ios-release-quality-toolkit	vendored	MIT	145c0cda8c02
 integrations	axosecurity/ai-function-builder-skills	vendored	MIT	de63c33e2012
+testing	skydoves/android-testing-skills	vendored	Apache-2.0	8665ed59643c
+ios	AvdLee/Swift-Concurrency-Agent-Skill	vendored	MIT	3b1580d8398e
+ios	twostraws/Swift-Concurrency-Agent-Skill	vendored	MIT	bee3f69ba171
+ios	kylehughes/the-unofficial-swift-concurrency-migration-skill	vendored	MIT	bcb4569878ff
+ios	kageroumado/swiftui-macos-skill	vendored	MIT	35dd9e51bc42
+ios	rusel95/ios-agent-skills	vendored	MIT	ff0d5455fa36
+general	Nebutra/MinerU-Skill	vendored	MIT	02433d814f3d
+apis	rahul-ai-studio/awesome-finance-apis	vendored	MIT	b18d3addb050
+apis	weatherlink/awesome-weatherlink	vendored	Apache-2.0	47610303bd92
+data-ml	laplace0x/awesome-agent-trading	vendored	MIT	3eb53dfa9f02
+general	existential-birds/beagle	vendored	Apache-2.0	ab52fb8b0c4c
+general	codejunkie99/agentic-stack	vendored	Apache-2.0	11a75e16b6cb
+general	disler/super-simple-software-factory	vendored	MIT	de31374882e7
+general	simota/agent-skills	link-only	MIT	80dade02b5dc

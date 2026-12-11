@@ -71,6 +71,10 @@ PICK = """| I am about to | Start with |
 | Work in .NET | `languages/managedcode-dotnet-skills`, `languages/aaronontheweb-dotnet-skills` |
 | Work in Elixir or Symfony | `languages/georgeguimaraes-elixir-agent-tools`, `languages/smnandre-symfony-ux-skills` |
 | Instrument a service | `devops/ollygarden-opentelemetry-agent-skills`, `devops/datadog-labs-agent-skills` |
+| Work with Swift concurrency | `ios/avdlee-swift-concurrency-agent-skill`, `ios/kylehughes-the-unofficial-swift-concurrency-migration-skill` |
+| Parse PDFs or Office files to text | `general/nebutra-mineru-skill` |
+| Repeat a workflow deterministically | `general/disler-super-simple-software-factory` |
+| Find market or weather data | `apis/rahul-ai-studio-awesome-finance-apis`, `apis/weatherlink-awesome-weatherlink` |
 | Test an iOS or Android UI | `testing/loop-ios-simulator-testing-skill`, `testing/relux-works-skill-android-testing-tools` |
 | Work with MongoDB or Neon Postgres | `databases/mongodb-agent-skills`, `databases/neondatabase-agent-skills` |
 | Work on Vue, Rails, Django or Wagtail | `languages/vuejs-ai-skills`, `languages/thibautbaissac-rails-ai-agents`, `languages/viewflow-seedkit`, `languages/wagtail-agent-skills` |

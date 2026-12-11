@@ -1,6 +1,6 @@
 # Local changes
 
-Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 57 files that were edited before publishing.
+Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 60 files that were edited before publishing.
 
 GitHub refuses a push that contains strings shaped like live API keys, and these upstream files use real-looking example credentials in their documentation, tests and secret-scanning fixtures. Only the credential-shaped literal was replaced, with a placeholder (`sk_live_EXAMPLE_REDACTED`, `AKIAEXAMPLEREDACT`, `ghp_EXAMPLE_REDACTED`, `github_pat_EXAMPLE_REDACTED`, `xoxb-EXAMPLE-REDACTED`, `dt0c01.EXAMPLE_REDACTED.EXAMPLE`, and a similar placeholder for each provider). Nothing else in those files changed. Diff against upstream to confirm.
 
@@ -22,6 +22,9 @@ Most of them sit in the security, backend and MCP packs, which is expected: a se
 | `devops/terramate-io-agent-skills/skills/terraform-best-practices/rules/security-credentials.md` | AWS-shaped access key id |
 | `devops/terramate-io-agent-skills/skills/terraform-best-practices/rules/security-no-hardcoded-secrets.md` | AWS-shaped access key id |
 | `gamedev/kanaworksai-hue-effekseer-vfx-skill/tests/test_privacy.py` | GitHub-shaped token |
+| `general/codejunkie99-agentic-stack/.agent/tools/_cli.py` | AWS-shaped access key id, GitHub-shaped token |
+| `general/codejunkie99-agentic-stack/tests/test_claude_code_hook.py` | Stripe-shaped example key |
+| `general/codejunkie99-agentic-stack/tests/test_orchestration_evolution_memory.py` | AWS-shaped access key id |
 | `integrations/kajisho5-transcription-skill/tests/test_vocab.py` | AWS-shaped access key id |
 | `ios/ivan-magda-swift-security-skill/swift-security-expert/references/compliance-owasp-mapping.md` | Stripe-shaped example key |
 | `ios/ivan-magda-swift-security-skill/swift-security-expert/references/credential-storage-patterns.md` | Stripe-shaped example key |

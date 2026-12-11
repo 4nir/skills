@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 216 entries: 162 copied into this repo, 54 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 230 entries: 175 copied into this repo, 55 linked.
 
-- 162 repos are copied into this repo, each with its own LICENSE file. 57 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 54 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 175 repos are copied into this repo, each with its own LICENSE file. 60 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 55 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -42,6 +42,10 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Work in .NET | `languages/managedcode-dotnet-skills`, `languages/aaronontheweb-dotnet-skills` |
 | Work in Elixir or Symfony | `languages/georgeguimaraes-elixir-agent-tools`, `languages/smnandre-symfony-ux-skills` |
 | Instrument a service | `devops/ollygarden-opentelemetry-agent-skills`, `devops/datadog-labs-agent-skills` |
+| Work with Swift concurrency | `ios/avdlee-swift-concurrency-agent-skill`, `ios/kylehughes-the-unofficial-swift-concurrency-migration-skill` |
+| Parse PDFs or Office files to text | `general/nebutra-mineru-skill` |
+| Repeat a workflow deterministically | `general/disler-super-simple-software-factory` |
+| Find market or weather data | `apis/rahul-ai-studio-awesome-finance-apis`, `apis/weatherlink-awesome-weatherlink` |
 | Test an iOS or Android UI | `testing/loop-ios-simulator-testing-skill`, `testing/relux-works-skill-android-testing-tools` |
 | Work with MongoDB or Neon Postgres | `databases/mongodb-agent-skills`, `databases/neondatabase-agent-skills` |
 | Work on Vue, Rails, Django or Wagtail | `languages/vuejs-ai-skills`, `languages/thibautbaissac-rails-ai-agents`, `languages/viewflow-seedkit`, `languages/wagtail-agent-skills` |
@@ -99,6 +103,10 @@ Some packs keep their skills one level down (`skills/<name>/SKILL.md`, `.github/
 | `general/virgiliojr94-book-to-skill` | https://github.com/virgiliojr94/book-to-skill | Turns books and documents into structured, on-demand skills. | MIT | 3 MB | You want a book method usable by an agent. |
 | `general/ferdinandobons-brand-docs` | https://github.com/ferdinandobons/brand-docs | Three skills that learn your existing Word, PowerPoint and Excel templates and generate new documents in that style. | MIT | 6 MB | Documents that must match a company template. |
 | `general/techygarg-lattice` | https://github.com/techygarg/lattice | 60 composable engineering-discipline skills: architecture, clean code, DDD, bug fixing, review, context anchoring, collaborative judgment. | MIT | 10 MB | You want process discipline rather than stack knowledge. |
+| `general/nebutra-mineru-skill` | https://github.com/Nebutra/MinerU-Skill | Two skills that parse PDF, Office files and images into clean Markdown with LaTeX, tables and OCR, through a zero-dependency CLI. | MIT | 1 MB | Getting structured text out of documents. |
+| `general/existential-birds-beagle` | https://github.com/existential-birds/beagle | 86 framework-aware skills for code review, docs and test plans: Elixir, Axum, Bubble Tea, CloudKit, App Intents, architecture analysis, AI-writing detection. | Apache-2.0 | 4 MB | Reviewing code in a specific framework. |
+| `general/codejunkie99-agentic-stack` | https://github.com/codejunkie99/agentic-stack | 19 skills forming a portable .agent/ folder (memory, skills, protocols) that plugs into several harnesses, with debug, deploy checklist, data layer and evolution skills. | Apache-2.0 | 9 MB | You want one agent setup that moves between tools. |
+| `general/disler-super-simple-software-factory` | https://github.com/disler/super-simple-software-factory | One skill that stamps repeatable agent-plus-code workflows into a repo, with deterministic Python owning the mechanics. | MIT | 10 MB | Repeating a workflow reliably instead of re-prompting it. |
 
 Linked only:
 
@@ -116,6 +124,7 @@ Linked only:
 | https://github.com/borghei/Claude-Skills | 411 skills, 16 agents and a large standard-library Python toolset spanning engineering, design, product and marketing. | NOASSERTION | 47 MB | Breadth when nothing else here covers a niche. | Custom licence; 47 MB. |
 | https://github.com/Shubhamsaboo/awesome-llm-apps | 100+ AI agent and RAG apps with skills, including orchestrator-worker patterns and a ChatGPT app builder. | Apache-2.0 | 225 MB | Learning by reading real agent apps. | 225 MB. |
 | https://github.com/microsoft/hve-core | 106 components from Microsoft Hypervelocity Engineering: instructions, prompts, agents and skills for ADO backlogs, pull requests, ADRs, architecture reviews, accessibility. | MIT | 64 MB | Working in a Microsoft-heavy engineering team. | 64 MB. |
+| https://github.com/simota/agent-skills | 90 specialist agents plus extensions for Claude Code, Codex CLI and Antigravity: architect, builder, breach, canon and more. | MIT | 83 MB | Breadth of specialist roles. | 83 MB. |
 
 ## Android and Kotlin
 
@@ -156,6 +165,11 @@ Linked only:
 | `ios/ivan-magda-swift-security-skill` | https://github.com/ivan-magda/swift-security-skill | Keychain, credential storage and crypto on Apple platforms. | MIT | 680 KB | Storing tokens or passwords on iOS or macOS. |
 | `ios/xopoko-build-swift-apps` | https://github.com/Xopoko/build-swift-apps | 61 skills: Xcode build tuning, SwiftUI performance inspection, macOS window and AppKit bridging, notarization, App Store ASO audit, TestFlight coordination, profiling. | MIT | 5 MB | Building, profiling and shipping Swift apps on iOS and macOS. |
 | `ios/daveebbelaar-bama` | https://github.com/daveebbelaar/bama | 21 skills for native Mac apps: plan (research, clone, user stories), design (app icon, layout grid, mac design, UX), ship (build and verify, test, improve loop). | MIT | 2 MB | Building a native macOS app end to end. |
+| `ios/avdlee-swift-concurrency-agent-skill` | https://github.com/AvdLee/Swift-Concurrency-Agent-Skill | One expert Swift Concurrency skill: safe concurrency, performance and migration guidance. | MIT | 1 MB | Any async Swift work. |
+| `ios/twostraws-swift-concurrency-agent-skill` | https://github.com/twostraws/Swift-Concurrency-Agent-Skill | Paul Hudson swift-concurrency-pro skill, plus an API update skill. | MIT | 45 KB | Reviewing Swift concurrency code. |
+| `ios/kylehughes-the-unofficial-swift-concurrency-migration-skill` | https://github.com/kylehughes/the-unofficial-swift-concurrency-migration-skill | The Swift Concurrency Migration Guide packaged as a skill. | MIT | 54 KB | Moving an app to Swift 6 concurrency checking. |
+| `ios/kageroumado-swiftui-macos-skill` | https://github.com/kageroumado/swiftui-macos-skill | One skill for SwiftUI on macOS: observation, concurrency and runtime behaviour. | MIT | 42 KB | A Mac app written in SwiftUI. |
+| `ios/rusel95-ios-agent-skills` | https://github.com/rusel95/ios-agent-skills | 12 iOS skills: SwiftUI MVVM, TCA, concurrency, testing, security, accessibility, localisation, logging, benchmarking, GCD to operations. | MIT | 2 MB | Day to day iOS work beyond one screen. |
 
 Linked only:
 
@@ -347,6 +361,7 @@ The web design links (impeccable, hallmark, taste-skill) under Web also apply he
 | `testing/loop-ios-simulator-testing-skill` | https://github.com/loop/ios-simulator-testing-skill | One skill for headless iOS simulator testing: build, XCUITest, screenshots from the CLI. | MIT | 15 KB | Running iOS UI tests without opening Xcode. |
 | `testing/relux-works-skill-android-testing-tools` | https://github.com/relux-works/skill-android-testing-tools | One skill plus toolkit for Android UI testing: screenshot capture, page objects, Espresso, UIAutomator, Compose testing. | Apache-2.0 | 283 KB | Android UI tests with screenshots. |
 | `testing/kofiloski-ios-release-quality-toolkit` | https://github.com/Kofiloski/ios-release-quality-toolkit | Three skills: App Store review risk, XCUITest testability repairs, evidence-rich simulator checks, an AI UI check. | MIT | 157 KB | Before submitting to the App Store. |
+| `testing/skydoves-android-testing-skills` | https://github.com/skydoves/android-testing-skills | 54 Android testing skills: Compose UI testing, semantics matchers, screenshots and screen recording in CI, JVM unit tests, ADB, test strategy, auditing an existing suite. | Apache-2.0 | 495 KB | Writing or fixing Android tests. |
 
 Linked only:
 
@@ -389,6 +404,8 @@ Directories of public APIs, free-tier services, free model endpoints, open datas
 | `apis/bytewax-awesome-public-real-time-datasets` | https://github.com/bytewax/awesome-public-real-time-datasets | List of public datasets that stream in real time, maintained by the Bytewax team. | CC0-1.0 | 281 KB | Testing a streaming or real-time feature against live public data. |
 | `apis/shaikhwarsi-free-ai-tools` | https://github.com/ShaikhWarsi/free-ai-tools | Curated list of free and low-cost AI tools, LLM APIs, IDEs, agents and infrastructure. | MIT | 339 KB | Building an AI feature with little or no budget. |
 | `apis/clawlabsai-free-ai-models` | https://github.com/ClawLabsAI/free-ai-models | Daily-updated list of free LLM APIs ranked by quality with live status, plus an OpenAI-compatible client. | MIT | 244 KB | You need a free model endpoint to develop against. |
+| `apis/rahul-ai-studio-awesome-finance-apis` | https://github.com/rahul-ai-studio/awesome-finance-apis | Free and freemium APIs for banking, capital markets, FX and derivatives data. | MIT | 21 KB | You need market or banking data. |
+| `apis/weatherlink-awesome-weatherlink` | https://github.com/weatherlink/awesome-weatherlink | Libraries, projects and code built on the WeatherLink APIs. | Apache-2.0 | 55 KB | Weather station data. |
 
 Linked only:
 
@@ -437,6 +454,7 @@ Linked only:
 | `data-ml/datalayer-jupyter-ai-agents` | https://github.com/datalayer/jupyter-ai-agents | JupyterLab extension that gives notebooks MCP tools and skills, so an agent can chat with and run a notebook. | BSD-3-Clause | 1.5 MB | Running an agent inside JupyterLab. |
 | `data-ml/monte-carlo-data-mc-agent-toolkit` | https://github.com/monte-carlo-data/mc-agent-toolkit | Official Monte Carlo skills: data and agent observability, root-cause analysis, incident response, asset health, validation notebooks. | Apache-2.0 | 4 MB | Data quality or agent observability work with Monte Carlo. |
 | `data-ml/langfuse-skills` | https://github.com/langfuse/skills | Three skills for Langfuse: tracing, prompt management and evals, plus migrating to it and a skill creator. | MIT | 2 MB | Instrumenting an LLM feature, or comparing prompt versions. |
+| `data-ml/laplace0x-awesome-agent-trading` | https://github.com/laplace0x/awesome-agent-trading | Tools, frameworks, skills and APIs for AI agent trading in crypto and traditional markets. | MIT | 1 MB | Building an agent that trades. |
 
 Linked only:
 
