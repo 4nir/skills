@@ -96,6 +96,10 @@ PICK = """| I am about to | Start with |
 | Test an iOS or Android UI | `testing/loop-ios-simulator-testing-skill`, `testing/relux-works-skill-android-testing-tools` |
 | Build on the Gemini API | `integrations/google-gemini-gemini-skills` |
 | Draw a chart | `mcp/antvis-mcp-server-chart` |
+| Make writing read like a person wrote it | `general/nanako0129-sepia` |
+| Stop an agent inventing extra work | `general/lennney-stop-that-shit` |
+| Build a memory vault | `general/ar9av-obsidian-wiki` |
+| Prove a change works in the real app | https://github.com/reticlehq/reticle |
 | Get a CV past ATS | `general/devcelio-resume-template` |
 | Make a repo README that sells | `general/oil-oil-beautify-github-readme` |
 | Work with MongoDB or Neon Postgres | `databases/mongodb-agent-skills`, `databases/neondatabase-agent-skills` |

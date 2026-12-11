@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 348 entries: 282 copied into this repo, 66 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 366 entries: 292 copied into this repo, 74 linked.
 
-- 282 repos are copied into this repo, each with its own LICENSE file. 90 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 66 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 292 repos are copied into this repo, each with its own LICENSE file. 90 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 74 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -67,6 +67,10 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Test an iOS or Android UI | `testing/loop-ios-simulator-testing-skill`, `testing/relux-works-skill-android-testing-tools` |
 | Build on the Gemini API | `integrations/google-gemini-gemini-skills` |
 | Draw a chart | `mcp/antvis-mcp-server-chart` |
+| Make writing read like a person wrote it | `general/nanako0129-sepia` |
+| Stop an agent inventing extra work | `general/lennney-stop-that-shit` |
+| Build a memory vault | `general/ar9av-obsidian-wiki` |
+| Prove a change works in the real app | https://github.com/reticlehq/reticle |
 | Get a CV past ATS | `general/devcelio-resume-template` |
 | Make a repo README that sells | `general/oil-oil-beautify-github-readme` |
 | Work with MongoDB or Neon Postgres | `databases/mongodb-agent-skills`, `databases/neondatabase-agent-skills` |
@@ -180,6 +184,10 @@ Some packs keep their skills one level down (`skills/<name>/SKILL.md`, `.github/
 | `general/fcakyon-claude-codex-settings` | https://github.com/fcakyon/claude-codex-settings | 145 skills plus battle-tested configs, hooks and agents for Claude Code, Codex and Cursor. | Apache-2.0 | 8 MB | Setting up several harnesses consistently. |
 | `general/ferdinandobons-startup-skill` | https://github.com/ferdinandobons/startup-skill | Four startup skills: competitor analysis, positioning, pitch, design. | MIT | 1 MB | Shaping a startup pitch. |
 | `general/hesamsheikh-octogent` | https://github.com/hesamsheikh/octogent | An orchestration dashboard over Claude Code for managing context, automation and parallel work. | MIT | 4 MB | Running several agent sessions. |
+| `general/ar9av-obsidian-wiki` | https://github.com/Ar9av/obsidian-wiki | 42 skills that build and maintain a digital brain in an Obsidian wiki: history ingest from Claude, Codex, Copilot and Hermes, cross-linking, graph colouring, validation, daily updates. | MIT | 24 MB | Memory that lives in your own vault. |
+| `general/lennney-stop-that-shit` | https://github.com/lennney/stop-that-shit | Four skills and hooks that block an agent from inventing work: unrequested hashes, checksums and scope creep. | MIT | 1 MB | The agent keeps adding things nobody asked for. |
+| `general/nanako0129-sepia` | https://github.com/Nanako0129/sepia | Six de-AI writing skills: rewrite, review, refactor, recreate, a Hemingway mode, and plain writing. | MIT | 1 MB | Text that should read like a person wrote it. |
+| `general/openraiser-nanoresearch` | https://github.com/OpenRaiser/NanoResearch | 16 skills for autonomous research: idea generation, training recipes, LM evaluation harness, academic plotting, paper writing, experiments. | MIT | 24 MB | Running a research project end to end. |
 
 Linked only:
 
@@ -207,6 +215,8 @@ Linked only:
 | https://github.com/NVIDIA/SkillEvaluator | Framework for evaluating agent skills with quality gates, security scanning and harness runs. | Apache-2.0 | 73 MB | Scoring skills before adopting them. | 73 MB. |
 | https://github.com/libukai/awesome-agent-skills | A guide to the Agent Skills ecosystem: quickstart, resources, curated skills and tools. | None | 37 MB | Learning the ecosystem. | No licence file. |
 | https://github.com/runkids/skillshare | Syncs skills, agents, MCP servers and plugins to every AI CLI tool with one command. | MIT | 158 MB | Sharing a setup across tools and teammates. | 158 MB. |
+| https://github.com/tech-leads-club/agent-skills | 97 validated skills for professional coding agents: AWS advisor, Chrome DevTools, Cloudflare deploy, coding guidelines, cold outreach, pricing. | NOASSERTION | 29 MB | A validated registry to browse. | Custom licence. |
+| https://github.com/rpamis/comet | 85 skills forming an idea-to-evaluated-workflow harness: build, review, archive, bilingual docs. | MIT | 156 MB | Turning ideas into evaluated workflows. | 156 MB. |
 
 ## Android and Kotlin
 
@@ -228,6 +238,7 @@ Linked only:
 | `android/haidrrrry-compose-kotlin-agent-skills` | https://github.com/haidrrrry/compose-kotlin-agent-skills | Four Kotlin and Compose skills: architecture with strict MVI, Compose UI, testing, plus a top-level skill. | MIT | 1 MB | A Compose app with strict architecture. |
 | `android/small-snake-android-code-review-skills` | https://github.com/Small-snake/android-code-review-skills | Three diff-first review skills: Android, Compose and coroutines. | MIT | 57 KB | Reviewing an Android diff. |
 | `android/android-skills` | https://github.com/android/skills | 44 official Android skills: adaptive layouts, AGP 9 upgrade, the Android CLI, Automotive, intent and JNI security, permissions, profiler, ANR audit, app functions. | Apache-2.0 | 3 MB | Any Android platform work where you want Google own guidance. |
+| `android/mertkanfirlar-claude-mobile-skills` | https://github.com/MertkanFirlar/claude-mobile-skills | Five React Native skills: signed Android release, Play Store shipping, AdMob integration, debug build failures, new architecture migration. | MIT | 105 KB | Shipping a React Native app to Play. |
 
 Linked only:
 
@@ -349,6 +360,8 @@ Per-language and per-framework packs. These are the ones to install when the wor
 | `languages/smnandre-symfony-ux-skills` | https://github.com/smnandre/symfony-ux-skills | 20 Symfony UX skills: Live Component, Twig Component, Turbo, Stimulus, Chart.js, icons, CSS, autocomplete. | MIT | 437 KB | Building interactive Symfony UIs. |
 | `languages/oliver-kriska-claude-elixir-phoenix` | https://github.com/oliver-kriska/claude-elixir-phoenix | Elixir and Phoenix LiveView plugin: 26 specialist agents, Iron Laws enforcement, Tidewave MCP. | MIT | 5 MB | LiveView work. |
 | `languages/decebals-claude-code-java` | https://github.com/decebals/claude-code-java | 18 Java skills: code review, architecture review, concurrency review, design patterns, migration, changelog, issue triage. | MIT | 90 KB | Java code review and maintenance. |
+| `languages/cxuu-golang-skills` | https://github.com/cxuu/golang-skills | 20 Go skills distilled from Google, Uber and community style guides: concurrency, context, error handling, data structures, documentation, review. | Apache-2.0 | 522 KB | Idiomatic Go. |
+| `languages/madflojo-go-style-agent-skill` | https://github.com/madflojo/go-style-agent-skill | One Go style guide skill. | Apache-2.0 | 129 KB | A quick Go style check. |
 
 ## Backend, data and platform
 
@@ -412,6 +425,7 @@ Linked only:
 | https://github.com/OptimNow/cloud-finops-skills | Six FinOps skills: cost estimate for an architecture, bill review, commitment checks, FinOps Foundation aligned. | CC-BY-SA-4.0 | 8 MB | Working out what a cloud design will cost before building it. | Share-alike licence; linked instead of copied. |
 | https://github.com/mawero83/google-sre-skills | 57 Google SRE skills: SLOs, alerting on SLOs, alert noise reduction, capacity planning, canarying, chaos engineering, cascading failures, availability math. | NOASSERTION | 216 KB | Designing reliability targets, or fighting alert noise. | Custom licence. |
 | https://github.com/rcampos09/performance-testing-skills | Five skills: k6, Gatling and Locust best practices, performance strategy, report analysis. | None | 194 KB | Load testing a service. | No licence file. |
+| https://github.com/hoangsonww/Claude-Code-Agent-Monitor | 86 skills around a monitoring dashboard for Claude Code and Codex: cost and budget alerts, cache efficiency, concurrency and config audits. | MIT | 122 MB | Watching agent cost and behaviour. | 122 MB. |
 
 ## Integrations and media
 
@@ -450,6 +464,8 @@ Linked only:
 | https://github.com/kajisho5/ffmpeg-skill | 41 FFmpeg tools with a machine-readable contract and an MCP server: a local video editor an agent can drive. | MIT | 137 MB | Cutting, converting or captioning video locally. | 137 MB; kept linked. |
 | https://github.com/MojoAuth/skills | 14 authentication skills: passwordless login, MFA, and OIDC hosted pages with per-framework guides for Android, iOS, Angular, Next.js, Go, Java, Laravel and .NET. | None | 45 KB | Adding login and MFA to an app. | No licence file. |
 | https://github.com/scenario-labs/skills | 192 skills for generating images, video, audio and 3D with the right model per job, priced before it runs, including 3ds Max, Blender and archviz workflows. | MIT | 52 MB | Producing game or product assets with AI models. | 52 MB. |
+| https://github.com/kurbaitaev/ghost-editor | AI video editor skill: talking-head footage in, finished reel out, 19 styles. | MIT | 40 MB | Cutting talking-head video. | 40 MB. |
+| https://github.com/zhuyansen/awesome-claude-video-skills | A directory of 180 repos and toolkits for making video with coding agents. | NOASSERTION | 51 MB | Finding a video tool. | Custom licence. |
 
 ## Design and UI
 
@@ -477,6 +493,13 @@ The web design links (impeccable, hallmark, taste-skill) under Web also apply he
 | `design/owl-listener-designer-skills` | https://github.com/Owl-Listener/designer-skills | 111 designer skills covering research, design systems, UI, accessibility, A/B design, card sorting and animation principles. | MIT | 582 KB | A design process, not just visuals. |
 | `design/rohitg00-awesome-claude-design` | https://github.com/rohitg00/awesome-claude-design | DESIGN.md prompts by aesthetic family, remix recipes and teardowns. | MIT | 1 MB | Choosing an aesthetic direction. |
 | `design/mankidev-antialgorithm` | https://github.com/mankidev/antialgorithm | One skill that steers the model away from its first, most average answer in creative work: names, ideas, logos, posters. | MIT | 2 MB | Output that keeps coming out generic. |
+| `design/sergiobanhos-generate-icons` | https://github.com/sergiobanhos/generate-icons | One skill that draws an original icon library matching a design system, for React, Vue, Svelte and React Native. | MIT | 2 MB | A project needs its own icons. |
+
+Linked only:
+
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/kubai087/kubai-icons | Animated icons in one consistent style, with line and duotone sets. | NOASSERTION | 34 MB | Animated icon sets. | Custom licence. |
 
 ## Testing and QA
 
@@ -504,6 +527,7 @@ Linked only:
 | --- | --- | --- | --- | --- | --- |
 | https://github.com/hyhmrright/brooks-lint | Portable code quality review skills for Codex, Cursor, Copilot: architecture, tech debt. | MIT | 393 MB | A review pass over a whole codebase. | 403 MB. |
 | https://github.com/zernie/testbud | 71 skills that grade a Claude Code setup (CLAUDE.md, skills, hooks, subagents) and prove each guard actually fires. | MIT | 46 MB | Auditing your own agent configuration. | 46 MB. |
+| https://github.com/reticlehq/reticle | 22 skills that drive the real app in a browser or on the desktop and return proof: agentic TDD, false-green tests, UI debugging, design-system compliance, replaying user flows. | Apache-2.0 | 169 MB | Proving an agent change actually works. | 169 MB. |
 
 ## Release and CI
 
@@ -600,6 +624,7 @@ Linked only:
 | `data-ml/kaelio-ktx` | https://github.com/Kaelio/ktx | 17 skills forming an executable context layer for data work: analytics, dbt and Looker ingest, live database ingest, SQL history digests. | Apache-2.0 | 12 MB | Analytics work over existing SQL and BI. |
 | `data-ml/himself65-finance-skills` | https://github.com/himself65/finance-skills | 26 financial analysis skills: valuation, earnings preview and recap, estimate analysis, ETF premium, sentiment, Fintel data. | MIT | 2 MB | Analysing a company or a portfolio. |
 | `data-ml/alphagbm-skills` | https://github.com/AlphaGBM/skills | 28 stock and options skills: backtests, greeks, hedge advice, dividend and grid strategies, causal research, earnings plays. | MIT | 642 KB | Options or systematic trading research. |
+| `data-ml/muxuuu-serenity-skill` | https://github.com/muxuuu/serenity-skill | One skill for supply-chain bottleneck stock research. | MIT | 80 KB | Researching a supply-chain angle on a company. |
 
 Linked only:
 
@@ -607,6 +632,7 @@ Linked only:
 | --- | --- | --- | --- | --- | --- |
 | https://github.com/Unknown-333/awesome-data-engineering-skills | 36 data engineering skills: dbt, Airflow, Dagster, Prefect, Spark, Snowflake, BigQuery, Iceberg, Kafka. | NOASSERTION | 2 MB | A second set of pipeline skills when the first misses your tool. | Custom licence. |
 | https://github.com/ContextJet-ai/awesome-llm-observability | 50+ LLM observability tools plus 26 skills: evals, guardrails, fallbacks, tracing review, model comparison, debugging an agent from traces. | NOASSERTION | 239 KB | Making an LLM feature measurable. | Custom licence. |
+| https://github.com/gooseworks-ai/goose-skills | 185 growth and GTM skills plus data APIs: ads, social, content, lead generation, performance analysis. | MIT | 91 MB | Running growth or ads work. | 91 MB. |
 
 ## Security
 
@@ -642,6 +668,7 @@ Linked only:
 | `gamedev/el4cteo-godot-skills` | https://github.com/EL4CTEO/godot-skills | 27 Godot 4.7 skills: 2D and 3D gameplay, rendering, animation, audio, C#, addons, editor tooling, architecture, exact API lookup. | MIT | 395 KB | Building in Godot 4.7. |
 | `gamedev/arjun988-blender-skills` | https://github.com/arjun988/blender-skills | 94 Blender skills plus a director layer: modelling, animation, archviz, asset optimisation, world and style packs. | MIT | 576 KB | Producing 3D assets in Blender. |
 | `gamedev/htdt-godogen` | https://github.com/htdt/godogen | Two skills: asset generation and an engine guide for building games in Godot. | MIT | 637 KB | Generating game assets. |
+| `gamedev/el4cteo-blender-skills` | https://github.com/EL4CTEO/blender-skills | 28 Blender 5.3 skills: modelling, rigging, shape keys, clothing, environment kits, export pipelines, game optimisation, addon development, asset QA. | MIT | 6 MB | Serious Blender production work. |
 
 Linked only:
 
