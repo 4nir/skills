@@ -25,7 +25,7 @@ PATTERNS = [
     (re.compile(r"xox[baprs]-[A-Za-z0-9-]{10,}"), "xoxb-EXAMPLE-REDACTED", "Slack-shaped bot token"),
     (re.compile(r"dt0c[0-9a-z]{2}\.[A-Z0-9]{20,}\.[A-Z0-9]{40,}"), "dt0c01.EXAMPLE_REDACTED.EXAMPLE", "Dynatrace API token"),
     (re.compile(r"sk-ant-[A-Za-z0-9_-]{30,}"), "sk-ant-EXAMPLE_REDACTED", "Anthropic-shaped key"),
-    (re.compile(r"sk-(?:proj-)?[A-Za-z0-9_-]{40,}"), "sk-EXAMPLE_REDACTED", "OpenAI-shaped key"),
+    (re.compile(r"(?<![A-Za-z0-9])sk-(?:proj-)?[A-Za-z0-9]{40,}"), "sk-EXAMPLE_REDACTED", "OpenAI-shaped key"),
     (re.compile(r"npm_[A-Za-z0-9]{36}"), "npm_EXAMPLE_REDACTED", "npm token"),
     (re.compile(r"hf_[A-Za-z0-9]{30,}"), "hf_EXAMPLE_REDACTED", "Hugging Face token"),
     (re.compile(r"SG\.[A-Za-z0-9_-]{16,}\.[A-Za-z0-9_-]{30,}"), "SG.EXAMPLE_REDACTED.EXAMPLE", "SendGrid-shaped key"),

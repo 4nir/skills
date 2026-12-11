@@ -2,7 +2,7 @@
 
 Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 191 entries: 141 copied into this repo, 50 linked.
 
-- 141 repos are copied into this repo, each with its own LICENSE file. 57 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 141 repos are copied into this repo, each with its own LICENSE file. 56 files carry redacted example credentials; see LOCAL-CHANGES.md.
 - 50 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.

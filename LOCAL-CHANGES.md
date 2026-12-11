@@ -1,6 +1,6 @@
 # Local changes
 
-Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 57 files that were edited before publishing.
+Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 56 files that were edited before publishing.
 
 GitHub refuses a push that contains strings shaped like live API keys, and these upstream files use real-looking example credentials in their documentation, tests and secret-scanning fixtures. Only the credential-shaped literal was replaced, with a placeholder (`sk_live_EXAMPLE_REDACTED`, `AKIAEXAMPLEREDACT`, `ghp_EXAMPLE_REDACTED`, `github_pat_EXAMPLE_REDACTED`, `xoxb-EXAMPLE-REDACTED`, `dt0c01.EXAMPLE_REDACTED.EXAMPLE`, and a similar placeholder for each provider). Nothing else in those files changed. Diff against upstream to confirm.
 
@@ -8,7 +8,6 @@ Most of them sit in the security, backend and MCP packs, which is expected: a se
 
 | File | What was replaced |
 | --- | --- |
-| `apis/awesomedata-awesome-public-datasets/README.rst` | OpenAI-shaped key |
 | `backend/nitinjain999-platform-skills/plugins/platform-skills/references/kingfisher.md` | AWS-shaped access key id, GitHub-shaped token |
 | `backend/nitinjain999-platform-skills/plugins/platform-skills/skills/kingfisher/SKILL.md` | AWS-shaped access key id |
 | `backend/nitinjain999-platform-skills/references/kingfisher.md` | AWS-shaped access key id, GitHub-shaped token |
