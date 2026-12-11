@@ -90,6 +90,10 @@ PICK = """| I am about to | Start with |
 | Repeat a workflow deterministically | `general/disler-super-simple-software-factory` |
 | Find market or weather data | `apis/rahul-ai-studio-awesome-finance-apis`, `apis/weatherlink-awesome-weatherlink` |
 | Test an iOS or Android UI | `testing/loop-ios-simulator-testing-skill`, `testing/relux-works-skill-android-testing-tools` |
+| Build on the Gemini API | `integrations/google-gemini-gemini-skills` |
+| Draw a chart | `mcp/antvis-mcp-server-chart` |
+| Get a CV past ATS | `general/devcelio-resume-template` |
+| Make a repo README that sells | `general/oil-oil-beautify-github-readme` |
 | Work with MongoDB or Neon Postgres | `databases/mongodb-agent-skills`, `databases/neondatabase-agent-skills` |
 | Work on Vue, Rails, Django or Wagtail | `languages/vuejs-ai-skills`, `languages/thibautbaissac-rails-ai-agents`, `languages/viewflow-seedkit`, `languages/wagtail-agent-skills` |
 | Measure an LLM feature | `data-ml/langfuse-skills`, https://github.com/ContextJet-ai/awesome-llm-observability |

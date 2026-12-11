@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 311 entries: 250 copied into this repo, 61 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 329 entries: 265 copied into this repo, 64 linked.
 
-- 250 repos are copied into this repo, each with its own LICENSE file. 79 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 61 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 265 repos are copied into this repo, each with its own LICENSE file. 80 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 64 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -61,6 +61,10 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Repeat a workflow deterministically | `general/disler-super-simple-software-factory` |
 | Find market or weather data | `apis/rahul-ai-studio-awesome-finance-apis`, `apis/weatherlink-awesome-weatherlink` |
 | Test an iOS or Android UI | `testing/loop-ios-simulator-testing-skill`, `testing/relux-works-skill-android-testing-tools` |
+| Build on the Gemini API | `integrations/google-gemini-gemini-skills` |
+| Draw a chart | `mcp/antvis-mcp-server-chart` |
+| Get a CV past ATS | `general/devcelio-resume-template` |
+| Make a repo README that sells | `general/oil-oil-beautify-github-readme` |
 | Work with MongoDB or Neon Postgres | `databases/mongodb-agent-skills`, `databases/neondatabase-agent-skills` |
 | Work on Vue, Rails, Django or Wagtail | `languages/vuejs-ai-skills`, `languages/thibautbaissac-rails-ai-agents`, `languages/viewflow-seedkit`, `languages/wagtail-agent-skills` |
 | Measure an LLM feature | `data-ml/langfuse-skills`, https://github.com/ContextJet-ai/awesome-llm-observability |
@@ -159,6 +163,12 @@ Some packs keep their skills one level down (`skills/<name>/SKILL.md`, `.github/
 | `general/eugeniughelbur-obsidian-second-brain` | https://github.com/eugeniughelbur/obsidian-second-brain | Persistent memory for several agents, stored as plain markdown in an Obsidian vault. | MIT | 34 MB | You want memory you own in files. |
 | `general/heilcheng-awesome-agent-skills` | https://github.com/heilcheng/awesome-agent-skills | Tutorials, guides and directories of agent skills. | MIT | 2 MB | Learning the ecosystem. |
 | `general/microsoft-skill-recorder` | https://github.com/microsoft/skill-recorder | A desktop app that records an on-screen work session and reconstructs it as an installable skill using the Copilot SDK. | MIT | 6 MB | Turning a manual process you already do into a skill. |
+| `general/builderio-skills` | https://github.com/BuilderIO/skills | 28 skills from Builder.io: agent watchdog, efficient orchestrator, factory workflows (babysit PR, collect, human digest), adding a skill. | MIT | 5 MB | Running agents in a factory-style loop. |
+| `general/feiskyer-claude-code-settings` | https://github.com/feiskyer/claude-code-settings | 12 skills and config templates: brainstorming, deep research, GitHub issue fix and PR review, image generation, grill-me, handoff, skill creator. | MIT | 492 KB | Setting up a working Claude Code config. |
+| `general/bayramannakov-claude-reflect` | https://github.com/BayramAnnakov/claude-reflect | One self-learning skill that captures corrections, positive feedback and preferences, then applies them later. | MIT | 305 KB | The agent keeps repeating the same mistake. |
+| `general/devcelio-resume-template` | https://github.com/devcelio/resume-template | Three skills to write, tailor and compile ATS-friendly LaTeX resumes and PDFs. | Apache-2.0 | 194 KB | A CV that has to pass ATS. |
+| `general/oil-oil-beautify-github-readme` | https://github.com/oil-oil/beautify-github-readme | One skill that designs a GitHub README that reads well and looks good. | MIT | 10 MB | A repo README that needs to sell the project. |
+| `general/undefined-ui-second-brain-os` | https://github.com/undefined-ui/second-brain-os | 23 skills for a personal knowledge system: context audit, evals bootstrap, harness audit, ingestion, graph, chat import, backfill. | MIT | 671 KB | Building your own second brain. |
 
 Linked only:
 
@@ -182,6 +192,9 @@ Linked only:
 | https://github.com/rebelytics/one-skill-to-rule-them-all | One meta-skill that improves other skills from corrections and judgement calls, including itself. | CC-BY-4.0 | 6 MB | Your skills keep repeating the same mistakes. | Attribution licence; linked. |
 | https://github.com/mxyhi/ok-skills | Curated skills and AGENTS.md playbooks for several harnesses, including agent browser and agent desktop skills. | Apache-2.0 | 46 MB | Desktop and browser agent skills. | 46 MB. |
 | https://github.com/dotnet/skills | 98 official .NET and C# skills: Aspire, Blazor, build parallelism, binlog analysis, performance analysis, crash symbolication, GitHub workflow authoring. | MIT | 667 MB | .NET work where you want Microsoft own guidance. | 667 MB. |
+| https://github.com/NVIDIA/skills | 724 skills for NVIDIA products: accelerated computing with cuDF and cuGraph, GPU sizing, calibration stacks, healthcare voice agents. | Apache-2.0 | 48 MB | GPU or NVIDIA platform work. | 48 MB. |
+| https://github.com/NVIDIA/SkillEvaluator | Framework for evaluating agent skills with quality gates, security scanning and harness runs. | Apache-2.0 | 73 MB | Scoring skills before adopting them. | 73 MB. |
+| https://github.com/libukai/awesome-agent-skills | A guide to the Agent Skills ecosystem: quickstart, resources, curated skills and tools. | None | 37 MB | Learning the ecosystem. | No licence file. |
 
 ## Android and Kotlin
 
@@ -281,6 +294,7 @@ Linked only:
 | `web/addyosmani-web-quality-skills` | https://github.com/addyosmani/web-quality-skills | Six skills based on Lighthouse and Core Web Vitals: performance, accessibility, best practices, SEO, and a combined quality audit. | MIT | 86 KB | A web quality pass. |
 | `web/nateherkai-scroll-craft` | https://github.com/nateherkai/scroll-craft | One skill for premium, immersive, scroll-driven websites. | MIT | 10 MB | A site that has to feel immersive as you scroll. |
 | `web/anysearch-ai-anysearch-skill` | https://github.com/anysearch-ai/anysearch-skill | One real-time search skill: general web search, vertical domain search, parameterised queries. | Apache-2.0 | 289 KB | The agent needs live search. |
+| `web/plannotator-effective-html` | https://github.com/plannotator/effective-html | Eight skills for useful HTML artifacts: wireframes, prototypes, plans, diagrams, one-pagers, big-picture explainers. | MIT | 20 MB | You need a visual artifact rather than a document. |
 
 Linked only:
 
@@ -354,6 +368,7 @@ Linked only:
 | `databases/mongodb-agent-skills` | https://github.com/mongodb/agent-skills | 25 official MongoDB skills: schema design, query optimiser, natural-language querying, Atlas stream processing, search and AI, MCP setup, query-size estimation. | Apache-2.0 | 1 MB | Any MongoDB or Atlas work. |
 | `databases/neondatabase-agent-skills` | https://github.com/neondatabase/agent-skills | 30 Neon skills: serverless Postgres, auth, functions, object storage, realtime, AI gateway, plus Postgres best practices. | Apache-2.0 | 1 MB | Building on Neon Postgres. |
 | `databases/microsoft-postgres-skills` | https://github.com/microsoft/postgres-skills | Four skills: Postgres best practices, pg-graph, Oracle application migration, plugin release updates. | MIT | 1 MB | Postgres work, especially moving an app off Oracle. |
+| `databases/timescale-pg-aiguide` | https://github.com/timescale/pg-aiguide | 11 Postgres skills plus an MCP server: table design, PostGIS, hypertables, migrations, pgvector semantic search, hybrid text search, schema exploration. | Apache-2.0 | 1 MB | Postgres or Timescale work. |
 
 ## DevOps, cloud and infrastructure
 
@@ -409,6 +424,9 @@ Payments, email, auth, image and video generation, audio and transcription. Thes
 | `integrations/oldcircle-geo-sleuth` | https://github.com/Oldcircle/geo-sleuth | One skill that finds where a photo was taken: OpenStreetMap geometry, elevation skylines, satellite imagery. | MIT | 18 MB | Geolocating an image. |
 | `integrations/jakeschincariol-linkedin-agent-skill` | https://github.com/Jakeschincariol/linkedin-agent-skill | 11 skills that run a LinkedIn account: posts from hook formulas, comments, replies, profile audit, DMs, inbox and planning. | MIT | 80 KB | Running LinkedIn content. |
 | `integrations/bitwize-music-studio-claude-ai-music-skills` | https://github.com/bitwize-music-studio/claude-ai-music-skills | 63 skills for music production with Suno: album concepts, art direction, takes, uploads. | CC0-1.0 | 14 MB | Making music with AI tools. |
+| `integrations/google-gemini-gemini-skills` | https://github.com/google-gemini/gemini-skills | Five official Gemini skills: API CLI, API development, Live API, Omni Flash, Genie live world. | Apache-2.0 | 440 KB | Building on the Gemini API. |
+| `integrations/haidrrrry-claude-remotion-skill` | https://github.com/haidrrrry/claude-remotion-skill | One skill for professional motion graphics and video editing with Remotion. | MIT | 15 MB | Programmatic video with Remotion. |
+| `integrations/gabberflast-academic-pptx-skill` | https://github.com/Gabberflast/academic-pptx-skill | One skill for academic presentations: conference talks, seminar slides, thesis defences, grant briefings. | MIT | 210 KB | An academic deck. |
 
 Linked only:
 
@@ -439,6 +457,8 @@ The web design links (impeccable, hallmark, taste-skill) under Web also apply he
 | `design/iart-ai-motion-skills` | https://github.com/iart-ai/motion-skills | 56 motion skills: kinetic typography, chart animation, explainer video, lower thirds, Remotion, motion art direction. | MIT | 11 MB | Motion graphics and video from code. |
 | `design/oil-oil-oil-motion` | https://github.com/oil-oil/oil-motion | One web animation skill for scroll-driven and mouse-driven motion. | MIT | 3 MB | Scroll and cursor driven animation. |
 | `design/caru-ini-stack-diagram` | https://github.com/caru-ini/stack-diagram | One skill that turns a sentence about your stack into an architecture diagram with official logos. | MIT | 4 MB | A quick architecture diagram. |
+| `design/lottiefiles-motion-design-skill` | https://github.com/LottieFiles/motion-design-skill | Universal motion design principles: timing, easing, choreography and classic animation principles. | MIT | 40 KB | Motion that has to feel right. |
+| `design/bergside-awesome-design-skills` | https://github.com/bergside/awesome-design-skills | 67 DESIGN.md and SKILL.md design files across styles: bento, brutalism, claymorphism, artistic, basic and more. | MIT | 10 MB | Picking a visual style by example. |
 
 ## Testing and QA
 
@@ -531,6 +551,7 @@ Model Context Protocol servers, directories of them, and skill packs built on to
 | `mcp/punkpeye-awesome-remote-mcp-servers` | https://github.com/punkpeye/awesome-remote-mcp-servers | Directory of remote MCP servers you connect to without running anything locally. | MIT | 6 MB | You want a hosted MCP server instead of a local one. |
 | `mcp/yctimlin-mcp-excalidraw` | https://github.com/yctimlin/mcp_excalidraw | Excalidraw MCP server plus a skill: create, edit and export diagrams programmatically. | MIT | 4 MB | Drawing architecture or flow diagrams from a prompt. |
 | `mcp/mobile-next-mobile-mcp` | https://github.com/mobile-next/mobile-mcp | Mobile MCP plus a mobile automation skill: drive iOS and Android apps on simulators, emulators and real devices. | Apache-2.0 | 5 MB | Automating a mobile app. |
+| `mcp/antvis-mcp-server-chart` | https://github.com/antvis/mcp-server-chart | 25+ chart types as an MCP server and skills, using AntV. | MIT | 376 KB | The agent has to draw a chart. |
 
 Linked only:
 
@@ -557,6 +578,7 @@ Linked only:
 | `data-ml/langfuse-skills` | https://github.com/langfuse/skills | Three skills for Langfuse: tracing, prompt management and evals, plus migrating to it and a skill creator. | MIT | 2 MB | Instrumenting an LLM feature, or comparing prompt versions. |
 | `data-ml/laplace0x-awesome-agent-trading` | https://github.com/laplace0x/awesome-agent-trading | Tools, frameworks, skills and APIs for AI agent trading in crypto and traditional markets. | MIT | 1 MB | Building an agent that trades. |
 | `data-ml/orchestra-research-ai-research-skills` | https://github.com/Orchestra-Research/AI-Research-SKILLs | 98 AI research and engineering skills: training frameworks (Axolotl, Accelerate, bitsandbytes, AWQ), evaluation harnesses, plotting, autoresearch. | MIT | 21 MB | Training or evaluating a model. |
+| `data-ml/kaelio-ktx` | https://github.com/Kaelio/ktx | 17 skills forming an executable context layer for data work: analytics, dbt and Looker ingest, live database ingest, SQL history digests. | Apache-2.0 | 12 MB | Analytics work over existing SQL and BI. |
 
 Linked only:
 
