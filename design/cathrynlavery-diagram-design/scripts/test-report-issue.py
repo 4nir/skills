@@ -30,7 +30,7 @@ GITHUB_TOKEN = "ghp_" + "A1b2C3d4E5f6G7h8I9j0K1l2M3n4O5p6Q7r8"
 TOKENS = {
     "github": GITHUB_TOKEN,
     "github fine-grained": "github_pat_EXAMPLE_REDACTED",
-    "anthropic": "sk-ant-api03-Zx9Yw8Vu7Ts6Rq5Po4Nm3Lk2Ji1Hg0Fe",
+    "anthropic": "sk-ant-EXAMPLE_REDACTED",
     "openai": "sk-proj-Ab12Cd34Ef56Gh78Ij90Kl12Mn34",
     "slack": "xoxb-EXAMPLE-REDACTED",
     "aws": "AKIAEXAMPLEREDACT",

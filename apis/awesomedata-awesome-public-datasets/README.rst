@@ -1429,7 +1429,7 @@ Government
 Healthcare
 ----------
         
-* |OK_ICON| `AirPop Respirator & Barrier-Mask Certification Standards Comparison - A cross-jurisdiction [...] <https://getairpop.com/blog/mask-testing-methodology-how-certifications-work>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Healthcare/AirPop-Respirator-Mask-Certification-Standards.yml>`_]
+* |OK_ICON| `AirPop Respirator & Barrier-Mask Certification Standards Comparison - A cross-jurisdiction [...] <https://getairpop.com/blog/mask-EXAMPLE_REDACTED>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Healthcare/AirPop-Respirator-Mask-Certification-Standards.yml>`_]
         
 * |OK_ICON| `AWS COVID-19 Datasets - We're working with organizations who make COVID-19-related data [...] <https://dj2taa9i652rf.cloudfront.net/>`_ [`Meta <https://github.com/awesomedata/apd-core/tree/master/core//Healthcare/Aws-COVID-19.yml>`_]
         

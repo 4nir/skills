@@ -1,19 +1,23 @@
 # Local changes
 
-Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 51 files that were edited before publishing.
+Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 57 files that were edited before publishing.
 
-GitHub refuses a push that contains strings shaped like live API keys, and these upstream files use real-looking example credentials in their documentation, tests and secret-scanning fixtures. Only the credential-shaped literal was replaced, with a placeholder (`sk_live_EXAMPLE_REDACTED`, `AKIAEXAMPLEREDACT`, `ghp_EXAMPLE_REDACTED`, `github_pat_EXAMPLE_REDACTED`, `xoxb-EXAMPLE-REDACTED`). Nothing else in those files changed. Diff against upstream to confirm.
+GitHub refuses a push that contains strings shaped like live API keys, and these upstream files use real-looking example credentials in their documentation, tests and secret-scanning fixtures. Only the credential-shaped literal was replaced, with a placeholder (`sk_live_EXAMPLE_REDACTED`, `AKIAEXAMPLEREDACT`, `ghp_EXAMPLE_REDACTED`, `github_pat_EXAMPLE_REDACTED`, `xoxb-EXAMPLE-REDACTED`, `dt0c01.EXAMPLE_REDACTED.EXAMPLE`, and a similar placeholder for each provider). Nothing else in those files changed. Diff against upstream to confirm.
 
 Most of them sit in the security, backend and MCP packs, which is expected: a secret scanner, or a skill about secret handling, has to contain fake secrets to illustrate the rule.
 
 | File | What was replaced |
 | --- | --- |
+| `apis/awesomedata-awesome-public-datasets/README.rst` | OpenAI-shaped key |
 | `backend/nitinjain999-platform-skills/plugins/platform-skills/references/kingfisher.md` | AWS-shaped access key id, GitHub-shaped token |
 | `backend/nitinjain999-platform-skills/plugins/platform-skills/skills/kingfisher/SKILL.md` | AWS-shaped access key id |
 | `backend/nitinjain999-platform-skills/references/kingfisher.md` | AWS-shaped access key id, GitHub-shaped token |
 | `backend/nitinjain999-platform-skills/skills/kingfisher/SKILL.md` | AWS-shaped access key id |
-| `design/cathrynlavery-diagram-design/scripts/test-report-issue.py` | AWS-shaped access key id, GitHub fine-grained token, Slack-shaped bot token |
+| `design/cathrynlavery-diagram-design/scripts/test-report-issue.py` | Anthropic-shaped key |
 | `devops/bagelhole-devops-security-agent-skills/infrastructure/it/startup-it-troubleshooting/SKILL.md` | Slack-shaped bot token |
+| `devops/dynatrace-dynatrace-for-ai/skills/dt-alerting/references/anomaly-detectors.md` | OpenAI-shaped key |
+| `devops/dynatrace-dynatrace-for-ai/skills/dt-sec-insights/references/detections.md` | OpenAI-shaped key |
+| `devops/dynatrace-dynatrace-for-ai/skills/dt-upgrade/references/shared/metric-transpiler/.dtmigration.example` | Dynatrace API token |
 | `devops/terramate-io-agent-skills/skills/terraform-best-practices/AGENTS.md` | AWS-shaped access key id |
 | `devops/terramate-io-agent-skills/skills/terraform-best-practices/rules/security-credentials.md` | AWS-shaped access key id |
 | `devops/terramate-io-agent-skills/skills/terraform-best-practices/rules/security-no-hardcoded-secrets.md` | AWS-shaped access key id |
@@ -28,6 +32,7 @@ Most of them sit in the security, backend and MCP packs, which is expected: a se
 | `languages/asyrafhussin-agent-skills/skills/technical-debt/AGENTS.md` | AWS-shaped access key id, Stripe-shaped example key |
 | `languages/asyrafhussin-agent-skills/skills/technical-debt/rules/security-secrets-in-code.md` | AWS-shaped access key id, Stripe-shaped example key |
 | `languages/samber-cc-skills-golang/skills/golang-security/references/secrets.md` | AWS-shaped access key id |
+| `languages/zakariaf-reactnative-skills/skills/app-variants-and-environment/tests/fixtures/check-variant-bundle/CASES.json` | OpenAI-shaped key |
 | `mcp/microsoft-skills/.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/experts/bridge/rest-only-integration-ts.md` | Slack-shaped bot token |
 | `mcp/microsoft-skills/.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/experts/deploy/aws-bot-deploy-ts.md` | Slack-shaped bot token |
 | `mcp/microsoft-skills/.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/experts/deploy/azure-bot-deploy-ts.md` | Slack-shaped bot token |
@@ -42,6 +47,7 @@ Most of them sit in the security, backend and MCP packs, which is expected: a se
 | `security/elementalsouls-claude-bughunter/tests/test_secret_scan_skip_dirs.py` | AWS-shaped access key id |
 | `security/goldenwing-360-claude-security-skills/object-storage-security/SKILL.md` | AWS-shaped access key id |
 | `security/goldenwing-360-claude-security-skills/secret-hygiene/SKILL.md` | AWS-shaped access key id |
+| `security/mukul975-anthropic-cybersecurity-skills/skills/deploying-active-directory-honeytokens/SKILL.md` | OpenAI-shaped key |
 | `security/mukul975-anthropic-cybersecurity-skills/skills/deploying-ransomware-canary-files/scripts/agent.py` | AWS-shaped access key id |
 | `security/mukul975-anthropic-cybersecurity-skills/skills/detecting-aws-credential-exposure-with-trufflehog/SKILL.md` | AWS-shaped access key id |
 | `security/mukul975-anthropic-cybersecurity-skills/skills/detecting-aws-credential-exposure-with-trufflehog/references/api-reference.md` | AWS-shaped access key id |

@@ -67,6 +67,12 @@ PICK = """| I am about to | Start with |
 | Estimate what a cloud design will cost | https://github.com/OptimNow/cloud-finops-skills |
 | Build a React Native or Expo app | `languages/zakariaf-reactnative-skills` |
 | Turn a Figma file into code | `design/cosmefae-design-skills`, `design/uladluch-figma-to-swiftui` |
+| Work with MongoDB or Neon Postgres | `databases/mongodb-agent-skills`, `databases/neondatabase-agent-skills` |
+| Work on Vue, Rails, Django or Wagtail | `languages/vuejs-ai-skills`, `languages/thibautbaissac-rails-ai-agents`, `languages/viewflow-seedkit`, `languages/wagtail-agent-skills` |
+| Set reliability targets or cut alert noise | https://github.com/mawero83/google-sre-skills |
+| Do SEO work on a site | `web/agricidaniel-claude-seo` |
+| Match a company document template | `general/ferdinandobons-brand-docs` |
+| Turn a book into a usable skill | `general/virgiliojr94-book-to-skill` |
 | Design or audit a SQL schema | `databases/chris-graffagnino-database-design`, `databases/reylosql-database-deslop` |
 | Add vector search or RAG | `databases/qdrant-skills` |
 | Work with GraphQL | `backend/apollographql-skills`, `backend/wundergraph-graphql-federation-skill` |

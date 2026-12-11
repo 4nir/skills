@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 176 entries: 128 copied into this repo, 48 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 191 entries: 141 copied into this repo, 50 linked.
 
-- 128 repos are copied into this repo, each with its own LICENSE file. 51 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 48 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 141 repos are copied into this repo, each with its own LICENSE file. 57 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 50 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -38,6 +38,12 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Estimate what a cloud design will cost | https://github.com/OptimNow/cloud-finops-skills |
 | Build a React Native or Expo app | `languages/zakariaf-reactnative-skills` |
 | Turn a Figma file into code | `design/cosmefae-design-skills`, `design/uladluch-figma-to-swiftui` |
+| Work with MongoDB or Neon Postgres | `databases/mongodb-agent-skills`, `databases/neondatabase-agent-skills` |
+| Work on Vue, Rails, Django or Wagtail | `languages/vuejs-ai-skills`, `languages/thibautbaissac-rails-ai-agents`, `languages/viewflow-seedkit`, `languages/wagtail-agent-skills` |
+| Set reliability targets or cut alert noise | https://github.com/mawero83/google-sre-skills |
+| Do SEO work on a site | `web/agricidaniel-claude-seo` |
+| Match a company document template | `general/ferdinandobons-brand-docs` |
+| Turn a book into a usable skill | `general/virgiliojr94-book-to-skill` |
 | Design or audit a SQL schema | `databases/chris-graffagnino-database-design`, `databases/reylosql-database-deslop` |
 | Add vector search or RAG | `databases/qdrant-skills` |
 | Work with GraphQL | `backend/apollographql-skills`, `backend/wundergraph-graphql-federation-skill` |
@@ -81,6 +87,8 @@ Some packs keep their skills one level down (`skills/<name>/SKILL.md`, `.github/
 | `general/wshobson-agents` | https://github.com/wshobson/agents | 185 skills and plugins: agent-teams (multi-reviewer, parallel feature work, task coordination), database-design (postgresql-table-design), avoid-ai-writing, content-marketing, startup-business-analyst, more. Skills sit under `plugins/<plugin>/skills/`. | MIT | 14 MB | You want a specific discipline pack (Postgres schema design, multi-agent review) and do not mind browsing plugins. |
 | `general/karanb192-awesome-claude-skills` | https://github.com/karanb192/awesome-claude-skills | A verified catalogue of 50+ Claude skills with install instructions. | MIT | 303 KB | Browsing what skills exist before picking one. |
 | `general/zwt0204-scribe-md` | https://github.com/zwt0204/scribe-md | One skill that converts local PDF, DOCX, PPTX, EPUB, HTML and spreadsheets into Markdown. | MIT | 110 KB | You need a document as text before the agent can read it. |
+| `general/virgiliojr94-book-to-skill` | https://github.com/virgiliojr94/book-to-skill | Turns books and documents into structured, on-demand skills. | MIT | 3 MB | You want a book method usable by an agent. |
+| `general/ferdinandobons-brand-docs` | https://github.com/ferdinandobons/brand-docs | Three skills that learn your existing Word, PowerPoint and Excel templates and generate new documents in that style. | MIT | 6 MB | Documents that must match a company template. |
 
 Linked only:
 
@@ -96,6 +104,7 @@ Linked only:
 | https://github.com/davila7/claude-code-templates | Registry and CLI for Claude Code components: 934 skills plus agents, commands, hooks, MCP configs and settings. | MIT | 340 MB | Installing a ready-made skill or agent for a stack. | 340 MB; kept linked. |
 | https://github.com/FlorianBruniaux/claude-code-ultimate-guide | A long guide to Claude Code with 107 skills: agentic workflows, hooks, MCP, audits, productivity patterns. | CC-BY-SA-4.0 | 60 MB | Learning the tool itself rather than a stack. | Share-alike licence; kept linked. |
 | https://github.com/borghei/Claude-Skills | 411 skills, 16 agents and a large standard-library Python toolset spanning engineering, design, product and marketing. | NOASSERTION | 47 MB | Breadth when nothing else here covers a niche. | Custom licence; 47 MB. |
+| https://github.com/Shubhamsaboo/awesome-llm-apps | 100+ AI agent and RAG apps with skills, including orchestrator-worker patterns and a ChatGPT app builder. | Apache-2.0 | 225 MB | Learning by reading real agent apps. | 225 MB. |
 
 ## Android and Kotlin
 
@@ -174,6 +183,7 @@ Linked only:
 | `web/tonyhzk-chrome-agent-skill` | https://github.com/Tonyhzk/chrome-agent-skill | One skill for browser automation through a Chrome extension over WebSocket: navigate, click, type, screenshot. | Apache-2.0 | 5 MB | The agent has to drive a real browser tab. |
 | `web/velvetabyss-browser-agent-recorder` | https://github.com/VelvetAbyss/browser-agent-recorder | Records browser workflows and exports them as human SOPs or machine-readable skill packs. | MIT | 143 KB | Turning a manual web task into a repeatable skill. |
 | `web/jdevalk-skills` | https://github.com/jdevalk/skills | 12 skills from Joost de Valk: GitHub repos and profiles, WordPress and EmDash plugins, Astro SEO, metadata and readability checks, GitHub Actions. | MIT | 415 KB | SEO, metadata or WordPress plugin work. |
+| `web/agricidaniel-claude-seo` | https://github.com/AgriciDaniel/claude-seo | 40 SEO skills: audits, technical SEO, schema, content briefs, backlinks, competitor pages, Ahrefs and Bing integrations. | MIT | 12 MB | SEO work on a site you own. |
 
 Linked only:
 
@@ -202,6 +212,11 @@ Per-language and per-framework packs. These are the ones to install when the wor
 | `languages/dancan254-spring-boot-skills` | https://github.com/Dancan254/spring-boot-skills | 17 Spring Boot skills: API design, Kafka, RabbitMQ, Redis, OpenTelemetry setup, HTTP resilience, legacy migration, an MCP server, a pentest audit. | MIT | 254 KB | Wiring Spring Boot infrastructure, or moving an old service forward. |
 | `languages/asyrafhussin-agent-skills` | https://github.com/AsyrafHussin/agent-skills | 37 skills around Laravel and PHP, plus Go, Rust, Inertia with React, TypeScript, Tailwind, databases and Playwright testing. | MIT | 4 MB | Laravel or PHP work, or a PHP to Go/Rust migration. |
 | `languages/zakariaf-reactnative-skills` | https://github.com/zakariaf/ReactNative-Skills | 146 skills (79 core) for React Native and Expo, most with checkers: adaptive layout, accessibility, AdMob and consent, analytics, Android release to Play, app variants, startup. | MIT | 11 MB | Building or shipping a React Native or Expo app. |
+| `languages/vuejs-ai-skills` | https://github.com/vuejs-ai/skills | Eight Vue 3 skills: best practices, Pinia, Router, testing, JSX, Options API, debugging, adaptable composables. | MIT | 811 KB | Vue 3 work. |
+| `languages/formkit-formkit` | https://github.com/formkit/formkit | One skill for FormKit, the Vue form framework: inputs, validation, schemas. | MIT | 10 MB | Building forms in Vue. |
+| `languages/thibautbaissac-rails-ai-agents` | https://github.com/ThibautBaissac/rails_ai_agents | 55 Rails skills: API patterns and versioning, auth, caching, Action Cable, Active Storage, accessibility review, a spec-driven workflow. | MIT | 1 MB | Rails work of any size. |
+| `languages/viewflow-seedkit` | https://github.com/viewflow/seedkit | One skill that builds a Django app from a sentence: models, views, admin and wiring. | MIT | 2 MB | Standing up a Django app quickly. |
+| `languages/wagtail-agent-skills` | https://github.com/wagtail/agent-skills | Five official Wagtail skills: content modelling, backend, frontend, API, upgrades. | MIT | 43 KB | Wagtail CMS work. |
 
 ## Backend, data and platform
 
@@ -214,6 +229,7 @@ Per-language and per-framework packs. These are the ones to install when the wor
 | `backend/nitinjain999-platform-skills` | https://github.com/nitinjain999/platform-skills | 106 platform engineering skills: Kubernetes, GitOps, progressive delivery, Datadog, observability, Checkov, triage, debug, commit. Skills sit under `plugins/platform-skills/skills/`. | Apache-2.0 | 20 MB | Deploying or debugging services on Kubernetes. |
 | `backend/apollographql-skills` | https://github.com/apollographql/skills | 15 Apollo GraphQL skills: client, server, federation, router and router plugins, connectors, GraphOS, plus the Apollo iOS and Apollo Kotlin clients. | MIT | 1.2 MB | Any GraphQL work, including the iOS and Android Apollo clients. |
 | `backend/wundergraph-graphql-federation-skill` | https://github.com/wundergraph/graphql-federation-skill | One skill for GraphQL federation and Apollo Federation subgraph design. | Apache-2.0 | 50 KB | Splitting a GraphQL API into subgraphs. |
+| `backend/globalmpc-backendskills` | https://github.com/globalmpc/backendskills | 548 skills that stop backend code passing a demo and failing in production: API endpoints, data integrity, migrations, plus a demo workflow. | MIT | 2 MB | Backend code that has to survive real traffic. |
 
 Linked only:
 
@@ -228,6 +244,9 @@ Linked only:
 | `databases/reylosql-database-deslop` | https://github.com/reylosql/database-deslop | One skill that audits and designs SQL schemas, migrations, queries and the TypeScript ORM layer on top of them. | MIT | 950 KB | A schema or query layer that has grown messy. |
 | `databases/chris-graffagnino-database-design` | https://github.com/Chris-Graffagnino/database-design | Relational design and SQL best practices for Postgres and MySQL in one portable skill. | MIT | 46 KB | Designing tables from scratch, or reviewing a schema you inherited. |
 | `databases/qdrant-skills` | https://github.com/qdrant/skills | 38 Qdrant skills: hybrid search, combining searches, indexing and memory tuning, horizontal scaling, latency, monitoring, deployment and diagnosis. | Apache-2.0 | 1.3 MB | Building vector search or RAG over embeddings. |
+| `databases/mongodb-agent-skills` | https://github.com/mongodb/agent-skills | 25 official MongoDB skills: schema design, query optimiser, natural-language querying, Atlas stream processing, search and AI, MCP setup, query-size estimation. | Apache-2.0 | 1 MB | Any MongoDB or Atlas work. |
+| `databases/neondatabase-agent-skills` | https://github.com/neondatabase/agent-skills | 30 Neon skills: serverless Postgres, auth, functions, object storage, realtime, AI gateway, plus Postgres best practices. | Apache-2.0 | 1 MB | Building on Neon Postgres. |
+| `databases/microsoft-postgres-skills` | https://github.com/microsoft/postgres-skills | Four skills: Postgres best practices, pg-graph, Oracle application migration, plugin release updates. | MIT | 1 MB | Postgres work, especially moving an app off Oracle. |
 
 ## DevOps, cloud and infrastructure
 
@@ -241,6 +260,7 @@ Infrastructure, cloud CLIs, Kubernetes, CI/CD and cost. Several of these are ope
 | `devops/selvarajmurugesan90-ops-engineering-skills` | https://github.com/selvarajmurugesan90/ops-engineering-skills | 297 skills for DevOps, DevSecOps, cloud, Kubernetes and CI/CD, plus AI operations: Airflow, Ansible, API gateways, agent cost and latency triage, tool-call loop diagnosis. | Apache-2.0 | 2 MB | The operational side of running services, and of running agents. |
 | `devops/googlecloudplatform-google-cloud-storage-plugin` | https://github.com/GoogleCloudPlatform/google-cloud-storage-plugin | Eight official Google Cloud Storage skills: bucket architecture, security assessment, diagnostics, FUSE, data transfer. | Apache-2.0 | 566 KB | Working with GCS buckets from an agent. |
 | `devops/opensearch-project-opensearch-agent-skills` | https://github.com/opensearch-project/opensearch-agent-skills | 14 OpenSearch skills: provisioning, ingest, document processing, log analytics, observability, Aiven and AWS setup. | Apache-2.0 | 9 MB | Building search or log analytics on OpenSearch. |
+| `devops/dynatrace-dynatrace-for-ai` | https://github.com/Dynatrace/dynatrace-for-ai | 38 Dynatrace skills: DQL essentials, alerting, dashboards, notebooks, AWS and Azure observability, compliance, migrations. | Apache-2.0 | 3 MB | Observability work on Dynatrace. |
 
 Linked only:
 
@@ -248,6 +268,7 @@ Linked only:
 | --- | --- | --- | --- | --- | --- |
 | https://github.com/antonbabenko/terraform-skill | One Terraform and OpenTofu skill from Anton Babenko: testing, modules, CI/CD, production patterns. | NOASSERTION | 317 KB | Terraform work where you want the community standard. | Licence is not a standard open licence. |
 | https://github.com/OptimNow/cloud-finops-skills | Six FinOps skills: cost estimate for an architecture, bill review, commitment checks, FinOps Foundation aligned. | CC-BY-SA-4.0 | 8 MB | Working out what a cloud design will cost before building it. | Share-alike licence; linked instead of copied. |
+| https://github.com/mawero83/google-sre-skills | 57 Google SRE skills: SLOs, alerting on SLOs, alert noise reduction, capacity planning, canarying, chaos engineering, cascading failures, availability math. | NOASSERTION | 216 KB | Designing reliability targets, or fighting alert noise. | Custom licence. |
 
 ## Integrations and media
 

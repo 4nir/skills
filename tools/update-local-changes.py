@@ -23,6 +23,14 @@ PATTERNS = [
     (re.compile(r"github_pat_[A-Za-z0-9_]{20,}"), "github_pat_EXAMPLE_REDACTED", "GitHub fine-grained token"),
     (re.compile(r"AKIA[0-9A-Z]{16}"), "AKIAEXAMPLEREDACT", "AWS-shaped access key id"),
     (re.compile(r"xox[baprs]-[A-Za-z0-9-]{10,}"), "xoxb-EXAMPLE-REDACTED", "Slack-shaped bot token"),
+    (re.compile(r"dt0c[0-9a-z]{2}\.[A-Z0-9]{20,}\.[A-Z0-9]{40,}"), "dt0c01.EXAMPLE_REDACTED.EXAMPLE", "Dynatrace API token"),
+    (re.compile(r"sk-ant-[A-Za-z0-9_-]{30,}"), "sk-ant-EXAMPLE_REDACTED", "Anthropic-shaped key"),
+    (re.compile(r"sk-(?:proj-)?[A-Za-z0-9_-]{40,}"), "sk-EXAMPLE_REDACTED", "OpenAI-shaped key"),
+    (re.compile(r"npm_[A-Za-z0-9]{36}"), "npm_EXAMPLE_REDACTED", "npm token"),
+    (re.compile(r"hf_[A-Za-z0-9]{30,}"), "hf_EXAMPLE_REDACTED", "Hugging Face token"),
+    (re.compile(r"SG\.[A-Za-z0-9_-]{16,}\.[A-Za-z0-9_-]{30,}"), "SG.EXAMPLE_REDACTED.EXAMPLE", "SendGrid-shaped key"),
+    (re.compile(r"SK[0-9a-f]{32}"), "SKEXAMPLE_REDACTED", "Twilio-shaped key"),
+    (re.compile(r"[MN][A-Za-z0-9]{23}\.[A-Za-z0-9_-]{6}\.[A-Za-z0-9_-]{27}"), "DISCORD_EXAMPLE_REDACTED", "Discord-shaped token"),
 ]
 
 GENERATED = {"LOCAL-CHANGES.md"}
@@ -70,7 +78,7 @@ def main():
 
 Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except {len(changed)} files that were edited before publishing.
 
-GitHub refuses a push that contains strings shaped like live API keys, and these upstream files use real-looking example credentials in their documentation, tests and secret-scanning fixtures. Only the credential-shaped literal was replaced, with a placeholder (`sk_live_EXAMPLE_REDACTED`, `AKIAEXAMPLEREDACT`, `ghp_EXAMPLE_REDACTED`, `github_pat_EXAMPLE_REDACTED`, `xoxb-EXAMPLE-REDACTED`). Nothing else in those files changed. Diff against upstream to confirm.
+GitHub refuses a push that contains strings shaped like live API keys, and these upstream files use real-looking example credentials in their documentation, tests and secret-scanning fixtures. Only the credential-shaped literal was replaced, with a placeholder (`sk_live_EXAMPLE_REDACTED`, `AKIAEXAMPLEREDACT`, `ghp_EXAMPLE_REDACTED`, `github_pat_EXAMPLE_REDACTED`, `xoxb-EXAMPLE-REDACTED`, `dt0c01.EXAMPLE_REDACTED.EXAMPLE`, and a similar placeholder for each provider). Nothing else in those files changed. Diff against upstream to confirm.
 
 Most of them sit in the security, backend and MCP packs, which is expected: a secret scanner, or a skill about secret handling, has to contain fake secrets to illustrate the rule.
 
