@@ -1,8 +1,8 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 251 entries: 194 copied into this repo, 57 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 268 entries: 211 copied into this repo, 57 linked.
 
-- 194 repos are copied into this repo, each with its own LICENSE file. 65 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 211 repos are copied into this repo, each with its own LICENSE file. 70 files carry redacted example credentials; see LOCAL-CHANGES.md.
 - 57 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
@@ -72,6 +72,14 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Work on a backend, database or Supabase | `backend/supabase-agent-skills`, `backend/naimsulejmani-agent-skills-backend` |
 | Test and QA what I built | `testing/testdino-hq-playwright-skill`, `testing/fugazi-test-automation-skills-agents` |
 | Fix slow or flaky CI | `release-ci/usejog-joggernaut`, `release-ci/yuwen-cool-actions-speedup` |
+| Read the Agent Skills spec | `general/agentskills-agentskills` |
+| Plan work that outlives one context window | `general/othmanadi-planning-with-files` |
+| Delegate a task to a second agent | `general/amelangdy-delegate-skills` |
+| Cut the token bill | `general/jaypokale-chisle` |
+| Run a structured research task | `general/weizhena-deep-research-skills` |
+| Train or evaluate a model | `data-ml/orchestra-research-ai-research-skills` |
+| Make 3D assets | `gamedev/arjun988-blender-skills` |
+| Draw a diagram of a system | `design/agents365-ai-drawio-skill` |
 | Write a skill of my own | `general/obra-superpowers` (`writing-skills`), `testing/jaktestowac-awesome-copilot-for-testers` (`creating-skills`) |
 | Run a security review on an app I own | `security/noorqureshi-security-skills`, `security/elementalsouls-claude-bughunter` |
 | Make a game in Unity | https://github.com/Unity-Technologies/skills, `gamedev/luccacerfz-character-factory-skills` |
@@ -114,6 +122,16 @@ Some packs keep their skills one level down (`skills/<name>/SKILL.md`, `.github/
 | `general/existential-birds-beagle` | https://github.com/existential-birds/beagle | 86 framework-aware skills for code review, docs and test plans: Elixir, Axum, Bubble Tea, CloudKit, App Intents, architecture analysis, AI-writing detection. | Apache-2.0 | 4 MB | Reviewing code in a specific framework. |
 | `general/codejunkie99-agentic-stack` | https://github.com/codejunkie99/agentic-stack | 19 skills forming a portable .agent/ folder (memory, skills, protocols) that plugs into several harnesses, with debug, deploy checklist, data layer and evolution skills. | Apache-2.0 | 9 MB | You want one agent setup that moves between tools. |
 | `general/disler-super-simple-software-factory` | https://github.com/disler/super-simple-software-factory | One skill that stamps repeatable agent-plus-code workflows into a repo, with deterministic Python owning the mechanics. | MIT | 10 MB | Repeating a workflow reliably instead of re-prompting it. |
+| `general/agentskills-agentskills` | https://github.com/agentskills/agentskills | The Agent Skills specification and documentation: the format, SKILL.md rules, how a skill is discovered and loaded. | Apache-2.0 | 765 KB | You are writing or validating a skill and need the spec rather than an example. |
+| `general/alirezarezvani-claude-skills` | https://github.com/alirezarezvani/claude-skills | 502 skills and 120+ agents across engineering, product, marketing and operations, with commands and reference material. | MIT | 30 MB | A broad library when nothing narrower fits. |
+| `general/jeffallan-claude-skills` | https://github.com/Jeffallan/claude-skills | 73 full-stack skills: architecture and API designers, Angular architect, cloud architect, chaos engineer, CLI developer, code reviewer, documenter, Atlassian MCP. | MIT | 17 MB | Full-stack work with role-style skills. |
+| `general/othmanadi-planning-with-files` | https://github.com/OthmanAdi/planning-with-files | 19 skills for persistent file-based planning: crash-proof markdown plans, session recovery, in several languages. | MIT | 31 MB | Long tasks that must survive a context reset. |
+| `general/amelangdy-delegate-skills` | https://github.com/amElnagdy/delegate-skills | 22 skills that delegate a coding task to another agent CLI (Codex, Cursor, Copilot, Aider, Cline, Devin and more), review the diff, and land the commit yourself. | MIT | 3 MB | You want a second agent to do a task while you review. |
+| `general/weizhena-deep-research-skills` | https://github.com/Weizhena/Deep-Research-skills | 20 skills for structured deep research with human-in-the-loop control: research plans, field and item expansion, reports. | MIT | 7 MB | A research task that needs structure, not one prompt. |
+| `general/jaypokale-chisle` | https://github.com/JayPokale/Chisle | Five skills that cut an agent token bill: terse prose, YAGNI-first code, tool-output compression, plus audit and review. | MIT | 6 MB | The agent context or bill is too large. |
+| `general/jakeschincariol-replica-skill` | https://github.com/Jakeschincariol/replica-skill | 11 skills that clone an app: recon, architecture, design, brand, backend, build, deploy, diff, launch. | MIT | 66 KB | You are rebuilding an app from the outside. |
+| `general/backnotprop-pstack` | https://github.com/backnotprop/pstack | 63 skills and principles for rigorous engineering across Claude, Codex, pi and Antigravity: blast radius, verification, formal verification, benchmarks. | MIT | 4 MB | Engineering rigour across more than one harness. |
+| `general/phuryn-pm-skills` | https://github.com/phuryn/pm-skills | 72 product management skills: discovery, OKRs, experiments, Ansoff matrix, feature request analysis, A/B analysis, business model. | MIT | 23 MB | Product decisions rather than code. |
 
 Linked only:
 
@@ -347,6 +365,8 @@ Payments, email, auth, image and video generation, audio and transcription. Thes
 | `integrations/d1dx-n8n-skill` | https://github.com/D1DX/n8n-skill | Three skills for n8n: workflow building, node configuration and expressions, credentials and administration. | MIT | 6 MB | Automating a workflow in n8n. |
 | `integrations/scalekit-inc-authstack` | https://github.com/scalekit-inc/authstack | 24 skills for adding auth to agent tooling: API auth, MCP OAuth, access control, connector discovery, delegated auth, self-hosted deploy. | MIT | 504 KB | Giving an agent authenticated access to third-party tools. |
 | `integrations/remiconnesson-vercel-passport-skill` | https://github.com/remiconnesson/vercel-passport-skill | One skill for apps behind Vercel Passport: read the verified identity instead of building an auth layer. | MIT | 27 KB | A small app behind Vercel that needs identity. |
+| `integrations/nexscope-ai-ecommerce-skills` | https://github.com/nexscope-ai/eCommerce-Skills | 162 e-commerce skills: product research, pricing, brand protection across Amazon, eBay, Shopify, TikTok and Walmart, supply chain and marketing. | MIT | 9 MB | Selling or analysing a product online. |
+| `integrations/juneyaoo-gpt-image2-ppt-skills` | https://github.com/JuneYaooo/gpt-image2-ppt-skills | One skill that clones any .pptx layout into your own deck with gpt-image-2, plus 10 bundled styles. | Apache-2.0 | 38 MB | A deck that has to match a template. |
 
 Linked only:
 
@@ -368,6 +388,8 @@ The web design links (impeccable, hallmark, taste-skill) under Web also apply he
 | `design/cosmefae-design-skills` | https://github.com/cosmefae/design-skills | 11 design and dev skills: Figma to code, screen contracts, Figma and shadcn hygiene, visual matching, plus docs and git workflow helpers. | MIT | 113 KB | Turning a Figma screen into components that actually match it. |
 | `design/uladluch-figma-to-swiftui` | https://github.com/uladluch/figma-to-swiftui | Four skills: Figma layer roles, design tokens, Figma to SwiftUI, and SwiftUI back to Figma. | Apache-2.0 | 26 KB | An iOS design that has to become SwiftUI and stay in sync with the design file. |
 | `design/ar27111994-penpot-mcp` | https://github.com/ar27111994/penpot-mcp | One skill for Penpot, the open-source design tool: design systems, prototypes, tokens, design to code. | MIT | 169 KB | Design work without Figma. |
+| `design/kaankiziltug-logo-design-skill` | https://github.com/kaankiziltug/logo-design-skill | One deep logo design skill: principles, process and SVG output. | MIT | 7 MB | You need a logo, not a moodboard. |
+| `design/agents365-ai-drawio-skill` | https://github.com/Agents365-ai/drawio-skill | Two skills that turn natural language, code, Terraform, Kubernetes, SQL, OpenAPI, AsyncAPI, Protobuf or GraphQL into draw.io diagrams. | MIT | 7 MB | Diagramming an existing system. |
 
 ## Testing and QA
 
@@ -482,6 +504,7 @@ Linked only:
 | `data-ml/monte-carlo-data-mc-agent-toolkit` | https://github.com/monte-carlo-data/mc-agent-toolkit | Official Monte Carlo skills: data and agent observability, root-cause analysis, incident response, asset health, validation notebooks. | Apache-2.0 | 4 MB | Data quality or agent observability work with Monte Carlo. |
 | `data-ml/langfuse-skills` | https://github.com/langfuse/skills | Three skills for Langfuse: tracing, prompt management and evals, plus migrating to it and a skill creator. | MIT | 2 MB | Instrumenting an LLM feature, or comparing prompt versions. |
 | `data-ml/laplace0x-awesome-agent-trading` | https://github.com/laplace0x/awesome-agent-trading | Tools, frameworks, skills and APIs for AI agent trading in crypto and traditional markets. | MIT | 1 MB | Building an agent that trades. |
+| `data-ml/orchestra-research-ai-research-skills` | https://github.com/Orchestra-Research/AI-Research-SKILLs | 98 AI research and engineering skills: training frameworks (Axolotl, Accelerate, bitsandbytes, AWQ), evaluation harnesses, plotting, autoresearch. | MIT | 21 MB | Training or evaluating a model. |
 
 Linked only:
 
@@ -501,6 +524,7 @@ These packs document offensive techniques. Use them only on systems you own or a
 | `security/elementalsouls-claude-bughunter` | https://github.com/elementalsouls/Claude-BugHunter | 85 skills and 16 commands for bug bounty and external red team work, including an APK red-team pipeline. | MIT | 7 MB | Bug bounty, or a security review of an app you are allowed to test. |
 | `security/goldenwing-360-claude-security-skills` | https://github.com/GoldenWing-360/claude-security-skills | 38 defensive security skills: Android security, API security, auth hardening, Cloudflare, VPS and WordPress hardening, codebase audits, backups, compliance. | MIT | 2 MB | Hardening an app or a server you own. |
 | `security/milad-ahmd-api-auth-auditor` | https://github.com/milad-ahmd/api-auth-auditor | One skill that maps every API route auth, roles and rate limits, then flags anonymous writes, IDOR and unthrottled logins. | MIT | 43 KB | Auditing an API you own before shipping. |
+| `security/snailsploit-claude-red` | https://github.com/SnailSploit/Claude-Red | 79 offensive security skills: Active Directory, API abuse, AI security, Bluetooth, anti-forensics, exploitation, bug identification. | MIT | 2 MB | Authorized red-team work and study. |
 
 ## Game development
 
@@ -513,6 +537,7 @@ These packs document offensive techniques. Use them only on systems you own or a
 | `gamedev/luccacerfz-character-factory-skills` | https://github.com/luccacerfz/character-factory-skills | Seven skills that take a character from a one-page brief to an animated, measured Unity prefab: design, rig, clips, engine, review, show. | MIT | 327 KB | You need a game character, not just code. |
 | `gamedev/chongdashu-unreal-5.9-skill` | https://github.com/chongdashu/unreal-5.9-skill | Field lessons for building and shipping a game in Unreal Engine 5.9 with a coding agent. | MIT | 22 MB | Starting an Unreal 5.9 project. |
 | `gamedev/el4cteo-godot-skills` | https://github.com/EL4CTEO/godot-skills | 27 Godot 4.7 skills: 2D and 3D gameplay, rendering, animation, audio, C#, addons, editor tooling, architecture, exact API lookup. | MIT | 395 KB | Building in Godot 4.7. |
+| `gamedev/arjun988-blender-skills` | https://github.com/arjun988/blender-skills | 94 Blender skills plus a director layer: modelling, animation, archviz, asset optimisation, world and style packs. | MIT | 576 KB | Producing 3D assets in Blender. |
 
 Linked only:
 

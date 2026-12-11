@@ -101,6 +101,14 @@ PICK = """| I am about to | Start with |
 | Work on a backend, database or Supabase | `backend/supabase-agent-skills`, `backend/naimsulejmani-agent-skills-backend` |
 | Test and QA what I built | `testing/testdino-hq-playwright-skill`, `testing/fugazi-test-automation-skills-agents` |
 | Fix slow or flaky CI | `release-ci/usejog-joggernaut`, `release-ci/yuwen-cool-actions-speedup` |
+| Read the Agent Skills spec | `general/agentskills-agentskills` |
+| Plan work that outlives one context window | `general/othmanadi-planning-with-files` |
+| Delegate a task to a second agent | `general/amelangdy-delegate-skills` |
+| Cut the token bill | `general/jaypokale-chisle` |
+| Run a structured research task | `general/weizhena-deep-research-skills` |
+| Train or evaluate a model | `data-ml/orchestra-research-ai-research-skills` |
+| Make 3D assets | `gamedev/arjun988-blender-skills` |
+| Draw a diagram of a system | `design/agents365-ai-drawio-skill` |
 | Write a skill of my own | `general/obra-superpowers` (`writing-skills`), `testing/jaktestowac-awesome-copilot-for-testers` (`creating-skills`) |
 | Run a security review on an app I own | `security/noorqureshi-security-skills`, `security/elementalsouls-claude-bughunter` |
 | Make a game in Unity | https://github.com/Unity-Technologies/skills, `gamedev/luccacerfz-character-factory-skills` |
