@@ -68,3 +68,12 @@ release-ci	yuwen-cool/actions-speedup	vendored	MIT	58ff99879eb3
 release-ci	The01Geek/prflow	link-only	MIT	dec335e172d2
 release-ci	erberkk/mobile-app-launch-skills	vendored	MIT	c11006c5e391
 release-ci	saizul/play-store-publishing-skills	vendored	MIT	349244e0b67f
+security	mukul975/Anthropic-Cybersecurity-Skills	vendored	Apache-2.0	87435c9b1305
+security	NoorQureshi/security-skills	vendored	MIT	ee0e0c50d2f6
+security	elementalsouls/Claude-BugHunter	vendored	MIT	552974dfb47a
+gamedev	gamedev-skills/awesome-gamedev-agent-skills	vendored	Apache-2.0	38c4a0267b7f
+gamedev	jame581/GodotPrompter	vendored	MIT	27fb5b28aadc
+desktop	agmmnn/desktop-feel	vendored	MIT	e70bff15684f
+desktop	fxckcode/tauri-skills	vendored	MIT	4b1eae04966c
+data-ml	aiopshwang/data-analysis-ml-agent-skills	vendored	MIT	82a1dc2c7a9f
+data-ml	ml4t/skills	vendored	Apache-2.0	d15f42f23df7

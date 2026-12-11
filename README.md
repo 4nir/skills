@@ -2,10 +2,10 @@
 
 مكتبة مهارات جاهزة للاستخدام في أي تطبيق أو مشروع، متجمعة من جيت هاب في مكان واحد.
 
-A working library of agent skills (SKILL.md packs) for building apps and software: Android and Kotlin, iOS and Swift, Flutter, web, backend, design, testing, release and CI. Every pack here is a copy of a public GitHub repo, kept so a build can start from good guidance instead of a blank chat.
+A working library of agent skills (SKILL.md packs) for building apps and software: Android and Kotlin, iOS and Swift, Flutter, web, backend, design, testing, release and CI, data and ML, security, game dev, desktop. Every pack here is a copy of a public GitHub repo, kept so a build can start from good guidance instead of a blank chat.
 
 - **Start at [INDEX.md](INDEX.md).** It lists every pack with its source, licence and when to use it, plus a "pick by task" table.
-- 50 packs are copied into this repo, each with its own LICENSE. Seven files carry redacted example credentials, listed in [LOCAL-CHANGES.md](LOCAL-CHANGES.md).
+- 59 packs are copied into this repo, each with its own LICENSE. 26 files carry redacted example credentials, listed in [LOCAL-CHANGES.md](LOCAL-CHANGES.md).
 - 19 more are linked in INDEX.md only, because their licence does not allow copying or the repo is too big.
 
 ## Layout
@@ -19,7 +19,11 @@ backend/    Supabase, databases, services, Kubernetes
 design/     UI/UX and diagram design systems
 testing/    Playwright, QA process, accessibility testing
 release-ci/ App Store, Google Play, GitHub Actions
-general/    planning, review, security, context engineering
+data-ml/    data analysis, ML, quant research
+security/   pentest, bug bounty, framework mapping
+gamedev/    Godot, Unity, Unreal craft skills
+desktop/    Tauri and Electron
+general/    planning, review, context engineering
 sources.tsv area, repo, vendored or linked, licence, pinned commit
 LOCAL-CHANGES.md  the seven files whose example credentials were redacted
 sync.sh     refresh the copies from upstream

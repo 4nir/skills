@@ -2,7 +2,7 @@
 
 Agent skills (SKILL.md packs) collected from GitHub on Dec 11, 2026, so they can be reused on any build without hunting for links again.
 
-- 50 repos are copied into this repo, each with its own LICENSE file. Seven files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 59 repos are copied into this repo, each with its own LICENSE file. 26 files carry redacted example credentials; see LOCAL-CHANGES.md.
 - 19 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API on Dec 11, 2026 (repo exists, licence, SKILL.md present). `sources.tsv` pins the exact commit of each copy.
 
@@ -27,6 +27,10 @@ Folder names are `<owner>-<repo>`, lowercased. That is the GitHub repo the copy 
 | Test and QA what I built | `testing/testdino-hq-playwright-skill`, `testing/fugazi-test-automation-skills-agents` |
 | Fix slow or flaky CI | `release-ci/usejog-joggernaut`, `release-ci/yuwen-cool-actions-speedup` |
 | Write a skill of my own | `general/obra-superpowers` (`writing-skills`), `testing/jaktestowac-awesome-copilot-for-testers` (`creating-skills`) |
+| Run a security review on an app I own | `security/noorqureshi-security-skills`, `security/elementalsouls-claude-bughunter` |
+| Make a game | `gamedev/gamedev-skills-awesome-gamedev-agent-skills`, `gamedev/jame581-godotprompter` |
+| Build a desktop app | `desktop/fxckcode-tauri-skills`, `desktop/agmmnn-desktop-feel` |
+| Work with data or a model | `data-ml/aiopshwang-data-analysis-ml-agent-skills`, `data-ml/ml4t-skills` |
 
 ## How to use a skill
 
@@ -193,8 +197,39 @@ Linked only:
 | --- | --- | --- | --- | --- |
 | https://github.com/The01Geek/prflow | 21 skills that turn an issue into a review-ready PR: implementation, tests, review. | MIT | You want the agent to run the whole PR loop. | 182 MB. |
 
+## Data and ML
+
+| Folder | Source | What it is | Licence | Use when |
+| --- | --- | --- | --- | --- |
+| `data-ml/aiopshwang-data-analysis-ml-agent-skills` | https://github.com/aiopshwang/data-analysis-ml-agent-skills | Seven evidence-first skills: auditing data and ground truth, designing leakage-safe experiments, diagnosing ML failures, modelling. | MIT | A data or ML task where a wrong number is worse than a slow answer. |
+| `data-ml/ml4t-skills` | https://github.com/ml4t/skills | 61 skills: leakage-safe machine learning for trading (quant research, backtesting), plus agent governance, agent state and memory, tool contracts. | Apache-2.0 | Backtesting a trading idea, or designing the tool contracts for an agent. |
+
+## Security
+
+These packs document offensive techniques. Use them only on systems you own or are authorized to test.
+
+| Folder | Source | What it is | Licence | Use when |
+| --- | --- | --- | --- | --- |
+| `security/mukul975-anthropic-cybersecurity-skills` | https://github.com/mukul975/Anthropic-Cybersecurity-Skills | 818 structured cybersecurity skills mapped to MITRE ATT&CK, NIST CSF 2.0 and four other frameworks: technique writeups, detection, compliance controls. | Apache-2.0 | Studying a technique or mapping it to a framework, and writing detection or control evidence. |
+| `security/noorqureshi-security-skills` | https://github.com/NoorQureshi/security-skills | 206 security skills: Active Directory attacks and abuse, web and cloud, CTF and bug bounty playbooks. | MIT | An authorized pentest or a CTF where you want the playbook for one technique. |
+| `security/elementalsouls-claude-bughunter` | https://github.com/elementalsouls/Claude-BugHunter | 85 skills and 16 commands for bug bounty and external red team work, including an APK red-team pipeline. | MIT | Bug bounty, or a security review of an app you are allowed to test. |
+
+## Game development
+
+| Folder | Source | What it is | Licence | Use when |
+| --- | --- | --- | --- | --- |
+| `gamedev/gamedev-skills-awesome-gamedev-agent-skills` | https://github.com/gamedev-skills/awesome-gamedev-agent-skills | 80 game-dev skills with a router that picks for Godot, Unity or Unreal: behaviour trees and utility AI, audio design, level and systems disciplines. | Apache-2.0 | Making a game and you want the engine-agnostic craft skills rather than one engine's API. |
+| `gamedev/jame581-godotprompter` | https://github.com/jame581/GodotPrompter | 70 skills for Godot 4.x: scene and script patterns, 2D and 3D workflows, release steps. | MIT | Building in Godot 4. |
+
+## Desktop apps
+
+| Folder | Source | What it is | Licence | Use when |
+| --- | --- | --- | --- | --- |
+| `desktop/fxckcode-tauri-skills` | https://github.com/fxckcode/tauri-skills | Nine skills for Tauri: architecture, frontend, mobile targets, security. | MIT | Building a Tauri desktop app. |
+| `desktop/agmmnn-desktop-feel` | https://github.com/agmmnn/desktop-feel | 11 skills that stop Electron and Tauri apps from feeling like websites: density, native conventions, a desktop-feel audit. | MIT | The app works but looks like a web page in a window. |
+
 ## What is not here
 
 - GPL and AGPL packs, and repos with no licence file, are linked only. Copying them into a public repo would force their terms onto everything here.
 - Nothing was copied from a repo whose copy was over 40 MB; those stay as links.
-- No dedicated skill was found for Kotlin backend services, for Android Play Console API automation beyond the two Play packs above, or for Xcode project generation. If one turns up later, add a row and a folder.
+- No dedicated skill was found for Kotlin backend services, for Android Play Console API automation beyond the two Play packs above, for Xcode project generation, or for C and C++ toolchains. If one turns up later, add a row and a folder.
