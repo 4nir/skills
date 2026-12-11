@@ -25,6 +25,7 @@ AREAS = [
     ("languages", "Languages and frameworks", "Per-language and per-framework packs. These are the ones to install when the work is in one stack rather than one app type."),
     ("backend", "Backend, data and platform", ""),
     ("databases", "Databases and search", ""),
+    ("devops", "DevOps, cloud and infrastructure", "Infrastructure, cloud CLIs, Kubernetes, CI/CD and cost. Several of these are operational playbooks rather than coding skills: they tell an agent what to check before it changes anything."),
     ("design", "Design and UI", "The web design links (impeccable, hallmark, taste-skill) under Web also apply here. `4nir/design-skills` keeps the original standalone copy of the first two entries."),
     ("testing", "Testing and QA", ""),
     ("release-ci", "Release and CI", ""),
@@ -54,6 +55,11 @@ PICK = """| I am about to | Start with |
 | Work on Java or Spring Boot | `languages/zander-zyx-java-development-skill`, `languages/dancan254-spring-boot-skills` |
 | Work on Laravel or PHP | `languages/asyrafhussin-agent-skills` |
 | Work below the app layer (C, C++, Zig, assembly) | `languages/mohitmishra786-low-level-dev-skills` |
+| Work on Terraform or infrastructure as code | `devops/terramate-io-agent-skills`, https://github.com/antonbabenko/terraform-skill |
+| Work on a server or cluster | `devops/chaterm-terminal-skills`, `devops/selvarajmurugesan90-ops-engineering-skills` |
+| Estimate what a cloud design will cost | https://github.com/OptimNow/cloud-finops-skills |
+| Build a React Native or Expo app | `languages/zakariaf-reactnative-skills` |
+| Turn a Figma file into code | `design/cosmefae-design-skills`, `design/uladluch-figma-to-swiftui` |
 | Design or audit a SQL schema | `databases/chris-graffagnino-database-design`, `databases/reylosql-database-deslop` |
 | Add vector search or RAG | `databases/qdrant-skills` |
 | Work with GraphQL | `backend/apollographql-skills`, `backend/wundergraph-graphql-federation-skill` |

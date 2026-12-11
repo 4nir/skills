@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 118 entries: 86 copied into this repo, 32 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 133 entries: 97 copied into this repo, 36 linked.
 
-- 86 repos are copied into this repo, each with its own LICENSE file. 37 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 32 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 97 repos are copied into this repo, each with its own LICENSE file. 41 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 36 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -27,6 +27,11 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Work on Java or Spring Boot | `languages/zander-zyx-java-development-skill`, `languages/dancan254-spring-boot-skills` |
 | Work on Laravel or PHP | `languages/asyrafhussin-agent-skills` |
 | Work below the app layer (C, C++, Zig, assembly) | `languages/mohitmishra786-low-level-dev-skills` |
+| Work on Terraform or infrastructure as code | `devops/terramate-io-agent-skills`, https://github.com/antonbabenko/terraform-skill |
+| Work on a server or cluster | `devops/chaterm-terminal-skills`, `devops/selvarajmurugesan90-ops-engineering-skills` |
+| Estimate what a cloud design will cost | https://github.com/OptimNow/cloud-finops-skills |
+| Build a React Native or Expo app | `languages/zakariaf-reactnative-skills` |
+| Turn a Figma file into code | `design/cosmefae-design-skills`, `design/uladluch-figma-to-swiftui` |
 | Design or audit a SQL schema | `databases/chris-graffagnino-database-design`, `databases/reylosql-database-deslop` |
 | Add vector search or RAG | `databases/qdrant-skills` |
 | Work with GraphQL | `backend/apollographql-skills`, `backend/wundergraph-graphql-federation-skill` |
@@ -90,6 +95,8 @@ Linked only:
 | `android/mfskys-m3e-skills` | https://github.com/mfskys/M3E-Skills | One skill for Material 3 Expressive on Jetpack Compose. | Apache-2.0 | 1 MB | You want the newer M3 Expressive components and motion. |
 | `android/josephsanjaya-skills` | https://github.com/JosephSanjaya/skills | 37 skills: Kotlin coroutines, Hilt, Koin, Gradle convention plugins, Gradle tasks, SOLID, startup optimizer, Dagger, agent-md-expert, plus a few non-Android ones (python-expert). | MIT | 3 MB | Build setup, DI choice, or Gradle structure questions. |
 | `android/krutikjain-android-agent-skills` | https://github.com/krutikJain/android-agent-skills | 68 skills: WorkManager and notifications, Compose foundations, performance, accessibility, XML interop, serialization with offline sync, navigation and deep links, Material 3 design system, RxJava to coroutines migration, modernization, performance observability, release work. | MIT | 4 MB | Deep or legacy work: migrations, offline sync, accessibility, release hardening. |
+| `android/omico-agent-skill-gradle-dependency-checker` | https://github.com/Omico/agent-skill-gradle-dependency-checker | One skill that extracts and checks Gradle dependency versions in Compose Multiplatform projects. | Apache-2.0 | 70 KB | Auditing dependency versions across a KMP project. |
+| `android/aks-4125-kmp-glassmorphism-skill` | https://github.com/Aks-4125/kmp-glassmorphism-skill | A glassmorphism design system skill for Compose Multiplatform. | MIT | 2 MB | Giving a KMP app a glass surface style. |
 
 Linked only:
 
@@ -97,6 +104,8 @@ Linked only:
 | --- | --- | --- | --- | --- | --- |
 | https://github.com/aldefy/compose-skill | Jetpack Compose guidance grounded in actual androidx source. | Custom (NOASSERTION) | 970 KB | You want Compose answers tied to androidx internals. | Licence is not a standard open licence. |
 | https://github.com/maxrave-dev/kotlin-footguns | 11 skills on Kotlin, Compose Multiplatform and desktop pitfalls. | GPL-3.0 | 1 MB | Reviewing Kotlin code for known traps. | Copyleft; linked instead of copied. |
+| https://github.com/mmiani/kotlin-kmp-claude-agent-skills | 15 Kotlin Multiplatform skills grounded in official docs: Gradle governance, data layer, navigation, deep links, platform bridges, code review, refactors. | NOASSERTION | 324 KB | Real KMP work that needs official-doc grounding. | Custom licence. |
+| https://github.com/ronjunevaldoz/kmp-agent-skills | 80 KMP skills: clean architecture, feature scaffolding, Compose accessibility, analytics, biometric auth, CI, benchmarking, audits. | NOASSERTION | 5 MB | A KMP app from scaffold to release. | Custom licence. |
 
 ## iOS and Apple platforms
 
@@ -170,6 +179,7 @@ Per-language and per-framework packs. These are the ones to install when the wor
 | `languages/zander-zyx-java-development-skill` | https://github.com/zander-zyx/java-development-skill | One Java and Spring Boot skill: conventions, code review, testing and JVM troubleshooting, covering Java 8 through 25 and Spring Boot 2.7 through 3.4. | MIT | 4 MB | Java or Spring Boot work on any version. |
 | `languages/dancan254-spring-boot-skills` | https://github.com/Dancan254/spring-boot-skills | 17 Spring Boot skills: API design, Kafka, RabbitMQ, Redis, OpenTelemetry setup, HTTP resilience, legacy migration, an MCP server, a pentest audit. | MIT | 254 KB | Wiring Spring Boot infrastructure, or moving an old service forward. |
 | `languages/asyrafhussin-agent-skills` | https://github.com/AsyrafHussin/agent-skills | 37 skills around Laravel and PHP, plus Go, Rust, Inertia with React, TypeScript, Tailwind, databases and Playwright testing. | MIT | 4 MB | Laravel or PHP work, or a PHP to Go/Rust migration. |
+| `languages/zakariaf-reactnative-skills` | https://github.com/zakariaf/ReactNative-Skills | 146 skills (79 core) for React Native and Expo, most with checkers: adaptive layout, accessibility, AdMob and consent, analytics, Android release to Play, app variants, startup. | MIT | 11 MB | Building or shipping a React Native or Expo app. |
 
 ## Backend, data and platform
 
@@ -197,6 +207,26 @@ Linked only:
 | `databases/chris-graffagnino-database-design` | https://github.com/Chris-Graffagnino/database-design | Relational design and SQL best practices for Postgres and MySQL in one portable skill. | MIT | 46 KB | Designing tables from scratch, or reviewing a schema you inherited. |
 | `databases/qdrant-skills` | https://github.com/qdrant/skills | 38 Qdrant skills: hybrid search, combining searches, indexing and memory tuning, horizontal scaling, latency, monitoring, deployment and diagnosis. | Apache-2.0 | 1.3 MB | Building vector search or RAG over embeddings. |
 
+## DevOps, cloud and infrastructure
+
+Infrastructure, cloud CLIs, Kubernetes, CI/CD and cost. Several of these are operational playbooks rather than coding skills: they tell an agent what to check before it changes anything.
+
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `devops/bagelhole-devops-security-agent-skills` | https://github.com/BagelHole/DevOps-Security-Agent-Skills | 163 skills across Kubernetes, cloud, CI/CD, compliance and AI-agent security: access review, red teaming, agent guardrails, SRE incident response, evals. | MIT | 933 KB | Infrastructure or compliance work, and hardening how an agent itself is deployed. |
+| `devops/terramate-io-agent-skills` | https://github.com/terramate-io/agent-skills | Two skills: Terraform and OpenTofu best practices (state splitting with stacks, testing, CI/CD) and Terramate best practices. | MIT | 509 KB | Structuring Terraform beyond one environment. |
+| `devops/chaterm-terminal-skills` | https://github.com/chaterm/terminal-skills | 63 terminal and Kubernetes skills: AWS, Azure and Aliyun CLIs, Ansible, Apache, backups, benchmarking, CI/CD, auditing. | Apache-2.0 | 183 KB | Working a real server or cluster from the shell. |
+| `devops/selvarajmurugesan90-ops-engineering-skills` | https://github.com/selvarajmurugesan90/ops-engineering-skills | 297 skills for DevOps, DevSecOps, cloud, Kubernetes and CI/CD, plus AI operations: Airflow, Ansible, API gateways, agent cost and latency triage, tool-call loop diagnosis. | Apache-2.0 | 2 MB | The operational side of running services, and of running agents. |
+| `devops/googlecloudplatform-google-cloud-storage-plugin` | https://github.com/GoogleCloudPlatform/google-cloud-storage-plugin | Eight official Google Cloud Storage skills: bucket architecture, security assessment, diagnostics, FUSE, data transfer. | Apache-2.0 | 566 KB | Working with GCS buckets from an agent. |
+| `devops/opensearch-project-opensearch-agent-skills` | https://github.com/opensearch-project/opensearch-agent-skills | 14 OpenSearch skills: provisioning, ingest, document processing, log analytics, observability, Aiven and AWS setup. | Apache-2.0 | 9 MB | Building search or log analytics on OpenSearch. |
+
+Linked only:
+
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/antonbabenko/terraform-skill | One Terraform and OpenTofu skill from Anton Babenko: testing, modules, CI/CD, production patterns. | NOASSERTION | 317 KB | Terraform work where you want the community standard. | Licence is not a standard open licence. |
+| https://github.com/OptimNow/cloud-finops-skills | Six FinOps skills: cost estimate for an architecture, bill review, commitment checks, FinOps Foundation aligned. | CC-BY-SA-4.0 | 8 MB | Working out what a cloud design will cost before building it. | Share-alike licence; linked instead of copied. |
+
 ## Design and UI
 
 The web design links (impeccable, hallmark, taste-skill) under Web also apply here. `4nir/design-skills` keeps the original standalone copy of the first two entries.
@@ -206,6 +236,8 @@ The web design links (impeccable, hallmark, taste-skill) under Web also apply he
 | `design/dickwu-apple-design-skill` | https://github.com/dickwu/apple-design-skill | Apple Human Interface Guidelines distilled: type scale, spacing, contrast floors, hit targets, Liquid Glass, review checklists. | MIT | 2 MB | Any UI that should follow Apple's numbers. Also works as a general taste reference on Android. |
 | `design/nextlevelbuilder-ui-ux-pro-max-skill` | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill | Searchable design intelligence: 80 styles, 194 product palettes, 74 font pairings, 141 UX rules, icon sets, stack guidance including Jetpack Compose. Skills under `.claude/skills/`. | MIT | 25 MB | Choosing a palette, style and font pairing for a new app. |
 | `design/cathrynlavery-diagram-design` | https://github.com/cathrynlavery/diagram-design | Editorial diagram design skill: how to draw diagrams that read like a designer made them. | MIT | 31 MB | Architecture diagrams, flows and one page explainers. |
+| `design/cosmefae-design-skills` | https://github.com/cosmefae/design-skills | 11 design and dev skills: Figma to code, screen contracts, Figma and shadcn hygiene, visual matching, plus docs and git workflow helpers. | MIT | 113 KB | Turning a Figma screen into components that actually match it. |
+| `design/uladluch-figma-to-swiftui` | https://github.com/uladluch/figma-to-swiftui | Four skills: Figma layer roles, design tokens, Figma to SwiftUI, and SwiftUI back to Figma. | Apache-2.0 | 26 KB | An iOS design that has to become SwiftUI and stay in sync with the design file. |
 
 ## Testing and QA
 
