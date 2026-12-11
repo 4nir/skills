@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 133 entries: 97 copied into this repo, 36 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 147 entries: 107 copied into this repo, 40 linked.
 
-- 97 repos are copied into this repo, each with its own LICENSE file. 41 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 36 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 107 repos are copied into this repo, each with its own LICENSE file. 43 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 40 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -27,6 +27,12 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Work on Java or Spring Boot | `languages/zander-zyx-java-development-skill`, `languages/dancan254-spring-boot-skills` |
 | Work on Laravel or PHP | `languages/asyrafhussin-agent-skills` |
 | Work below the app layer (C, C++, Zig, assembly) | `languages/mohitmishra786-low-level-dev-skills` |
+| Add payments or checkout | `integrations/cwtofficial-payments-integration-skill` |
+| Send email from an app | `integrations/resend-skills` |
+| Add login or MFA | https://github.com/MojoAuth/skills |
+| Generate images or video | `integrations/black-forest-labs-skills`, `integrations/dojocodinglabs-remotion-superpowers` |
+| Transcribe or clean up audio | `integrations/kajisho5-transcription-skill`, `integrations/ai-coustics-skills` |
+| Take an app live | `release-ci/mikehasa-golive-skill` |
 | Work on Terraform or infrastructure as code | `devops/terramate-io-agent-skills`, https://github.com/antonbabenko/terraform-skill |
 | Work on a server or cluster | `devops/chaterm-terminal-skills`, `devops/selvarajmurugesan90-ops-engineering-skills` |
 | Estimate what a cloud design will cost | https://github.com/OptimNow/cloud-finops-skills |
@@ -67,6 +73,7 @@ Some packs keep their skills one level down (`skills/<name>/SKILL.md`, `.github/
 | `general/obra-superpowers` | https://github.com/obra/superpowers | 15 skills for the work around the code: brainstorming, writing-plans, executing-plans, TDD, systematic debugging, requesting-code-review, git worktrees, dispatching parallel agents, subagent-driven development, writing skills. | MIT | 2 MB | Any build where you want the agent to plan before it types, and review after. Good default first install. |
 | `general/addyosmani-agent-skills` | https://github.com/addyosmani/agent-skills | 26 engineering skills: performance-optimization, security-and-hardening, context-engineering, observability-and-instrumentation, browser-testing-with-devtools, constraint-driven-development, deprecation-and-migration, ci-cd-and-automation, idea-refine, using-agent-skills. | MIT | 4 MB | Cross-cutting quality work: hardening, perf budgets, telemetry, migrations, CI. |
 | `general/wshobson-agents` | https://github.com/wshobson/agents | 185 skills and plugins: agent-teams (multi-reviewer, parallel feature work, task coordination), database-design (postgresql-table-design), avoid-ai-writing, content-marketing, startup-business-analyst, more. Skills sit under `plugins/<plugin>/skills/`. | MIT | 14 MB | You want a specific discipline pack (Postgres schema design, multi-agent review) and do not mind browsing plugins. |
+| `general/karanb192-awesome-claude-skills` | https://github.com/karanb192/awesome-claude-skills | A verified catalogue of 50+ Claude skills with install instructions. | MIT | 303 KB | Browsing what skills exist before picking one. |
 
 Linked only:
 
@@ -79,6 +86,8 @@ Linked only:
 | https://github.com/sickn33/agentic-awesome-skills | 10,927 skills in one repo, filtered and tagged. | MIT | 502 MB | Searching a very large pool for one narrow task. | 500 MB. |
 | https://github.com/garrytan/gstack | Review, QA, destructive-command guard, and PR discipline for agent-written code (80 skills). | MIT | 309 MB | Shipping agent-written code you want checked before merge. | 317 MB. |
 | https://github.com/multica-ai/andrej-karpathy-skills | One CLAUDE.md that shapes how the agent reasons about code. | No licence file | 20 KB | You want a short behaviour file, not a skill pack. | No licence to copy. |
+| https://github.com/davila7/claude-code-templates | Registry and CLI for Claude Code components: 934 skills plus agents, commands, hooks, MCP configs and settings. | MIT | 340 MB | Installing a ready-made skill or agent for a stack. | 340 MB; kept linked. |
+| https://github.com/FlorianBruniaux/claude-code-ultimate-guide | A long guide to Claude Code with 107 skills: agentic workflows, hooks, MCP, audits, productivity patterns. | CC-BY-SA-4.0 | 60 MB | Learning the tool itself rather than a stack. | Share-alike licence; kept linked. |
 
 ## Android and Kotlin
 
@@ -227,6 +236,28 @@ Linked only:
 | https://github.com/antonbabenko/terraform-skill | One Terraform and OpenTofu skill from Anton Babenko: testing, modules, CI/CD, production patterns. | NOASSERTION | 317 KB | Terraform work where you want the community standard. | Licence is not a standard open licence. |
 | https://github.com/OptimNow/cloud-finops-skills | Six FinOps skills: cost estimate for an architecture, bill review, commitment checks, FinOps Foundation aligned. | CC-BY-SA-4.0 | 8 MB | Working out what a cloud design will cost before building it. | Share-alike licence; linked instead of copied. |
 
+## Integrations and media
+
+Payments, email, auth, image and video generation, audio and transcription. These wrap a specific service or API, so the skill is really the provider knowledge plus the guardrails around it.
+
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `integrations/cwtofficial-payments-integration-skill` | https://github.com/cwtofficial/payments-integration-skill | One skill for building, auditing and debugging payments with any provider: Stripe, PayPal, Paystack, Flutterwave, Razorpay, Adyen, Mercado Pago, Square, Monnify, M-Pesa. It starts from the invariants that stop double charges and payouts to the wrong person. | MIT | 72 KB | Adding checkout, subscriptions or payouts, or auditing payment code that already exists. |
+| `integrations/resend-skills` | https://github.com/resend/resend-skills | Five skills from Resend: send and receive email, React Email templates, the CLI, and an agent email inbox. | MIT | 545 KB | Sending transactional email, or receiving it inside an app. |
+| `integrations/black-forest-labs-skills` | https://github.com/black-forest-labs/skills | Ten official FLUX skills: image generation, video, keyframes and continuation, audio dialogue, product ads, prompt repair, API usage. | MIT | 303 KB | Generating images or video with FLUX. |
+| `integrations/leonxlnx-imagegen-skills` | https://github.com/Leonxlnx/imagegen-skills | Four skills for design image generation: website comps, mobile app screens, brand kits, and image to code. | MIT | 53 KB | You need a visual comp before building a screen. |
+| `integrations/dojocodinglabs-remotion-superpowers` | https://github.com/DojoCodingLabs/remotion-superpowers | 15 Remotion skills for programmatic video: create a video or a short, captions, music, transitions, voiceover, footage analysis, clip and image generation. | MIT | 418 KB | Making a video from code, or cutting footage to a brief. |
+| `integrations/ai-coustics-skills` | https://github.com/ai-coustics/skills | Three official ai-coustics skills: speech enhancement, audio insight, and voice activity detection with per-block probabilities and speech segments. | MIT | 90 KB | Cleaning up speech audio, or detecting where speech starts and stops. |
+| `integrations/kajisho5-transcription-skill` | https://github.com/kajisho5/transcription-skill | One skill that transcribes speech in audio and video locally with faster-whisper into validated transcripts. | MIT | 5 MB | You need a transcript of a recording without sending it to a service. |
+| `integrations/l4r-s-xdevplatform-skills` | https://github.com/l4r-s/xdevplatform-skills | One skill for the X API using the official TypeScript and Python XDKs: setup, auth, pagination, streaming. | Apache-2.0 | 32 KB | Posting to or reading from X from an app. |
+
+Linked only:
+
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/kajisho5/ffmpeg-skill | 41 FFmpeg tools with a machine-readable contract and an MCP server: a local video editor an agent can drive. | MIT | 137 MB | Cutting, converting or captioning video locally. | 137 MB; kept linked. |
+| https://github.com/MojoAuth/skills | 14 authentication skills: passwordless login, MFA, and OIDC hosted pages with per-framework guides for Android, iOS, Angular, Next.js, Go, Java, Laravel and .NET. | None | 45 KB | Adding login and MFA to an app. | No licence file. |
+
 ## Design and UI
 
 The web design links (impeccable, hallmark, taste-skill) under Web also apply here. `4nir/design-skills` keeps the original standalone copy of the first two entries.
@@ -263,6 +294,7 @@ Linked only:
 | `release-ci/rorkai-app-store-connect-cli-skills` | https://github.com/rorkai/app-store-connect-cli-skills | 26 skills around the `asc` CLI: release flow, build lifecycle, TestFlight orchestration, crash triage, pricing, analytics, subscription localization. | MIT | 576 KB | Shipping and maintaining an iOS app on App Store Connect. |
 | `release-ci/usejog-joggernaut` | https://github.com/usejog/joggernaut | Seven skills: CI diagnose, flaky tests, slow tests, cache, guard, workflow, measure. | MIT | 4 MB | A pipeline that fails randomly or takes too long. |
 | `release-ci/yuwen-cool-actions-speedup` | https://github.com/yuwen-cool/actions-speedup | One skill that finds why GitHub Actions is slow and proves the fix did not change results. | MIT | 156 KB | Android or web CI that crawls. |
+| `release-ci/mikehasa-golive-skill` | https://github.com/mikehasa/golive-skill | One skill that takes an app from repo to production on accounts the user owns: hosting, database, auth, payments, email, DNS, with approvals and recorded checks. | MIT | 3 MB | Deploying a finished app rather than just building it. |
 
 Linked only:
 

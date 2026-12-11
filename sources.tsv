@@ -132,3 +132,17 @@ android	mmiani/kotlin-kmp-claude-agent-skills	link-only	NOASSERTION	939786cb13b4
 android	ronjunevaldoz/kmp-agent-skills	link-only	NOASSERTION	0a04a9b571e3
 design	cosmefae/design-skills	vendored	MIT	8eb8799dbb41
 design	uladluch/figma-to-swiftui	vendored	Apache-2.0	833f05d56220
+integrations	cwtofficial/payments-integration-skill	vendored	MIT	78d998e6f9c5
+integrations	resend/resend-skills	vendored	MIT	5ac4f42e1b50
+integrations	black-forest-labs/skills	vendored	MIT	8907d515b0ac
+integrations	Leonxlnx/imagegen-skills	vendored	MIT	beb16b0d0f4d
+integrations	DojoCodingLabs/remotion-superpowers	vendored	MIT	b784e09ad1d3
+integrations	ai-coustics/skills	vendored	MIT	685048a9e409
+integrations	kajisho5/transcription-skill	vendored	MIT	521f577de9cc
+integrations	kajisho5/ffmpeg-skill	link-only	MIT	b94e605d6ed5
+integrations	l4r-s/xdevplatform-skills	vendored	Apache-2.0	d579062498b0
+integrations	MojoAuth/skills	link-only	None	db2dbd0d913a
+release-ci	mikehasa/golive-skill	vendored	MIT	8fd3d8e96844
+general	karanb192/awesome-claude-skills	vendored	MIT	4debdae27862
+general	davila7/claude-code-templates	link-only	MIT	df43207a0f3e
+general	FlorianBruniaux/claude-code-ultimate-guide	link-only	CC-BY-SA-4.0	90eaf36e4784
