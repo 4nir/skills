@@ -1,8 +1,8 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 202 entries: 148 copied into this repo, 54 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 216 entries: 162 copied into this repo, 54 linked.
 
-- 148 repos are copied into this repo, each with its own LICENSE file. 56 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 162 repos are copied into this repo, each with its own LICENSE file. 57 files carry redacted example credentials; see LOCAL-CHANGES.md.
 - 54 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
@@ -38,6 +38,11 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Estimate what a cloud design will cost | https://github.com/OptimNow/cloud-finops-skills |
 | Build a React Native or Expo app | `languages/zakariaf-reactnative-skills` |
 | Turn a Figma file into code | `design/cosmefae-design-skills`, `design/uladluch-figma-to-swiftui` |
+| Work on Firebase | `backend/firebase-agent-skills` |
+| Work in .NET | `languages/managedcode-dotnet-skills`, `languages/aaronontheweb-dotnet-skills` |
+| Work in Elixir or Symfony | `languages/georgeguimaraes-elixir-agent-tools`, `languages/smnandre-symfony-ux-skills` |
+| Instrument a service | `devops/ollygarden-opentelemetry-agent-skills`, `devops/datadog-labs-agent-skills` |
+| Test an iOS or Android UI | `testing/loop-ios-simulator-testing-skill`, `testing/relux-works-skill-android-testing-tools` |
 | Work with MongoDB or Neon Postgres | `databases/mongodb-agent-skills`, `databases/neondatabase-agent-skills` |
 | Work on Vue, Rails, Django or Wagtail | `languages/vuejs-ai-skills`, `languages/thibautbaissac-rails-ai-agents`, `languages/viewflow-seedkit`, `languages/wagtail-agent-skills` |
 | Measure an LLM feature | `data-ml/langfuse-skills`, https://github.com/ContextJet-ai/awesome-llm-observability |
@@ -223,6 +228,11 @@ Per-language and per-framework packs. These are the ones to install when the wor
 | `languages/thibautbaissac-rails-ai-agents` | https://github.com/ThibautBaissac/rails_ai_agents | 55 Rails skills: API patterns and versioning, auth, caching, Action Cable, Active Storage, accessibility review, a spec-driven workflow. | MIT | 1 MB | Rails work of any size. |
 | `languages/viewflow-seedkit` | https://github.com/viewflow/seedkit | One skill that builds a Django app from a sentence: models, views, admin and wiring. | MIT | 2 MB | Standing up a Django app quickly. |
 | `languages/wagtail-agent-skills` | https://github.com/wagtail/agent-skills | Five official Wagtail skills: content modelling, backend, frontend, API, upgrades. | MIT | 43 KB | Wagtail CMS work. |
+| `languages/aaronontheweb-dotnet-skills` | https://github.com/Aaronontheweb/dotnet-skills | 40 .NET skills with sub-agents: Akka and Aspire patterns, AOT trimming, integration testing, service defaults. | MIT | 548 KB | Modern .NET with Aspire or Akka. |
+| `languages/managedcode-dotnet-skills` | https://github.com/managedcode/dotnet-skills | 323 .NET skills: ASP.NET Core, Aspire, Blazor, architecture, analyzers, performance analysis, crash symbolication, ArchUnitNET, agentic workflows. | MIT | 10 MB | The widest .NET coverage in the library. |
+| `languages/georgeguimaraes-elixir-agent-tools` | https://github.com/georgeguimaraes/elixir-agent-tools | Five Elixir skills: Ecto, OTP, Phoenix, Oban, plus Mix checks and an Expert language server hook. | Apache-2.0 | 291 KB | Elixir or Phoenix work. |
+| `languages/danielbergholz-phoenix-ai-setup` | https://github.com/danielbergholz/phoenix-ai-setup | Six steps that make a new Phoenix app work well with coding agents: pinned toolchain, precommit hooks, conventions. | MIT | 37 KB | Starting a Phoenix app that an agent will work in. |
+| `languages/smnandre-symfony-ux-skills` | https://github.com/smnandre/symfony-ux-skills | 20 Symfony UX skills: Live Component, Twig Component, Turbo, Stimulus, Chart.js, icons, CSS, autocomplete. | MIT | 437 KB | Building interactive Symfony UIs. |
 
 ## Backend, data and platform
 
@@ -238,6 +248,7 @@ Per-language and per-framework packs. These are the ones to install when the wor
 | `backend/globalmpc-backendskills` | https://github.com/globalmpc/backendskills | 548 skills that stop backend code passing a demo and failing in production: API endpoints, data integrity, migrations, plus a demo workflow. | MIT | 2 MB | Backend code that has to survive real traffic. |
 | `backend/tomaspozo-agentlink` | https://github.com/tomaspozo/agentlink | Eight skills for building full-stack apps on Supabase: auth, database, RPC, edge functions, notifications, frontend, builder, CLI. | MIT | 1 MB | A Supabase app from schema to screens. |
 | `backend/dolevhayut-saasify` | https://github.com/dolevhayut/saasify | One skill that turns a project into a multi-tenant SaaS: auth, organizations and teams, RBAC, plans. | MIT | 26 KB | Adding tenancy to an existing app. |
+| `backend/firebase-agent-skills` | https://github.com/firebase/agent-skills | 15 official Firebase skills: Firestore, Auth, Hosting, App Hosting, Analytics, Crashlytics, Data Connect, AI logic, and converting extensions into functions. | Apache-2.0 | 1 MB | Any Firebase backend work. |
 
 Linked only:
 
@@ -269,6 +280,9 @@ Infrastructure, cloud CLIs, Kubernetes, CI/CD and cost. Several of these are ope
 | `devops/googlecloudplatform-google-cloud-storage-plugin` | https://github.com/GoogleCloudPlatform/google-cloud-storage-plugin | Eight official Google Cloud Storage skills: bucket architecture, security assessment, diagnostics, FUSE, data transfer. | Apache-2.0 | 566 KB | Working with GCS buckets from an agent. |
 | `devops/opensearch-project-opensearch-agent-skills` | https://github.com/opensearch-project/opensearch-agent-skills | 14 OpenSearch skills: provisioning, ingest, document processing, log analytics, observability, Aiven and AWS setup. | Apache-2.0 | 9 MB | Building search or log analytics on OpenSearch. |
 | `devops/dynatrace-dynatrace-for-ai` | https://github.com/Dynatrace/dynatrace-for-ai | 38 Dynatrace skills: DQL essentials, alerting, dashboards, notebooks, AWS and Azure observability, compliance, migrations. | Apache-2.0 | 3 MB | Observability work on Dynatrace. |
+| `devops/getsentry-skills` | https://github.com/getsentry/skills | 32 skills the Sentry team uses day to day: code review, commit and branch flow, code simplification, agent settings audit, browsing a local Sentry, Django access review. | Apache-2.0 | 1 MB | Everyday engineering flow, plus Sentry work. |
+| `devops/ollygarden-opentelemetry-agent-skills` | https://github.com/ollygarden/opentelemetry-agent-skills | 21 vendor-neutral OpenTelemetry skills: collector and collector builder, declarative config, OTTL, browser, CI/CD, and per-language instrumentation for .NET, Go, Java and JS. | Apache-2.0 | 2 MB | Instrumenting a service with OpenTelemetry. |
+| `devops/datadog-labs-agent-skills` | https://github.com/datadog-labs/agent-skills | 104 official Datadog skills: agent install, OpenTelemetry adaptation, agent observability experiments, eval pipelines, trace replay, dashboards. | MIT | 4 MB | Observability on Datadog, including LLM observability. |
 
 Linked only:
 
@@ -296,6 +310,7 @@ Payments, email, auth, image and video generation, audio and transcription. Thes
 | `integrations/mapmapai-mapmap-agent-skills` | https://github.com/Mapmapai/mapmap-agent-skills | 11 MapMap skills: truck and ADR routing, web maps, offline territories, fleet sync and optimisation, MCP setup, migration from Google Maps or Mapbox. | MIT | 134 KB | Routing, fleet or self-hosted map work. |
 | `integrations/yeston463-map-aesthetic` | https://github.com/yeston463/map-aesthetic | One cartographic design skill for Leaflet, ArcGIS, Mapbox, AMap and Baidu Maps: styling and visual refinement. | MIT | 32 MB | A map that has to look designed. |
 | `integrations/atlas-authorization-atlas-claude-skills` | https://github.com/Atlas-Authorization/atlas-claude-skills | Six skills for Atlas auth: sign-in, B2B SSO and SCIM, organizations, migration, verification. | MIT | 17 KB | Adding enterprise auth and SSO. |
+| `integrations/axosecurity-ai-function-builder-skills` | https://github.com/axosecurity/ai-function-builder-skills | Four skills: multi-tenant Clerk RBAC, Redis token-bucket rate limiting, secure file upload, local dev setup. | MIT | 97 KB | Auth and rate limits on a multi-tenant app. |
 
 Linked only:
 
@@ -329,6 +344,9 @@ The web design links (impeccable, hallmark, taste-skill) under Web also apply he
 | `testing/testland-qa` | https://github.com/testland/qa | 329 reviewed QA skills and agents: test automation, API and load testing, security, accessibility gates, Appium, Allure reports, chaos runs, spec coverage. | MIT | 20 MB | You want a wide QA toolbox rather than one framework. |
 | `testing/dynobox-dynobox` | https://github.com/dynobox/dynobox | Cross-harness testing framework for agent skills and workflows, with commit and release skills. | Apache-2.0 | 3 MB | Checking that a skill behaves the same across harnesses. |
 | `testing/sx4im-skillcheck` | https://github.com/sx4im/skillcheck | Blind A/B testing for skills, rules files and system prompts, with canaries that detect placebo or harmful instructions. | MIT | 10 MB | Before trusting a skill you did not write. |
+| `testing/loop-ios-simulator-testing-skill` | https://github.com/loop/ios-simulator-testing-skill | One skill for headless iOS simulator testing: build, XCUITest, screenshots from the CLI. | MIT | 15 KB | Running iOS UI tests without opening Xcode. |
+| `testing/relux-works-skill-android-testing-tools` | https://github.com/relux-works/skill-android-testing-tools | One skill plus toolkit for Android UI testing: screenshot capture, page objects, Espresso, UIAutomator, Compose testing. | Apache-2.0 | 283 KB | Android UI tests with screenshots. |
+| `testing/kofiloski-ios-release-quality-toolkit` | https://github.com/Kofiloski/ios-release-quality-toolkit | Three skills: App Store review risk, XCUITest testability repairs, evidence-rich simulator checks, an AI UI check. | MIT | 157 KB | Before submitting to the App Store. |
 
 Linked only:
 
@@ -448,6 +466,7 @@ These packs document offensive techniques. Use them only on systems you own or a
 | `gamedev/kanaworksai-hue-effekseer-vfx-skill` | https://github.com/kanaworksai-hue/effekseer-vfx-skill | Two skills for real-time game VFX: procedural Effekseer effects and video-model flipbooks, plus a review pass. | MIT | 6 MB | Adding effects to a game. |
 | `gamedev/luccacerfz-character-factory-skills` | https://github.com/luccacerfz/character-factory-skills | Seven skills that take a character from a one-page brief to an animated, measured Unity prefab: design, rig, clips, engine, review, show. | MIT | 327 KB | You need a game character, not just code. |
 | `gamedev/chongdashu-unreal-5.9-skill` | https://github.com/chongdashu/unreal-5.9-skill | Field lessons for building and shipping a game in Unreal Engine 5.9 with a coding agent. | MIT | 22 MB | Starting an Unreal 5.9 project. |
+| `gamedev/el4cteo-godot-skills` | https://github.com/EL4CTEO/godot-skills | 27 Godot 4.7 skills: 2D and 3D gameplay, rendering, animation, audio, C#, addons, editor tooling, architecture, exact API lookup. | MIT | 395 KB | Building in Godot 4.7. |
 
 Linked only:
 

@@ -201,3 +201,17 @@ backend	dolevhayut/saasify	vendored	MIT	54245d401a08
 integrations	Atlas-Authorization/atlas-claude-skills	vendored	MIT	ac77e5034989
 data-ml	ContextJet-ai/awesome-llm-observability	link-only	NOASSERTION	019ce5c4b195
 devops	rcampos09/performance-testing-skills	link-only	None	5b66ef62e537
+devops	getsentry/skills	vendored	Apache-2.0	c6bfe453920f
+devops	ollygarden/opentelemetry-agent-skills	vendored	Apache-2.0	58a30291cb6c
+devops	datadog-labs/agent-skills	vendored	MIT	80f34fd45abb
+backend	firebase/agent-skills	vendored	Apache-2.0	2b37ae267308
+languages	Aaronontheweb/dotnet-skills	vendored	MIT	a84071d34632
+languages	managedcode/dotnet-skills	vendored	MIT	48582730a55e
+languages	georgeguimaraes/elixir-agent-tools	vendored	Apache-2.0	ac3a5a1661a0
+languages	danielbergholz/phoenix-ai-setup	vendored	MIT	dd317509d2e4
+languages	smnandre/symfony-ux-skills	vendored	MIT	78c25ed0b79b
+gamedev	EL4CTEO/godot-skills	vendored	MIT	04c87d200ada
+testing	loop/ios-simulator-testing-skill	vendored	MIT	55752a1c49a7
+testing	relux-works/skill-android-testing-tools	vendored	Apache-2.0	47a30e33da0e
+testing	Kofiloski/ios-release-quality-toolkit	vendored	MIT	145c0cda8c02
+integrations	axosecurity/ai-function-builder-skills	vendored	MIT	de63c33e2012

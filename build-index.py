@@ -67,6 +67,11 @@ PICK = """| I am about to | Start with |
 | Estimate what a cloud design will cost | https://github.com/OptimNow/cloud-finops-skills |
 | Build a React Native or Expo app | `languages/zakariaf-reactnative-skills` |
 | Turn a Figma file into code | `design/cosmefae-design-skills`, `design/uladluch-figma-to-swiftui` |
+| Work on Firebase | `backend/firebase-agent-skills` |
+| Work in .NET | `languages/managedcode-dotnet-skills`, `languages/aaronontheweb-dotnet-skills` |
+| Work in Elixir or Symfony | `languages/georgeguimaraes-elixir-agent-tools`, `languages/smnandre-symfony-ux-skills` |
+| Instrument a service | `devops/ollygarden-opentelemetry-agent-skills`, `devops/datadog-labs-agent-skills` |
+| Test an iOS or Android UI | `testing/loop-ios-simulator-testing-skill`, `testing/relux-works-skill-android-testing-tools` |
 | Work with MongoDB or Neon Postgres | `databases/mongodb-agent-skills`, `databases/neondatabase-agent-skills` |
 | Work on Vue, Rails, Django or Wagtail | `languages/vuejs-ai-skills`, `languages/thibautbaissac-rails-ai-agents`, `languages/viewflow-seedkit`, `languages/wagtail-agent-skills` |
 | Measure an LLM feature | `data-ml/langfuse-skills`, https://github.com/ContextJet-ai/awesome-llm-observability |
