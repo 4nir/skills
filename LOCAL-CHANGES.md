@@ -1,6 +1,6 @@
 # Local changes
 
-Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 91 files that were edited before publishing.
+Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 93 files that were edited before publishing.
 
 GitHub refuses a push that contains strings shaped like live API keys, and these upstream files use real-looking example credentials in their documentation, tests and secret-scanning fixtures. Only the credential-shaped literal was replaced, with a placeholder (`sk_live_EXAMPLE_REDACTED`, `AKIAEXAMPLEREDACT`, `ghp_EXAMPLE_REDACTED`, `github_pat_EXAMPLE_REDACTED`, `xoxb-EXAMPLE-REDACTED`, `dt0c01.EXAMPLE_REDACTED.EXAMPLE`, and a similar placeholder for each provider). Nothing else in those files changed. Diff against upstream to confirm.
 
@@ -14,6 +14,7 @@ Most of them sit in the security, backend and MCP packs, which is expected: a se
 | `backend/nitinjain999-platform-skills/skills/kingfisher/SKILL.md` | AWS-shaped access key id |
 | `design/cathrynlavery-diagram-design/scripts/test-report-issue.py` | Anthropic-shaped key |
 | `devops/bagelhole-devops-security-agent-skills/infrastructure/it/startup-it-troubleshooting/SKILL.md` | Slack-shaped bot token |
+| `devops/docker-skills/scripts/test_content_risk.py` | AWS-shaped access key id, GitHub-shaped token |
 | `devops/dynatrace-dynatrace-for-ai/skills/dt-alerting/references/anomaly-detectors.md` | OpenAI-shaped key |
 | `devops/dynatrace-dynatrace-for-ai/skills/dt-sec-insights/references/detections.md` | OpenAI-shaped key |
 | `devops/dynatrace-dynatrace-for-ai/skills/dt-upgrade/references/shared/metric-transpiler/.dtmigration.example` | Dynatrace API token |
@@ -40,6 +41,7 @@ Most of them sit in the security, backend and MCP packs, which is expected: a se
 | `general/microsoft-skill-recorder/evals/sensitive/ocr-images.ts` | GitHub-shaped token |
 | `general/tw93-waza/tests/python/test_health_conversations.py` | GitHub fine-grained token |
 | `general/tw93-waza/tests/python/test_health_skill_security_scan.py` | GitHub fine-grained token |
+| `general/wanshuiyin-auto-claude-code-research-in-sleep/tests/test_threat_scan.py` | AWS-shaped access key id |
 | `general/yaojingang-yao-meta-skill/tests/verify_trust_check.py` | GitHub-shaped token |
 | `integrations/bitwize-music-studio-claude-ai-music-skills/config/config.example.yaml` | AWS-shaped access key id |
 | `integrations/bitwize-music-studio-claude-ai-music-skills/reference/cloud/setup-guide.md` | AWS-shaped access key id |

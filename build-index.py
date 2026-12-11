@@ -76,6 +76,13 @@ PICK = """| I am about to | Start with |
 | Work a CTF or do OSINT recon | `security/ljagiello-ctf-skills`, `security/elementalsouls-claude-osint` |
 | Analyse a stock or portfolio | `data-ml/himself65-finance-skills`, `data-ml/alphagbm-skills` |
 | Apply book-grade engineering rules | `general/ciembor-agent-rules-books` |
+| Work on a Gradle build | `languages/gradle-gradle-skills` |
+| Containerise an app | `devops/docker-skills` |
+| Speed up Xcode builds | `ios/avdlee-xcode-build-optimization-agent-skill` |
+| Do embedded firmware work | `languages/asxiangeshennan-embedded-agent-skills` |
+| Cut agent context cost | `general/muratcankoylan-agent-skills-for-context-engineering` |
+| Run static analysis or coverage | `testing/suresofttechnologies-statica-plugin`, `testing/suresofttechnologies-covera-plugin` |
+| Audit code smells | `testing/zhen-bo-smell-check` |
 | Work on Terraform or infrastructure as code | `devops/terramate-io-agent-skills`, https://github.com/antonbabenko/terraform-skill |
 | Work on a server or cluster | `devops/chaterm-terminal-skills`, `devops/selvarajmurugesan90-ops-engineering-skills` |
 | Estimate what a cloud design will cost | https://github.com/OptimNow/cloud-finops-skills |

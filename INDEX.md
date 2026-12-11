@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 382 entries: 307 copied into this repo, 75 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 397 entries: 320 copied into this repo, 77 linked.
 
-- 307 repos are copied into this repo, each with its own LICENSE file. 91 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 75 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 320 repos are copied into this repo, each with its own LICENSE file. 93 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 77 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -47,6 +47,13 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Work a CTF or do OSINT recon | `security/ljagiello-ctf-skills`, `security/elementalsouls-claude-osint` |
 | Analyse a stock or portfolio | `data-ml/himself65-finance-skills`, `data-ml/alphagbm-skills` |
 | Apply book-grade engineering rules | `general/ciembor-agent-rules-books` |
+| Work on a Gradle build | `languages/gradle-gradle-skills` |
+| Containerise an app | `devops/docker-skills` |
+| Speed up Xcode builds | `ios/avdlee-xcode-build-optimization-agent-skill` |
+| Do embedded firmware work | `languages/asxiangeshennan-embedded-agent-skills` |
+| Cut agent context cost | `general/muratcankoylan-agent-skills-for-context-engineering` |
+| Run static analysis or coverage | `testing/suresofttechnologies-statica-plugin`, `testing/suresofttechnologies-covera-plugin` |
+| Audit code smells | `testing/zhen-bo-smell-check` |
 | Work on Terraform or infrastructure as code | `devops/terramate-io-agent-skills`, https://github.com/antonbabenko/terraform-skill |
 | Work on a server or cluster | `devops/chaterm-terminal-skills`, `devops/selvarajmurugesan90-ops-engineering-skills` |
 | Estimate what a cloud design will cost | https://github.com/OptimNow/cloud-finops-skills |
@@ -197,6 +204,10 @@ Some packs keep their skills one level down (`skills/<name>/SKILL.md`, `.github/
 | `general/yaojingang-yao-meta-skill` | https://github.com/yaojingang/yao-meta-skill | One rigorous meta-skill for engineering, evaluating, governing and porting reusable skills. | MIT | 10 MB | You are running skills at scale. |
 | `general/coreyhaines31-makerskills` | https://github.com/coreyhaines31/makerskills | 26 skills for a solo operator: decisions, research, second brain, content rotation, company CFO, CI audit, dispute evidence. | MIT | 1 MB | Running a one-person operation. |
 | `general/aaron-he-zhu-aaron-marketing-skills` | https://github.com/aaron-he-zhu/aaron-marketing-skills | 120 marketing skills across seven disciplines: ad accounts, creative, audience mapping, attribution, brand language, advocacy. | Apache-2.0 | 11 MB | Marketing work with real depth. |
+| `general/muratcankoylan-agent-skills-for-context-engineering` | https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering | 26 skills on context engineering: context compression, degradation, optimisation, compaction profiling, evaluation, multi-agent architectures. | MIT | 37 MB | Agent context is the bottleneck. |
+| `general/leonardnju-code-humanizer` | https://github.com/LeonardNJU/code-humanizer | One skill that removes AI-generated code slop: duplicated helpers, defensive try-imports, noise. | MIT | 135 KB | Generated code that smells machine-made. |
+| `general/fvadicamo-dev-agent-skills` | https://github.com/fvadicamo/dev-agent-skills | Seven skills: git commit, GitHub PR creation, review and merge, decision records, privacy guard, skill authoring. | MIT | 335 KB | The git and pull request loop. |
+| `general/wanshuiyin-auto-claude-code-research-in-sleep` | https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep | 197 markdown skills for autonomous ML research: ablation planning, citation audit, paper improvement loops, review loops, result analysis. | MIT | 38 MB | Running ML research with agents. |
 
 Linked only:
 
@@ -276,6 +287,7 @@ Linked only:
 | `ios/kageroumado-swiftui-macos-skill` | https://github.com/kageroumado/swiftui-macos-skill | One skill for SwiftUI on macOS: observation, concurrency and runtime behaviour. | MIT | 42 KB | A Mac app written in SwiftUI. |
 | `ios/rusel95-ios-agent-skills` | https://github.com/rusel95/ios-agent-skills | 12 iOS skills: SwiftUI MVVM, TCA, concurrency, testing, security, accessibility, localisation, logging, benchmarking, GCD to operations. | MIT | 2 MB | Day to day iOS work beyond one screen. |
 | `ios/conorluddy-ios-simulator-skill` | https://github.com/conorluddy/ios-simulator-skill | One Xcode CLI and simulator skill with progressive output disclosure to save context: build, run, screenshot, inspect. | MIT | 510 KB | Driving the iOS simulator from a terminal. |
+| `ios/avdlee-xcode-build-optimization-agent-skill` | https://github.com/AvdLee/Xcode-Build-Optimization-Agent-Skill | Six skills to make Xcode builds faster: project analysis, compilation analysis, benchmarks, SPM build analysis, a build fixer and an orchestrator. | MIT | 2 MB | Xcode builds are slow. |
 
 Linked only:
 
@@ -285,6 +297,7 @@ Linked only:
 | https://github.com/superagents-lab/xcode27-skills | Apple's Agent Skills as exported from Xcode 27 (7 skills). | No licence file | 191 KB | You want Apple's own skill wording. | No licence to copy. |
 | https://github.com/dpearson2699/swift-ios-skills | 86 skills for iOS 26+, Swift 6.3, SwiftUI and modern Apple frameworks. | Custom (NOASSERTION) | 3 MB | Very broad iOS coverage. | Licence is not a standard open licence. |
 | https://github.com/software-mansion/argent | Agent toolkit for developing and testing iOS, Android, web, macOS and TV apps: drive the UI, run E2E tests, profiler, Metro debugger. | Apache-2.0 | 152 MB | End-to-end testing native apps. | 152 MB. |
+| https://github.com/Nagarjuna2997/ios-agent-skill | Swift sources, Apple guides and MCP tools to review iOS code, scaffold apps, build and run. | MIT | 45 MB | iOS work with Apple material at hand. | 45 MB. |
 
 ## Flutter and Dart
 
@@ -372,6 +385,8 @@ Per-language and per-framework packs. These are the ones to install when the wor
 | `languages/decebals-claude-code-java` | https://github.com/decebals/claude-code-java | 18 Java skills: code review, architecture review, concurrency review, design patterns, migration, changelog, issue triage. | MIT | 90 KB | Java code review and maintenance. |
 | `languages/cxuu-golang-skills` | https://github.com/cxuu/golang-skills | 20 Go skills distilled from Google, Uber and community style guides: concurrency, context, error handling, data structures, documentation, review. | Apache-2.0 | 522 KB | Idiomatic Go. |
 | `languages/madflojo-go-style-agent-skill` | https://github.com/madflojo/go-style-agent-skill | One Go style guide skill. | Apache-2.0 | 129 KB | A quick Go style check. |
+| `languages/gradle-gradle-skills` | https://github.com/gradle/gradle-skills | Two official Gradle skills: build best practices and wrapper upgrades. | Apache-2.0 | 442 KB | Gradle build work. |
+| `languages/asxiangeshennan-embedded-agent-skills` | https://github.com/Asxiangeshennan/embedded-agent-skills | 16 embedded C and C++ skills: CMake, Makefile, Keil, IAR, PlatformIO, ESP-IDF build, flash and debug with gdb and J-Link, cppcheck. | MIT | 190 KB | Embedded firmware work. |
 
 ## Backend, data and platform
 
@@ -427,6 +442,7 @@ Infrastructure, cloud CLIs, Kubernetes, CI/CD and cost. Several of these are ope
 | `devops/lukasniessen-terrashark` | https://github.com/LukasNiessen/terrashark | One Terraform skill built to stop hallucinated resources and arguments. | MIT | 552 KB | Terraform work where the agent invents resources. |
 | `devops/cloudflare-skills` | https://github.com/cloudflare/skills | 25 official Cloudflare skills: Workers, Durable Objects, Agents SDK, email service, Cloudflare One and its migrations, CLI, artifacts, basin. | Apache-2.0 | 2 MB | Building on Cloudflare. |
 | `devops/itsmostafa-aws-agent-skills` | https://github.com/itsmostafa/aws-agent-skills | 18 AWS skills: EC2, ECS, EKS, DynamoDB, API Gateway, Bedrock, CloudFormation, CloudWatch, Cognito, EventBridge and more. | MIT | 9 MB | Building on AWS. |
+| `devops/docker-skills` | https://github.com/docker/skills | 11 official Docker skills: Dockerfile strategies, compose patterns, project foundations, build, deploy and run, sandboxes, destructive-command guardrails, docs. | Apache-2.0 | 1 MB | Containerising an app. |
 
 Linked only:
 
@@ -510,6 +526,7 @@ The web design links (impeccable, hallmark, taste-skill) under Web also apply he
 | `design/superdesigndev-superdesign-skill` | https://github.com/superdesigndev/superdesign-skill | One design skill that turns AI-slop UI into something shippable. | MIT | 1 MB | The UI looks generated. |
 | `design/felipebasurto-unslop-ui` | https://github.com/felipebasurto/unslop-ui | One skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decorative clutter. | MIT | 3 MB | Dashboards and copy that smell like AI. |
 | `design/charlie947-motion-graphics-skills` | https://github.com/charlie947/motion-graphics-skills | 15 skills for launch-grade motion graphics written as code: launch films, animated charts, loops, milestone reveals, motion briefs. | MIT | 12 MB | Launch videos without After Effects. |
+| `design/jaywilburn-refactoring-ui-skill` | https://github.com/jaywilburn/refactoring-ui-skill | One skill for UI design based on Refactoring UI: hierarchy, typography, colour, spacing. | MIT | 31 KB | A UI that needs hierarchy and polish. |
 
 Linked only:
 
@@ -536,6 +553,10 @@ Linked only:
 | `testing/spruikco-fat-agent-skill` | https://github.com/spruikco/fat-agent-skill | Three skills for post-launch QA: fix, audit and test a live site, plus an App Store and a design variant. | MIT | 6 MB | Auditing a site that is already live. |
 | `testing/moody20alshatri-aftercheck` | https://github.com/Moody20alshatri/aftercheck | One skill that verifies a code change actually works: dummy-data runs, visual regression, hotspot review. | MIT | 22 KB | Checking your own change before calling it done. |
 | `testing/lackeyjb-playwright-skill` | https://github.com/lackeyjb/playwright-skill | One general-purpose Playwright automation skill. | MIT | 49 KB | Browser automation tests. |
+| `testing/millionco-debug-agent` | https://github.com/millionco/debug-agent | Three skills for debugging and web performance. | MIT | 1 MB | Chasing a bug. |
+| `testing/zhen-bo-smell-check` | https://github.com/Zhen-Bo/smell-check | One skill that audits code and test smells, with evidence-ranked findings from Refactoring and Clean Code. | MIT | 254 KB | Code that needs a smell audit. |
+| `testing/suresofttechnologies-statica-plugin` | https://github.com/SuresoftTechnologies/statica-plugin | 13 skills for STATIC static analysis: project setup, changed-code analysis, rulesets, reports, server upload. | MIT | 354 KB | Static analysis in CI. |
+| `testing/suresofttechnologies-covera-plugin` | https://github.com/SuresoftTechnologies/covera-plugin | Three skills for code coverage with COVER: build setup, measurement, embedded coverage. | MIT | 818 KB | Coverage measurement. |
 
 Linked only:
 
@@ -544,6 +565,7 @@ Linked only:
 | https://github.com/hyhmrright/brooks-lint | Portable code quality review skills for Codex, Cursor, Copilot: architecture, tech debt. | MIT | 393 MB | A review pass over a whole codebase. | 403 MB. |
 | https://github.com/zernie/testbud | 71 skills that grade a Claude Code setup (CLAUDE.md, skills, hooks, subagents) and prove each guard actually fires. | MIT | 46 MB | Auditing your own agent configuration. | 46 MB. |
 | https://github.com/reticlehq/reticle | 22 skills that drive the real app in a browser or on the desktop and return proof: agentic TDD, false-green tests, UI debugging, design-system compliance, replaying user flows. | Apache-2.0 | 169 MB | Proving an agent change actually works. | 169 MB. |
+| https://github.com/athola/claude-night-market | 23 plugins and 218 skills: TDD enforcement hooks, git and PR workflows, spec-driven development, code review, architecture paradigms. | MIT | 51 MB | Enforcing engineering process with hooks. | 51 MB. |
 
 ## Release and CI
 
