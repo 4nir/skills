@@ -1,8 +1,8 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 474 entries: 393 copied into this repo, 81 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 504 entries: 423 copied into this repo, 81 linked.
 
-- 393 repos are copied into this repo, each with its own LICENSE file. 110 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 423 repos are copied into this repo, each with its own LICENSE file. 110 files carry redacted example credentials; see LOCAL-CHANGES.md.
 - 81 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
@@ -29,6 +29,18 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Build a Python backend | `languages/full-stack-skills-python-skills`, `languages/vivekshevale-eight-eye` |
 | Build a Node or TypeScript backend | `languages/hasaneks-node-craft` |
 | Write or review Rust | `languages/morganlinton-beautifulrust`, `languages/leonardomso-rust-skills` |
+| Work in Symfony | `web/yoanbernabeu-symfony-yoandev-skills`, `web/d9beud-symfony-skills` |
+| Start a FastAPI service | `backend/ewtryocb-fastapi-claude-template` |
+| Write shell scripts | `backend/saizul-bash-shell-skills` |
+| Analyse a dataset | `data-ml/satyearth-data-analysis-skills`, `data-ml/dungnotnull-comprehensive-data-analysis-eda-assistant-agent-skill` |
+| Make publication figures | `data-ml/rimagination-easyplot` |
+| Review database code | `databases/dhdtech-dba-reviewer` |
+| Release to the App Store | `ios/nexuss05-app-store-release-skill`, `ios/moritouch-apple-app-delivery`, `ios/sesamehut-appstore-connect-skill` |
+| Improve App Store ranking | `ios/hristo2612-aso-cli` |
+| Check a Play Store submission | `android/sunvali-play-store-review-skill` |
+| Prepare a Flutter app for release | `flutter/tuvatechvalley-flutter-store-ready` |
+| Ship a mobile game | `gamedev/thomaslimited-game-shipping-skills` |
+| Run a full git and review loop | `testing/rlajous-claude-code-commands`, `general/yagizdo-quiver` |
 | Work in Elixir or Phoenix | `languages/igmarin-elixir-phoenix-skills`, `languages/singularityhacker-estack` |
 | Work in Ruby on Rails | `languages/mickzijdel-rails-toolkit`, `languages/rubyroidlabs-rails-audit-skill` |
 | Work in Java or Spring Boot | `languages/wkd09-modern-java-guidance`, `languages/rafapeixer-java-skills`, `languages/arconia-io-agent-skills` |
@@ -242,6 +254,9 @@ Some packs keep their skills one level down (`skills/<name>/SKILL.md`, `.github/
 | `general/sno-ai-sno-station-skills` | https://github.com/sno-ai/sno-station-skills | 53 skills for senior engineering habits: charters, walkthroughs, review, end-to-end environment preflight, triage, watch loops. | Apache-2.0 | 1.9 MB | Working with an agent all day. |
 | `general/shimo4228-agent-observability-patterns` | https://github.com/shimo4228/agent-observability-patterns | Three skills for autonomous agents: replayable audit logs, read-only instruments, shadow-mode validation. | MIT | 28 KB | Making agent actions auditable. |
 | `general/seed-forge-harness-ai-kit` | https://github.com/seed-forge/harness-ai-kit | 42 skills and 5 CLIs for agent engineering: eval-driven development, contract tests, database migrations, CI onboarding. | Apache-2.0 | 2.4 MB | Building agent infrastructure. |
+| `general/yagizdo-quiver` | https://github.com/yagizdo/quiver | 22 skills and agents for a full dev loop: brainstorm, design, design-build, code navigation, commit, PR, handover, AGENTS.md generation. | MIT | 6 MB | Running a feature end to end. |
+| `general/mattbaconz-signal` | https://github.com/mattbaconz/signal | 24 skills for terse structured output: tiers, templates, checkpoints, compression, plus commit, push, PR and review skills. | MIT | 5.8 MB | Keeping agent output short and reviewable. |
+| `general/mcdays94-pocock-agents` | https://github.com/mcdays94/pocock-agents | Two OpenCode agents that turn a skill-driven workflow into a grill, plan and dispatch pipeline, with a spec and issue fixtures. | MIT | 72 KB | Grilling a spec before building. |
 
 Linked only:
 
@@ -293,6 +308,7 @@ Linked only:
 | `android/small-snake-android-code-review-skills` | https://github.com/Small-snake/android-code-review-skills | Three diff-first review skills: Android, Compose and coroutines. | MIT | 57 KB | Reviewing an Android diff. |
 | `android/android-skills` | https://github.com/android/skills | 44 official Android skills: adaptive layouts, AGP 9 upgrade, the Android CLI, Automotive, intent and JNI security, permissions, profiler, ANR audit, app functions. | Apache-2.0 | 3 MB | Any Android platform work where you want Google own guidance. |
 | `android/mertkanfirlar-claude-mobile-skills` | https://github.com/MertkanFirlar/claude-mobile-skills | Five React Native skills: signed Android release, Play Store shipping, AdMob integration, debug build failures, new architecture migration. | MIT | 105 KB | Shipping a React Native app to Play. |
+| `android/sunvali-play-store-review-skill` | https://github.com/sunvali/play-store-review-skill | One skill that checks an Android app against Google Play policies and release requirements before upload. | MIT | 871 KB | Before a Play Store submission. |
 
 Linked only:
 
@@ -323,6 +339,14 @@ Linked only:
 | `ios/conorluddy-ios-simulator-skill` | https://github.com/conorluddy/ios-simulator-skill | One Xcode CLI and simulator skill with progressive output disclosure to save context: build, run, screenshot, inspect. | MIT | 510 KB | Driving the iOS simulator from a terminal. |
 | `ios/avdlee-xcode-build-optimization-agent-skill` | https://github.com/AvdLee/Xcode-Build-Optimization-Agent-Skill | Six skills to make Xcode builds faster: project analysis, compilation analysis, benchmarks, SPM build analysis, a build fixer and an orchestrator. | MIT | 2 MB | Xcode builds are slow. |
 | `ios/kmgcc-ios-trace` | https://github.com/kmgcc/iOS-Trace | One skill for closed-loop iOS performance work: headless xctrace profiling on device, fix, re-measure. | MIT | 151 KB | An iOS app is slow. |
+| `ios/nexuss05-app-store-release-skill` | https://github.com/Nexuss05/app-store-release-skill | One skill to ship Apple apps (iOS, iPadOS, macOS, watchOS, visionOS, tvOS) to App Store Connect: signing, build, TestFlight, submission. | MIT | 811 KB | Releasing an Apple app. |
+| `ios/raydeveloperf-app-store-connect-release-kit` | https://github.com/raydeveloperF/App-Store-Connect-release-kit | 6 skills for App Store Connect releases: API calls, metadata, keywords, screenshots, launch workflow, screenshot editing. | MIT | 87 KB | App Store metadata and screenshots. |
+| `ios/moritouch-apple-app-delivery` | https://github.com/moritouch/apple-app-delivery | One skill for Apple app delivery: build upload, TestFlight, metadata, beta review, App Review, release. | MIT | 470 KB | Delivering a build to testers or the store. |
+| `ios/ihugang-ios-appstore-release` | https://github.com/ihugang/ios-appstore-release | One skill that runs an iOS release pipeline: version bump, GitHub Actions build and upload, App Store Connect staging, What's New, submit. | MIT | 1.2 MB | Automating iOS releases. |
+| `ios/sesamehut-appstore-connect-skill` | https://github.com/sesamehut/appstore-connect-skill | A CLI plus skill to operate the App Store Connect API: store listings, builds, reviews. | MIT | 1 MB | Scripting App Store Connect. |
+| `ios/jasoncolapietro-ios-app-dev-skills` | https://github.com/JasonColapietro/ios-app-dev-skills | 7 skills to turn a website into a shipped iOS app: SwiftUI product, Capacitor shell, screenshots, ASO launch, App Store release. | MIT | 1 MB | Shipping an iOS app fast. |
+| `ios/grapeot-ios-development-skill` | https://github.com/grapeot/ios-development-skill | Skills for iOS development from the command line: simulator testing, running on a paired device, watch development, App Store release. | MIT | 103 KB | Testing iOS builds from a terminal. |
+| `ios/hristo2612-aso-cli` | https://github.com/hristo2612/aso-cli | 8 App Store Optimisation skills plus a local CLI: keyword research and difficulty, ranks, conversion, localisation, metadata audit. | MIT | 188 KB | Improving App Store discovery. |
 
 Linked only:
 
@@ -344,6 +368,8 @@ Linked only:
 | `flutter/madteacher-mad-agents-skills` | https://github.com/MADTeacher/mad-agents-skills | 11 skills: navigation, architecture, animations, drift, adaptive UI, internationalization, testing, agents.md generation. | MIT | 924 KB | Navigation, i18n or Drift database work. |
 | `flutter/harishwarrior-flutter-claude-skills` | https://github.com/Harishwarrior/flutter-claude-skills | Three skills: mobile toolchain unifier, OWASP mobile security checker, flutter tester. | MIT | 272 KB | A security pass on a Flutter app before release. |
 | `flutter/yang-yin734-flutter-pixel-align` | https://github.com/Yang-Yin734/flutter-pixel-align | One skill for pixel-perfect Flutter UI alignment and visual-regression acceptance: measure, do not guess. | MIT | 41 KB | A Flutter screen that must match a design exactly. |
+| `flutter/tuvatechvalley-flutter-store-ready` | https://github.com/tuvatechvalley/flutter-store-ready | 4 skills that build, harden and audit a Flutter app to store-release quality for Google Play and the App Store, including rejection causes and store forms. | MIT | 664 KB | Preparing a Flutter app for release. |
+| `flutter/mbotirjondev-flutter-release-checker` | https://github.com/MBotirjonDev/flutter-release-checker | A skill and checker that finds what gets Flutter apps rejected by Google Play and the App Store before upload. | MIT | 1.7 MB | Flutter release readiness. |
 
 Linked only:
 
@@ -386,6 +412,10 @@ Linked only:
 | `web/alton47-threejs-skills` | https://github.com/alton47/threejs-skills | 14 Three.js skills: camera, lighting, materials, geometry, animation, physics, performance, loaders. | MIT | 96 KB | Building a Three.js scene. |
 | `web/adamgrgs-i18n-agent` | https://github.com/adamgrgs/i18n-agent | One i18n and SEO skill: audit, plan, localize, verify with hreflang and sitemaps. | MIT | 57 KB | Shipping a multilingual site. |
 | `web/jerry3413-prd-to-i18n-skill` | https://github.com/jerry3413/prd-to-i18n-skill | One skill that turns PRDs, screenshots, PDFs and spreadsheets into shipped localization. | MIT | 353 KB | Localizing an existing product. |
+| `web/yoanbernabeu-symfony-yoandev-skills` | https://github.com/yoanbernabeu/symfony-yoandev-skills | 16 Symfony skills verified against a real Symfony 8.1 app: architecture, Doctrine, HTTP, async, console, frontend, observability, performance, deployment. | MIT | 590 KB | Symfony application work. |
+| `web/d9beud-symfony-skills` | https://github.com/d9beuD/symfony-skills | 8 Symfony 8.1 skills built from the official docs: basics, advanced, architecture, security, frontend, production, utilities, AI. | MIT | 76 KB | Symfony from the docs. |
+| `web/bkr-57-symfony-ux-skills` | https://github.com/BKR-57/symfony-ux-skills | 5 Symfony UX skills: Twig components, Live Components, Turbo, Stimulus. | MIT | 630 KB | Symfony frontend work. |
+| `web/fabiojonathanarifin-mobile-release` | https://github.com/fabiojonathanarifin/mobile-release | One skill with an EAS preflight for a first Expo submission to the App Store or Google Play. | MIT | 30 KB | Submitting an Expo app. |
 
 Linked only:
 
@@ -475,6 +505,9 @@ Linked only:
 | `backend/saizul-nodejs-backend-skills` | https://github.com/saizul/nodejs-backend-skills | 9 Node skills: Express, Fastify and NestJS patterns, security review, API performance, background jobs, logging and tracing, deploy, package audit. | MIT | 157 KB | Node backend work. |
 | `backend/he8um-api-design-skills` | https://github.com/he8um/api-design-skills | One API design skill: architect, secure, document, audit, test and migrate REST and GraphQL APIs. | MIT | 105 KB | Designing or reviewing an API. |
 | `backend/msohailse-agent-skills` | https://github.com/msohailse/agent-skills | One skill that migrates a Node and Express JavaScript codebase to TypeScript. | MIT | 39 KB | Converting a JS backend to TypeScript. |
+| `backend/vstorm-co-production-stack-skills` | https://github.com/vstorm-co/production-stack-skills | 11 skills that turn an agent into a production reviewer: FastAPI structure, Postgres, Docker, monitoring, error handling, deploy, a production check pass. | MIT | 217 KB | Hardening a service before it ships. |
+| `backend/ewtryocb-fastapi-claude-template` | https://github.com/ewtryocb/fastapi-claude-template | An agent-first FastAPI template with six skills covering endpoints, repositories, use cases, migrations, API clients and tests. | MIT | 729 KB | Starting a FastAPI service. |
+| `backend/saizul-bash-shell-skills` | https://github.com/saizul/bash-shell-skills | 9 shell skills: script templates, POSIX portability, safe file operations, cron-safe scripts, text processing recipes, lint with ShellCheck, dotfile and task-runner review. | MIT | 150 KB | Writing shell scripts. |
 
 Linked only:
 
@@ -501,6 +534,7 @@ Linked only:
 | `databases/scops-sql-optimization-patterns` | https://github.com/scops/sql-optimization-patterns | One skill for safe SQL diagnosis: EXPLAIN analysis, index recommendations, database health reviews. | MIT | 286 KB | A query is slow. |
 | `databases/amthomas46-azure-sql-best-practices` | https://github.com/amthomas46/azure-sql-best-practices | Azure SQL best practices from the SQL Assessment API and Microsoft guidance, as one skill. | MIT | 61 KB | Working with Azure SQL. |
 | `databases/cskwork-postgres-intelligence` | https://github.com/cskwork/postgres-intelligence | A PostgreSQL intelligence skill for query analysis and tuning. | MIT | 890 KB | Postgres query tuning. |
+| `databases/dhdtech-dba-reviewer` | https://github.com/dhdtech/dba-reviewer | One review skill that catches N+1 queries, missing indexes, migration risks and SQL injection across Django, Rails and raw SQL. | MIT | 87 KB | Reviewing database code. |
 
 ## DevOps, cloud and infrastructure
 
@@ -532,6 +566,7 @@ Infrastructure, cloud CLIs, Kubernetes, CI/CD and cost. Several of these are ope
 | `devops/zxkane-aws-skills` | https://github.com/zxkane/aws-skills | 6 AWS skills: CDK, SST, serverless event-driven design, cost operations, MCP setup, Bedrock AgentCore. | MIT | 325 KB | AWS CDK or serverless work. |
 | `devops/awslabs-agent-plugins` | https://github.com/awslabs/agent-plugins | 34 official AWS agent plugins: Lambda, Step Functions, API Gateway, Amplify, architecture diagrams, serverless deployment and operations. | Apache-2.0 | 2.5 MB | Building on AWS with an agent. |
 | `devops/n0an-observability-agent-skill` | https://github.com/n0an/Observability-Agent-Skill | One Swift observability skill: unified logging, signposts, Metrics, correct instrumentation. | MIT | 120 KB | Instrumenting an Apple app. |
+| `devops/opensuse-opensuse-packaging-skill` | https://github.com/openSUSE/openSUSE-packaging-skill | One skill for authoring, updating, building and submitting openSUSE RPM packages through OBS and the Git packaging workflow. | Apache-2.0 | 6.7 MB | Packaging for openSUSE. |
 
 Linked only:
 
@@ -659,6 +694,8 @@ Linked only:
 | `testing/willcoliveira-qualiow-exploratory-testing-skills` | https://github.com/willcoliveira/qualiow-exploratory-testing-skills | 22 skills for exploratory testing that has to prove its bugs: explore, gather evidence, knowledge base, reports, mobile and quick passes. | MIT | 1.4 MB | Exploratory testing a web or mobile app. |
 | `testing/uiverify-uiverify` | https://github.com/uiverify/uiverify | Visual testing for agents: CLI, Vitest and Playwright SDKs, 28 skills for design checks, visual diffs, E2E verification, Figma implementation. | MIT | 1.7 MB | Visual regression checks. |
 | `testing/uipath-coder-eval` | https://github.com/UiPath/coder_eval | Playwright for coding agents: a harness plus skills to test whether skills, MCP servers and CLIs actually work when an agent uses them. | Apache-2.0 | 21 MB | Validating a skill or MCP server. |
+| `testing/rlajous-claude-code-commands` | https://github.com/rlajous/claude-code-commands | 24 skills plus hooks: commit, PR, release, plan-TDD, plan-QA, change briefs, evidence grids, code review, notifications. | MIT | 9.3 MB | A full git and review loop. |
+| `testing/dxiongya-debug-kit` | https://github.com/dxiongya/debug-kit | One skill for driving, inspecting and testing apps across nine platforms: macOS, iOS, Android, web, Electron, Flutter, React Native, Tauri. | MIT | 164 KB | Debugging a running app. |
 
 Linked only:
 
@@ -769,6 +806,10 @@ Linked only:
 | `data-ml/llmquant-awesome-trading-agents` | https://github.com/LLMQuant/awesome-trading-agents | A curated list of LLM trading agents, MCP servers and skills for market research and strategy. | CC0-1.0 | 3 MB | Looking for trading tooling. |
 | `data-ml/tensormux-kernel-skills` | https://github.com/tensormux/kernel-skills | 35 CUDA kernel skills: tiling, launch configuration, shared memory, warp divergence, op fusion, quantized accuracy, correctness debugging. | MIT | 6.3 MB | Writing or tuning GPU kernels. |
 | `data-ml/pymodel-metal-inference` | https://github.com/PyModel/metal-inference | One skill for local inference on Apple Silicon: model fitting, memory budgeting, MLX, GGUF, Metal. | MIT | 145 KB | Running models on a Mac. |
+| `data-ml/rimagination-easyplot` | https://github.com/Rimagination/easyplot | One skill for scientific data analysis and publication-ready figures in R and Python. | MIT | 7.1 MB | Turning data into figures. |
+| `data-ml/dungnotnull-comprehensive-data-analysis-eda-assistant-agent-skill` | https://github.com/dungnotnull/Comprehensive-Data-Analysis-EDA-Assistant-agent-skill | One skill with a deterministic Python engine for reproducible exploratory analysis on CSV and Parquet data. | MIT | 147 KB | Exploring a dataset properly. |
+| `data-ml/satyearth-data-analysis-skills` | https://github.com/satyearth/data-analysis-skills | 5 platform-independent skills: Excel, Power BI, Python, SQL and general data analysis, with optional Python helpers. | MIT | 318 KB | Analysis across spreadsheets and SQL. |
+| `data-ml/dewdew978-data-detective-skill` | https://github.com/dewdew978/data-detective-skill | One skill for CSV quality audits and exploratory analysis with evidence-backed findings. | MIT | 29 KB | Checking whether a dataset is trustworthy. |
 
 Linked only:
 
@@ -817,6 +858,7 @@ Linked only:
 | `gamedev/tjboudreaux-cc-plugin-unity-gamedev` | https://github.com/tjboudreaux/cc-plugin-unity-gamedev | 21 Unity skills: Addressables, Behaviour Designer, Cinemachine, gameplay ability system, NavMesh, object pooling, animation, mobile optimisation. | MIT | 82 KB | Unity game work. |
 | `gamedev/flxnsee-gamedev-toolkit` | https://github.com/flxnsee/gamedev-toolkit | 21 game-dev skills across Godot, Unity, Unreal, Roblox and Blender, plus checks that run on build: game feel, perf budget, localisation, headless CI. | MIT | 933 KB | Multi-engine game projects. |
 | `gamedev/ilyasgamedev-codex-gamedev-kit` | https://github.com/IlyasGamedev/codex-gamedev-kit | 49 agents and 74 game-dev skills: art bible, asset specs and audits, balance checks, bug triage, architecture review. | MIT | 2.7 MB | Running a game project with Codex. |
+| `gamedev/thomaslimited-game-shipping-skills` | https://github.com/thomaslimited/game-shipping-skills | 5 skills for shipping mobile games: in-app purchases, ads, auth, store listings, release pipelines. | MIT | 68 KB | Shipping a mobile game. |
 
 Linked only:
 

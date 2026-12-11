@@ -58,6 +58,18 @@ PICK = """| I am about to | Start with |
 | Build a Python backend | `languages/full-stack-skills-python-skills`, `languages/vivekshevale-eight-eye` |
 | Build a Node or TypeScript backend | `languages/hasaneks-node-craft` |
 | Write or review Rust | `languages/morganlinton-beautifulrust`, `languages/leonardomso-rust-skills` |
+| Work in Symfony | `web/yoanbernabeu-symfony-yoandev-skills`, `web/d9beud-symfony-skills` |
+| Start a FastAPI service | `backend/ewtryocb-fastapi-claude-template` |
+| Write shell scripts | `backend/saizul-bash-shell-skills` |
+| Analyse a dataset | `data-ml/satyearth-data-analysis-skills`, `data-ml/dungnotnull-comprehensive-data-analysis-eda-assistant-agent-skill` |
+| Make publication figures | `data-ml/rimagination-easyplot` |
+| Review database code | `databases/dhdtech-dba-reviewer` |
+| Release to the App Store | `ios/nexuss05-app-store-release-skill`, `ios/moritouch-apple-app-delivery`, `ios/sesamehut-appstore-connect-skill` |
+| Improve App Store ranking | `ios/hristo2612-aso-cli` |
+| Check a Play Store submission | `android/sunvali-play-store-review-skill` |
+| Prepare a Flutter app for release | `flutter/tuvatechvalley-flutter-store-ready` |
+| Ship a mobile game | `gamedev/thomaslimited-game-shipping-skills` |
+| Run a full git and review loop | `testing/rlajous-claude-code-commands`, `general/yagizdo-quiver` |
 | Work in Elixir or Phoenix | `languages/igmarin-elixir-phoenix-skills`, `languages/singularityhacker-estack` |
 | Work in Ruby on Rails | `languages/mickzijdel-rails-toolkit`, `languages/rubyroidlabs-rails-audit-skill` |
 | Work in Java or Spring Boot | `languages/wkd09-modern-java-guidance`, `languages/rafapeixer-java-skills`, `languages/arconia-io-agent-skills` |
