@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 230 entries: 175 copied into this repo, 55 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 242 entries: 186 copied into this repo, 56 linked.
 
-- 175 repos are copied into this repo, each with its own LICENSE file. 60 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 55 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 186 repos are copied into this repo, each with its own LICENSE file. 62 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 56 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -61,6 +61,10 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Add vector search or RAG | `databases/qdrant-skills` |
 | Work with GraphQL | `backend/apollographql-skills`, `backend/wundergraph-graphql-federation-skill` |
 | Build a web front end (React, Next.js) | `web/pymodel-react-frontend-skills`, `web/aurorascharff-nextjs-app-architecture-skill` |
+| Audit a site before launch | `web/squirrelscan-skills`, `release-ci/capta1nraj-goshipit` |
+| Move a site off WordPress | `web/ethanplusai-astro-conversion-kit` |
+| Build a landing page that has to look exceptional | `web/juliobsz-skills` |
+| Automate a workflow in n8n | `integrations/d1dx-n8n-skill` |
 | Make a web UI move and feel right | `web/emilkowalski-skills`, `web/justinebijupaul-frontend-ai-skills` |
 | Work on a backend, database or Supabase | `backend/supabase-agent-skills`, `backend/naimsulejmani-agent-skills-backend` |
 | Test and QA what I built | `testing/testdino-hq-playwright-skill`, `testing/fugazi-test-automation-skills-agents` |
@@ -125,6 +129,7 @@ Linked only:
 | https://github.com/Shubhamsaboo/awesome-llm-apps | 100+ AI agent and RAG apps with skills, including orchestrator-worker patterns and a ChatGPT app builder. | Apache-2.0 | 225 MB | Learning by reading real agent apps. | 225 MB. |
 | https://github.com/microsoft/hve-core | 106 components from Microsoft Hypervelocity Engineering: instructions, prompts, agents and skills for ADO backlogs, pull requests, ADRs, architecture reviews, accessibility. | MIT | 64 MB | Working in a Microsoft-heavy engineering team. | 64 MB. |
 | https://github.com/simota/agent-skills | 90 specialist agents plus extensions for Claude Code, Codex CLI and Antigravity: architect, builder, breach, canon and more. | MIT | 83 MB | Breadth of specialist roles. | 83 MB. |
+| https://github.com/uxuiprinciples/agent-skills | Five UX skills: interface auditor, UX-smell flow checker, AI interface reviewer, UX/UI evaluator, vibe-coding advisor. | None | 36 KB | A UX review without a designer. | No licence file. |
 
 ## Android and Kotlin
 
@@ -188,6 +193,7 @@ Linked only:
 | `flutter/kevmoo-dash_skills` | https://github.com/kevmoo/dash_skills | 12 skills from Kevin Moore (Dart team): dart-best-practices, modern Dart features, package maintenance, test fundamentals, coverage, doc validation, profiling. | Apache-2.0 | 1 MB | Dart language and package hygiene rather than UI. |
 | `flutter/madteacher-mad-agents-skills` | https://github.com/MADTeacher/mad-agents-skills | 11 skills: navigation, architecture, animations, drift, adaptive UI, internationalization, testing, agents.md generation. | MIT | 924 KB | Navigation, i18n or Drift database work. |
 | `flutter/harishwarrior-flutter-claude-skills` | https://github.com/Harishwarrior/flutter-claude-skills | Three skills: mobile toolchain unifier, OWASP mobile security checker, flutter tester. | MIT | 272 KB | A security pass on a Flutter app before release. |
+| `flutter/yang-yin734-flutter-pixel-align` | https://github.com/Yang-Yin734/flutter-pixel-align | One skill for pixel-perfect Flutter UI alignment and visual-regression acceptance: measure, do not guess. | MIT | 41 KB | A Flutter screen that must match a design exactly. |
 
 Linked only:
 
@@ -209,6 +215,11 @@ Linked only:
 | `web/velvetabyss-browser-agent-recorder` | https://github.com/VelvetAbyss/browser-agent-recorder | Records browser workflows and exports them as human SOPs or machine-readable skill packs. | MIT | 143 KB | Turning a manual web task into a repeatable skill. |
 | `web/jdevalk-skills` | https://github.com/jdevalk/skills | 12 skills from Joost de Valk: GitHub repos and profiles, WordPress and EmDash plugins, Astro SEO, metadata and readability checks, GitHub Actions. | MIT | 415 KB | SEO, metadata or WordPress plugin work. |
 | `web/agricidaniel-claude-seo` | https://github.com/AgriciDaniel/claude-seo | 40 SEO skills: audits, technical SEO, schema, content briefs, backlinks, competitor pages, Ahrefs and Bing integrations. | MIT | 12 MB | SEO work on a site you own. |
+| `web/juliobsz-skills` | https://github.com/juliobsz/skills | Two skills for award-level web design: an Awwwards-style build brief and a jury review that scores the result. | MIT | 1 MB | A marketing site or landing page that has to look exceptional. |
+| `web/delineas-astro-framework-agents` | https://github.com/delineas/astro-framework-agents | Two Astro skills: building with the framework, and learning it. | MIT | 138 KB | Building a static site in Astro. |
+| `web/ethanplusai-astro-conversion-kit` | https://github.com/ethanplusai/astro-conversion-kit | Eight skills that convert WordPress or any live site into a static Astro site: capture, convert, parity gates, visual review, launch audit. | MIT | 6 MB | Moving a live site off WordPress. |
+| `web/hixuanxuan-browser-automation` | https://github.com/hixuanxuan/browser-automation | Eight browser automation skills for quality verification: Chrome CDP, element screenshots, visual diff and verification, Figma to HTML. | MIT | 7 MB | Checking a web UI visually instead of assuming it renders. |
+| `web/squirrelscan-skills` | https://github.com/squirrelscan/skills | 13 website QA skills from squirrelscan, built on 360+ audit rules: accessibility, performance, SEO, security headers, broken links, agent-experience audit, launch checklist. | MIT | 398 KB | A pre-launch audit of a site. |
 
 Linked only:
 
@@ -325,6 +336,7 @@ Payments, email, auth, image and video generation, audio and transcription. Thes
 | `integrations/yeston463-map-aesthetic` | https://github.com/yeston463/map-aesthetic | One cartographic design skill for Leaflet, ArcGIS, Mapbox, AMap and Baidu Maps: styling and visual refinement. | MIT | 32 MB | A map that has to look designed. |
 | `integrations/atlas-authorization-atlas-claude-skills` | https://github.com/Atlas-Authorization/atlas-claude-skills | Six skills for Atlas auth: sign-in, B2B SSO and SCIM, organizations, migration, verification. | MIT | 17 KB | Adding enterprise auth and SSO. |
 | `integrations/axosecurity-ai-function-builder-skills` | https://github.com/axosecurity/ai-function-builder-skills | Four skills: multi-tenant Clerk RBAC, Redis token-bucket rate limiting, secure file upload, local dev setup. | MIT | 97 KB | Auth and rate limits on a multi-tenant app. |
+| `integrations/d1dx-n8n-skill` | https://github.com/D1DX/n8n-skill | Three skills for n8n: workflow building, node configuration and expressions, credentials and administration. | MIT | 6 MB | Automating a workflow in n8n. |
 
 Linked only:
 
@@ -345,6 +357,7 @@ The web design links (impeccable, hallmark, taste-skill) under Web also apply he
 | `design/cathrynlavery-diagram-design` | https://github.com/cathrynlavery/diagram-design | Editorial diagram design skill: how to draw diagrams that read like a designer made them. | MIT | 31 MB | Architecture diagrams, flows and one page explainers. |
 | `design/cosmefae-design-skills` | https://github.com/cosmefae/design-skills | 11 design and dev skills: Figma to code, screen contracts, Figma and shadcn hygiene, visual matching, plus docs and git workflow helpers. | MIT | 113 KB | Turning a Figma screen into components that actually match it. |
 | `design/uladluch-figma-to-swiftui` | https://github.com/uladluch/figma-to-swiftui | Four skills: Figma layer roles, design tokens, Figma to SwiftUI, and SwiftUI back to Figma. | Apache-2.0 | 26 KB | An iOS design that has to become SwiftUI and stay in sync with the design file. |
+| `design/ar27111994-penpot-mcp` | https://github.com/ar27111994/penpot-mcp | One skill for Penpot, the open-source design tool: design systems, prototypes, tokens, design to code. | MIT | 169 KB | Design work without Figma. |
 
 ## Testing and QA
 
@@ -362,6 +375,8 @@ The web design links (impeccable, hallmark, taste-skill) under Web also apply he
 | `testing/relux-works-skill-android-testing-tools` | https://github.com/relux-works/skill-android-testing-tools | One skill plus toolkit for Android UI testing: screenshot capture, page objects, Espresso, UIAutomator, Compose testing. | Apache-2.0 | 283 KB | Android UI tests with screenshots. |
 | `testing/kofiloski-ios-release-quality-toolkit` | https://github.com/Kofiloski/ios-release-quality-toolkit | Three skills: App Store review risk, XCUITest testability repairs, evidence-rich simulator checks, an AI UI check. | MIT | 157 KB | Before submitting to the App Store. |
 | `testing/skydoves-android-testing-skills` | https://github.com/skydoves/android-testing-skills | 54 Android testing skills: Compose UI testing, semantics matchers, screenshots and screen recording in CI, JVM unit tests, ADB, test strategy, auditing an existing suite. | Apache-2.0 | 495 KB | Writing or fixing Android tests. |
+| `testing/spruikco-fat-agent-skill` | https://github.com/spruikco/fat-agent-skill | Three skills for post-launch QA: fix, audit and test a live site, plus an App Store and a design variant. | MIT | 6 MB | Auditing a site that is already live. |
+| `testing/moody20alshatri-aftercheck` | https://github.com/Moody20alshatri/aftercheck | One skill that verifies a code change actually works: dummy-data runs, visual regression, hotspot review. | MIT | 22 KB | Checking your own change before calling it done. |
 
 Linked only:
 
@@ -380,6 +395,7 @@ Linked only:
 | `release-ci/usejog-joggernaut` | https://github.com/usejog/joggernaut | Seven skills: CI diagnose, flaky tests, slow tests, cache, guard, workflow, measure. | MIT | 4 MB | A pipeline that fails randomly or takes too long. |
 | `release-ci/yuwen-cool-actions-speedup` | https://github.com/yuwen-cool/actions-speedup | One skill that finds why GitHub Actions is slow and proves the fix did not change results. | MIT | 156 KB | Android or web CI that crawls. |
 | `release-ci/mikehasa-golive-skill` | https://github.com/mikehasa/golive-skill | One skill that takes an app from repo to production on accounts the user owns: hosting, database, auth, payments, email, DNS, with approvals and recorded checks. | MIT | 3 MB | Deploying a finished app rather than just building it. |
+| `release-ci/capta1nraj-goshipit` | https://github.com/Capta1nRaj/goshipit | One skill that audits a codebase before every deploy: 210 checks across 15 categories. | Apache-2.0 | 159 KB | A pre-deploy gate. |
 
 Linked only:
 

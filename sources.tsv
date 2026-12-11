@@ -229,3 +229,15 @@ general	existential-birds/beagle	vendored	Apache-2.0	ab52fb8b0c4c
 general	codejunkie99/agentic-stack	vendored	Apache-2.0	11a75e16b6cb
 general	disler/super-simple-software-factory	vendored	MIT	de31374882e7
 general	simota/agent-skills	link-only	MIT	80dade02b5dc
+web	juliobsz/skills	vendored	MIT	9532295aa6e0
+web	delineas/astro-framework-agents	vendored	MIT	3e32c91cc433
+web	ethanplusai/astro-conversion-kit	vendored	MIT	8beb1de5099a
+web	hixuanxuan/browser-automation	vendored	MIT	04dd0291d21b
+web	squirrelscan/skills	vendored	MIT	621d6458bfe8
+flutter	Yang-Yin734/flutter-pixel-align	vendored	MIT	1d8199a61afa
+release-ci	Capta1nRaj/goshipit	vendored	Apache-2.0	7cb0e9316e36
+testing	spruikco/fat-agent-skill	vendored	MIT	10be758a73d1
+testing	Moody20alshatri/aftercheck	vendored	MIT	b8b5b1a984a4
+design	ar27111994/penpot-mcp	vendored	MIT	c1a87cdc6d77
+integrations	D1DX/n8n-skill	vendored	MIT	3d0a2d320685
+general	uxuiprinciples/agent-skills	link-only	None	87337a42ceb6

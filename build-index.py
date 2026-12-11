@@ -90,6 +90,10 @@ PICK = """| I am about to | Start with |
 | Add vector search or RAG | `databases/qdrant-skills` |
 | Work with GraphQL | `backend/apollographql-skills`, `backend/wundergraph-graphql-federation-skill` |
 | Build a web front end (React, Next.js) | `web/pymodel-react-frontend-skills`, `web/aurorascharff-nextjs-app-architecture-skill` |
+| Audit a site before launch | `web/squirrelscan-skills`, `release-ci/capta1nraj-goshipit` |
+| Move a site off WordPress | `web/ethanplusai-astro-conversion-kit` |
+| Build a landing page that has to look exceptional | `web/juliobsz-skills` |
+| Automate a workflow in n8n | `integrations/d1dx-n8n-skill` |
 | Make a web UI move and feel right | `web/emilkowalski-skills`, `web/justinebijupaul-frontend-ai-skills` |
 | Work on a backend, database or Supabase | `backend/supabase-agent-skills`, `backend/naimsulejmani-agent-skills-backend` |
 | Test and QA what I built | `testing/testdino-hq-playwright-skill`, `testing/fugazi-test-automation-skills-agents` |
