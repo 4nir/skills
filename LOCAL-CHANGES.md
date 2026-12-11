@@ -1,6 +1,6 @@
 # Local changes
 
-Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 109 files that were edited before publishing.
+Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 110 files that were edited before publishing.
 
 GitHub refuses a push that contains strings shaped like live API keys, and these upstream files use real-looking example credentials in their documentation, tests and secret-scanning fixtures. Only the credential-shaped literal was replaced, with a placeholder (`sk_live_EXAMPLE_REDACTED`, `AKIAEXAMPLEREDACT`, `ghp_EXAMPLE_REDACTED`, `github_pat_EXAMPLE_REDACTED`, `xoxb-EXAMPLE-REDACTED`, `dt0c01.EXAMPLE_REDACTED.EXAMPLE`, and a similar placeholder for each provider). Nothing else in those files changed. Diff against upstream to confirm.
 
@@ -64,6 +64,7 @@ Most of them sit in the security, backend and MCP packs, which is expected: a se
 | `languages/asyrafhussin-agent-skills/skills/technical-debt/AGENTS.md` | AWS-shaped access key id, Stripe-shaped example key |
 | `languages/asyrafhussin-agent-skills/skills/technical-debt/rules/security-secrets-in-code.md` | AWS-shaped access key id, Stripe-shaped example key |
 | `languages/matdev83-golang-curated-agent-skills/skills/golang-security/references/secrets.md` | AWS-shaped access key id |
+| `languages/rubyroidlabs-rails-audit-skill/agents/gitleaks_agent.md` | AWS-shaped access key id |
 | `languages/samber-cc-skills-golang/skills/golang-security/references/secrets.md` | AWS-shaped access key id |
 | `languages/zakariaf-reactnative-skills/skills/app-variants-and-environment/tests/fixtures/check-variant-bundle/CASES.json` | OpenAI-shaped key |
 | `mcp/microsoft-skills/.github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/experts/bridge/rest-only-integration-ts.md` | Slack-shaped bot token |

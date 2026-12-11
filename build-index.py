@@ -58,6 +58,17 @@ PICK = """| I am about to | Start with |
 | Build a Python backend | `languages/full-stack-skills-python-skills`, `languages/vivekshevale-eight-eye` |
 | Build a Node or TypeScript backend | `languages/hasaneks-node-craft` |
 | Write or review Rust | `languages/morganlinton-beautifulrust`, `languages/leonardomso-rust-skills` |
+| Work in Elixir or Phoenix | `languages/igmarin-elixir-phoenix-skills`, `languages/singularityhacker-estack` |
+| Work in Ruby on Rails | `languages/mickzijdel-rails-toolkit`, `languages/rubyroidlabs-rails-audit-skill` |
+| Work in Java or Spring Boot | `languages/wkd09-modern-java-guidance`, `languages/rafapeixer-java-skills`, `languages/arconia-io-agent-skills` |
+| Build with Next.js | `web/manish1803-nextjs-fullstack-skills` |
+| Audit SEO | `web/thisisahsaniqbal-nextjs-seo-audit` |
+| Write a Node backend | `backend/saizul-nodejs-backend-skills` |
+| Design or review an API | `backend/he8um-api-design-skills` |
+| Do accessibility work | `design/community-access-accessibility-agents`, `design/owl-listener-inclusive-design-skills` |
+| Write GPU kernels | `data-ml/tensormux-kernel-skills` |
+| Localise an app or site | `web/adamgrgs-i18n-agent`, `web/jerry3413-prd-to-i18n-skill` |
+| Make agent actions auditable | `general/shimo4228-agent-observability-patterns` |
 | Write or review Go | `languages/samber-cc-skills-golang` |
 | Work on Java or Spring Boot | `languages/zander-zyx-java-development-skill`, `languages/dancan254-spring-boot-skills` |
 | Work on Laravel or PHP | `languages/asyrafhussin-agent-skills` |
