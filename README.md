@@ -8,6 +8,10 @@ A working library of agent skills (SKILL.md packs) for building apps and softwar
 - 186 packs are copied into this repo, each with its own LICENSE. 62 files carry redacted example credentials, listed in [LOCAL-CHANGES.md](LOCAL-CHANGES.md).
 - 56 more are linked in INDEX.md only, because their licence does not allow copying or the repo is too big.
 
+## Before you run anything from here
+
+This is a reference catalogue, not a trusted source. A pack is here because its licence allows a copy and its content looked real, not because anyone audited its scripts, hooks or install steps. Read a pack before you run its code, pin the version you actually use, and check upstream changes before updating.
+
 ## Layout
 
 ```
