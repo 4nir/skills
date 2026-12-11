@@ -58,6 +58,9 @@ PICK = """| I am about to | Start with |
 | Work below the app layer (C, C++, Zig, assembly) | `languages/mohitmishra786-low-level-dev-skills` |
 | Add payments or checkout | `integrations/cwtofficial-payments-integration-skill` |
 | Send email from an app | `integrations/resend-skills` |
+| Give an agent authenticated tool access | `integrations/scalekit-inc-authstack` |
+| Audit API auth and rate limits | `security/milad-ahmd-api-auth-auditor` |
+| Make a project runnable with docker compose | `release-ci/sudais-khalid-vibe-ship` |
 | Add login or MFA | https://github.com/MojoAuth/skills |
 | Generate images or video | `integrations/black-forest-labs-skills`, `integrations/dojocodinglabs-remotion-superpowers` |
 | Transcribe or clean up audio | `integrations/kajisho5-transcription-skill`, `integrations/ai-coustics-skills` |

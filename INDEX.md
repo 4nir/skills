@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 242 entries: 186 copied into this repo, 56 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 251 entries: 194 copied into this repo, 57 linked.
 
-- 186 repos are copied into this repo, each with its own LICENSE file. 62 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 56 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 194 repos are copied into this repo, each with its own LICENSE file. 65 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 57 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -29,6 +29,9 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Work below the app layer (C, C++, Zig, assembly) | `languages/mohitmishra786-low-level-dev-skills` |
 | Add payments or checkout | `integrations/cwtofficial-payments-integration-skill` |
 | Send email from an app | `integrations/resend-skills` |
+| Give an agent authenticated tool access | `integrations/scalekit-inc-authstack` |
+| Audit API auth and rate limits | `security/milad-ahmd-api-auth-auditor` |
+| Make a project runnable with docker compose | `release-ci/sudais-khalid-vibe-ship` |
 | Add login or MFA | https://github.com/MojoAuth/skills |
 | Generate images or video | `integrations/black-forest-labs-skills`, `integrations/dojocodinglabs-remotion-superpowers` |
 | Transcribe or clean up audio | `integrations/kajisho5-transcription-skill`, `integrations/ai-coustics-skills` |
@@ -130,6 +133,7 @@ Linked only:
 | https://github.com/microsoft/hve-core | 106 components from Microsoft Hypervelocity Engineering: instructions, prompts, agents and skills for ADO backlogs, pull requests, ADRs, architecture reviews, accessibility. | MIT | 64 MB | Working in a Microsoft-heavy engineering team. | 64 MB. |
 | https://github.com/simota/agent-skills | 90 specialist agents plus extensions for Claude Code, Codex CLI and Antigravity: architect, builder, breach, canon and more. | MIT | 83 MB | Breadth of specialist roles. | 83 MB. |
 | https://github.com/uxuiprinciples/agent-skills | Five UX skills: interface auditor, UX-smell flow checker, AI interface reviewer, UX/UI evaluator, vibe-coding advisor. | None | 36 KB | A UX review without a designer. | No licence file. |
+| https://github.com/ConardLi/garden-skills | Seven skills for web design engineering, article writing, figure studio, image generation, knowledge retrieval, motion showreels and web video presentations. | MIT | 80 MB | Design and content production skills. | 80 MB. |
 
 ## Android and Kotlin
 
@@ -148,6 +152,8 @@ Linked only:
 | `android/krutikjain-android-agent-skills` | https://github.com/krutikJain/android-agent-skills | 68 skills: WorkManager and notifications, Compose foundations, performance, accessibility, XML interop, serialization with offline sync, navigation and deep links, Material 3 design system, RxJava to coroutines migration, modernization, performance observability, release work. | MIT | 4 MB | Deep or legacy work: migrations, offline sync, accessibility, release hardening. |
 | `android/omico-agent-skill-gradle-dependency-checker` | https://github.com/Omico/agent-skill-gradle-dependency-checker | One skill that extracts and checks Gradle dependency versions in Compose Multiplatform projects. | Apache-2.0 | 70 KB | Auditing dependency versions across a KMP project. |
 | `android/aks-4125-kmp-glassmorphism-skill` | https://github.com/Aks-4125/kmp-glassmorphism-skill | A glassmorphism design system skill for Compose Multiplatform. | MIT | 2 MB | Giving a KMP app a glass surface style. |
+| `android/haidrrrry-compose-kotlin-agent-skills` | https://github.com/haidrrrry/compose-kotlin-agent-skills | Four Kotlin and Compose skills: architecture with strict MVI, Compose UI, testing, plus a top-level skill. | MIT | 1 MB | A Compose app with strict architecture. |
+| `android/small-snake-android-code-review-skills` | https://github.com/Small-snake/android-code-review-skills | Three diff-first review skills: Android, Compose and coroutines. | MIT | 57 KB | Reviewing an Android diff. |
 
 Linked only:
 
@@ -220,6 +226,7 @@ Linked only:
 | `web/ethanplusai-astro-conversion-kit` | https://github.com/ethanplusai/astro-conversion-kit | Eight skills that convert WordPress or any live site into a static Astro site: capture, convert, parity gates, visual review, launch audit. | MIT | 6 MB | Moving a live site off WordPress. |
 | `web/hixuanxuan-browser-automation` | https://github.com/hixuanxuan/browser-automation | Eight browser automation skills for quality verification: Chrome CDP, element screenshots, visual diff and verification, Figma to HTML. | MIT | 7 MB | Checking a web UI visually instead of assuming it renders. |
 | `web/squirrelscan-skills` | https://github.com/squirrelscan/skills | 13 website QA skills from squirrelscan, built on 360+ audit rules: accessibility, performance, SEO, security headers, broken links, agent-experience audit, launch checklist. | MIT | 398 KB | A pre-launch audit of a site. |
+| `web/stareezy-1-frontend-architecture-skill` | https://github.com/stareezy-1/frontend-architecture-skill | Six framework-agnostic frontend skills: architecture, data contracts, Lighthouse, observability, optimistic mutations, SEO. | MIT | 64 KB | Frontend structure decisions for React or React Native. |
 
 Linked only:
 
@@ -308,6 +315,7 @@ Infrastructure, cloud CLIs, Kubernetes, CI/CD and cost. Several of these are ope
 | `devops/getsentry-skills` | https://github.com/getsentry/skills | 32 skills the Sentry team uses day to day: code review, commit and branch flow, code simplification, agent settings audit, browsing a local Sentry, Django access review. | Apache-2.0 | 1 MB | Everyday engineering flow, plus Sentry work. |
 | `devops/ollygarden-opentelemetry-agent-skills` | https://github.com/ollygarden/opentelemetry-agent-skills | 21 vendor-neutral OpenTelemetry skills: collector and collector builder, declarative config, OTTL, browser, CI/CD, and per-language instrumentation for .NET, Go, Java and JS. | Apache-2.0 | 2 MB | Instrumenting a service with OpenTelemetry. |
 | `devops/datadog-labs-agent-skills` | https://github.com/datadog-labs/agent-skills | 104 official Datadog skills: agent install, OpenTelemetry adaptation, agent observability experiments, eval pipelines, trace replay, dashboards. | MIT | 4 MB | Observability on Datadog, including LLM observability. |
+| `devops/modulestf-modulestf` | https://github.com/modulestf/modulestf | Eight skills that review, change and create reusable Terraform modules by the rules, including PR review and issue triage. | Apache-2.0 | 4 MB | Maintaining Terraform modules rather than one stack. |
 
 Linked only:
 
@@ -337,6 +345,8 @@ Payments, email, auth, image and video generation, audio and transcription. Thes
 | `integrations/atlas-authorization-atlas-claude-skills` | https://github.com/Atlas-Authorization/atlas-claude-skills | Six skills for Atlas auth: sign-in, B2B SSO and SCIM, organizations, migration, verification. | MIT | 17 KB | Adding enterprise auth and SSO. |
 | `integrations/axosecurity-ai-function-builder-skills` | https://github.com/axosecurity/ai-function-builder-skills | Four skills: multi-tenant Clerk RBAC, Redis token-bucket rate limiting, secure file upload, local dev setup. | MIT | 97 KB | Auth and rate limits on a multi-tenant app. |
 | `integrations/d1dx-n8n-skill` | https://github.com/D1DX/n8n-skill | Three skills for n8n: workflow building, node configuration and expressions, credentials and administration. | MIT | 6 MB | Automating a workflow in n8n. |
+| `integrations/scalekit-inc-authstack` | https://github.com/scalekit-inc/authstack | 24 skills for adding auth to agent tooling: API auth, MCP OAuth, access control, connector discovery, delegated auth, self-hosted deploy. | MIT | 504 KB | Giving an agent authenticated access to third-party tools. |
+| `integrations/remiconnesson-vercel-passport-skill` | https://github.com/remiconnesson/vercel-passport-skill | One skill for apps behind Vercel Passport: read the verified identity instead of building an auth layer. | MIT | 27 KB | A small app behind Vercel that needs identity. |
 
 Linked only:
 
@@ -396,6 +406,7 @@ Linked only:
 | `release-ci/yuwen-cool-actions-speedup` | https://github.com/yuwen-cool/actions-speedup | One skill that finds why GitHub Actions is slow and proves the fix did not change results. | MIT | 156 KB | Android or web CI that crawls. |
 | `release-ci/mikehasa-golive-skill` | https://github.com/mikehasa/golive-skill | One skill that takes an app from repo to production on accounts the user owns: hosting, database, auth, payments, email, DNS, with approvals and recorded checks. | MIT | 3 MB | Deploying a finished app rather than just building it. |
 | `release-ci/capta1nraj-goshipit` | https://github.com/Capta1nRaj/goshipit | One skill that audits a codebase before every deploy: 210 checks across 15 categories. | Apache-2.0 | 159 KB | A pre-deploy gate. |
+| `release-ci/sudais-khalid-vibe-ship` | https://github.com/sudais-khalid/vibe-ship | One skill that makes any codebase deployable with docker compose: Dockerfile, compose file, environment, run steps. | MIT | 297 KB | Getting a project runnable and shippable. |
 
 Linked only:
 
@@ -489,6 +500,7 @@ These packs document offensive techniques. Use them only on systems you own or a
 | `security/noorqureshi-security-skills` | https://github.com/NoorQureshi/security-skills | 206 security skills: Active Directory attacks and abuse, web and cloud, CTF and bug bounty playbooks. | MIT | 4 MB | An authorized pentest or a CTF where you want the playbook for one technique. |
 | `security/elementalsouls-claude-bughunter` | https://github.com/elementalsouls/Claude-BugHunter | 85 skills and 16 commands for bug bounty and external red team work, including an APK red-team pipeline. | MIT | 7 MB | Bug bounty, or a security review of an app you are allowed to test. |
 | `security/goldenwing-360-claude-security-skills` | https://github.com/GoldenWing-360/claude-security-skills | 38 defensive security skills: Android security, API security, auth hardening, Cloudflare, VPS and WordPress hardening, codebase audits, backups, compliance. | MIT | 2 MB | Hardening an app or a server you own. |
+| `security/milad-ahmd-api-auth-auditor` | https://github.com/milad-ahmd/api-auth-auditor | One skill that maps every API route auth, roles and rate limits, then flags anonymous writes, IDOR and unthrottled logins. | MIT | 43 KB | Auditing an API you own before shipping. |
 
 ## Game development
 

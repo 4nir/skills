@@ -241,3 +241,12 @@ testing	Moody20alshatri/aftercheck	vendored	MIT	b8b5b1a984a4
 design	ar27111994/penpot-mcp	vendored	MIT	c1a87cdc6d77
 integrations	D1DX/n8n-skill	vendored	MIT	3d0a2d320685
 general	uxuiprinciples/agent-skills	link-only	None	87337a42ceb6
+integrations	scalekit-inc/authstack	vendored	MIT	86ced14669fa
+integrations	remiconnesson/vercel-passport-skill	vendored	MIT	e734f831c205
+security	milad-ahmd/api-auth-auditor	vendored	MIT	be7bf1f0ace7
+devops	modulestf/modulestf	vendored	Apache-2.0	83a1a90e9a2a
+android	haidrrrry/compose-kotlin-agent-skills	vendored	MIT	3851303e2788
+android	Small-snake/android-code-review-skills	vendored	MIT	ff9d833b650c
+release-ci	sudais-khalid/vibe-ship	vendored	MIT	135c70ef6247
+web	stareezy-1/frontend-architecture-skill	vendored	MIT	d7f0c53dcd0c
+general	ConardLi/garden-skills	link-only	MIT	983019356790
