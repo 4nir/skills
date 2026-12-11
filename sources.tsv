@@ -190,3 +190,14 @@ general	virgiliojr94/book-to-skill	vendored	MIT	9b81bceb3ea9
 general	ferdinandobons/brand-docs	vendored	MIT	97a6e384cb06
 general	Shubhamsaboo/awesome-llm-apps	link-only	Apache-2.0	152095ab55af
 web	AgriciDaniel/claude-seo	vendored	MIT	b209a0976b2b
+data-ml	langfuse/skills	vendored	MIT	efefd931f34b
+general	techygarg/lattice	vendored	MIT	2d4ff6cc2b68
+general	microsoft/hve-core	link-only	MIT	35cda9b22393
+testing	dynobox/dynobox	vendored	Apache-2.0	8ed58f270785
+testing	sx4im/skillcheck	vendored	MIT	53cd5e2814d3
+testing	zernie/testbud	link-only	MIT	1263ea6d8367
+backend	tomaspozo/agentlink	vendored	MIT	b6ee15b76910
+backend	dolevhayut/saasify	vendored	MIT	54245d401a08
+integrations	Atlas-Authorization/atlas-claude-skills	vendored	MIT	ac77e5034989
+data-ml	ContextJet-ai/awesome-llm-observability	link-only	NOASSERTION	019ce5c4b195
+devops	rcampos09/performance-testing-skills	link-only	None	5b66ef62e537

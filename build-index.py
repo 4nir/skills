@@ -69,6 +69,10 @@ PICK = """| I am about to | Start with |
 | Turn a Figma file into code | `design/cosmefae-design-skills`, `design/uladluch-figma-to-swiftui` |
 | Work with MongoDB or Neon Postgres | `databases/mongodb-agent-skills`, `databases/neondatabase-agent-skills` |
 | Work on Vue, Rails, Django or Wagtail | `languages/vuejs-ai-skills`, `languages/thibautbaissac-rails-ai-agents`, `languages/viewflow-seedkit`, `languages/wagtail-agent-skills` |
+| Measure an LLM feature | `data-ml/langfuse-skills`, https://github.com/ContextJet-ai/awesome-llm-observability |
+| Check a skill before trusting it | `testing/sx4im-skillcheck` |
+| Add tenancy or enterprise SSO | `backend/dolevhayut-saasify`, `integrations/atlas-authorization-atlas-claude-skills` |
+| Load test a service | https://github.com/rcampos09/performance-testing-skills |
 | Set reliability targets or cut alert noise | https://github.com/mawero83/google-sre-skills |
 | Do SEO work on a site | `web/agricidaniel-claude-seo` |
 | Match a company document template | `general/ferdinandobons-brand-docs` |

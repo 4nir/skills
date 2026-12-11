@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 191 entries: 141 copied into this repo, 50 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 202 entries: 148 copied into this repo, 54 linked.
 
-- 141 repos are copied into this repo, each with its own LICENSE file. 56 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 50 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 148 repos are copied into this repo, each with its own LICENSE file. 56 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 54 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -40,6 +40,10 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Turn a Figma file into code | `design/cosmefae-design-skills`, `design/uladluch-figma-to-swiftui` |
 | Work with MongoDB or Neon Postgres | `databases/mongodb-agent-skills`, `databases/neondatabase-agent-skills` |
 | Work on Vue, Rails, Django or Wagtail | `languages/vuejs-ai-skills`, `languages/thibautbaissac-rails-ai-agents`, `languages/viewflow-seedkit`, `languages/wagtail-agent-skills` |
+| Measure an LLM feature | `data-ml/langfuse-skills`, https://github.com/ContextJet-ai/awesome-llm-observability |
+| Check a skill before trusting it | `testing/sx4im-skillcheck` |
+| Add tenancy or enterprise SSO | `backend/dolevhayut-saasify`, `integrations/atlas-authorization-atlas-claude-skills` |
+| Load test a service | https://github.com/rcampos09/performance-testing-skills |
 | Set reliability targets or cut alert noise | https://github.com/mawero83/google-sre-skills |
 | Do SEO work on a site | `web/agricidaniel-claude-seo` |
 | Match a company document template | `general/ferdinandobons-brand-docs` |
@@ -89,6 +93,7 @@ Some packs keep their skills one level down (`skills/<name>/SKILL.md`, `.github/
 | `general/zwt0204-scribe-md` | https://github.com/zwt0204/scribe-md | One skill that converts local PDF, DOCX, PPTX, EPUB, HTML and spreadsheets into Markdown. | MIT | 110 KB | You need a document as text before the agent can read it. |
 | `general/virgiliojr94-book-to-skill` | https://github.com/virgiliojr94/book-to-skill | Turns books and documents into structured, on-demand skills. | MIT | 3 MB | You want a book method usable by an agent. |
 | `general/ferdinandobons-brand-docs` | https://github.com/ferdinandobons/brand-docs | Three skills that learn your existing Word, PowerPoint and Excel templates and generate new documents in that style. | MIT | 6 MB | Documents that must match a company template. |
+| `general/techygarg-lattice` | https://github.com/techygarg/lattice | 60 composable engineering-discipline skills: architecture, clean code, DDD, bug fixing, review, context anchoring, collaborative judgment. | MIT | 10 MB | You want process discipline rather than stack knowledge. |
 
 Linked only:
 
@@ -105,6 +110,7 @@ Linked only:
 | https://github.com/FlorianBruniaux/claude-code-ultimate-guide | A long guide to Claude Code with 107 skills: agentic workflows, hooks, MCP, audits, productivity patterns. | CC-BY-SA-4.0 | 60 MB | Learning the tool itself rather than a stack. | Share-alike licence; kept linked. |
 | https://github.com/borghei/Claude-Skills | 411 skills, 16 agents and a large standard-library Python toolset spanning engineering, design, product and marketing. | NOASSERTION | 47 MB | Breadth when nothing else here covers a niche. | Custom licence; 47 MB. |
 | https://github.com/Shubhamsaboo/awesome-llm-apps | 100+ AI agent and RAG apps with skills, including orchestrator-worker patterns and a ChatGPT app builder. | Apache-2.0 | 225 MB | Learning by reading real agent apps. | 225 MB. |
+| https://github.com/microsoft/hve-core | 106 components from Microsoft Hypervelocity Engineering: instructions, prompts, agents and skills for ADO backlogs, pull requests, ADRs, architecture reviews, accessibility. | MIT | 64 MB | Working in a Microsoft-heavy engineering team. | 64 MB. |
 
 ## Android and Kotlin
 
@@ -230,6 +236,8 @@ Per-language and per-framework packs. These are the ones to install when the wor
 | `backend/apollographql-skills` | https://github.com/apollographql/skills | 15 Apollo GraphQL skills: client, server, federation, router and router plugins, connectors, GraphOS, plus the Apollo iOS and Apollo Kotlin clients. | MIT | 1.2 MB | Any GraphQL work, including the iOS and Android Apollo clients. |
 | `backend/wundergraph-graphql-federation-skill` | https://github.com/wundergraph/graphql-federation-skill | One skill for GraphQL federation and Apollo Federation subgraph design. | Apache-2.0 | 50 KB | Splitting a GraphQL API into subgraphs. |
 | `backend/globalmpc-backendskills` | https://github.com/globalmpc/backendskills | 548 skills that stop backend code passing a demo and failing in production: API endpoints, data integrity, migrations, plus a demo workflow. | MIT | 2 MB | Backend code that has to survive real traffic. |
+| `backend/tomaspozo-agentlink` | https://github.com/tomaspozo/agentlink | Eight skills for building full-stack apps on Supabase: auth, database, RPC, edge functions, notifications, frontend, builder, CLI. | MIT | 1 MB | A Supabase app from schema to screens. |
+| `backend/dolevhayut-saasify` | https://github.com/dolevhayut/saasify | One skill that turns a project into a multi-tenant SaaS: auth, organizations and teams, RBAC, plans. | MIT | 26 KB | Adding tenancy to an existing app. |
 
 Linked only:
 
@@ -269,6 +277,7 @@ Linked only:
 | https://github.com/antonbabenko/terraform-skill | One Terraform and OpenTofu skill from Anton Babenko: testing, modules, CI/CD, production patterns. | NOASSERTION | 317 KB | Terraform work where you want the community standard. | Licence is not a standard open licence. |
 | https://github.com/OptimNow/cloud-finops-skills | Six FinOps skills: cost estimate for an architecture, bill review, commitment checks, FinOps Foundation aligned. | CC-BY-SA-4.0 | 8 MB | Working out what a cloud design will cost before building it. | Share-alike licence; linked instead of copied. |
 | https://github.com/mawero83/google-sre-skills | 57 Google SRE skills: SLOs, alerting on SLOs, alert noise reduction, capacity planning, canarying, chaos engineering, cascading failures, availability math. | NOASSERTION | 216 KB | Designing reliability targets, or fighting alert noise. | Custom licence. |
+| https://github.com/rcampos09/performance-testing-skills | Five skills: k6, Gatling and Locust best practices, performance strategy, report analysis. | None | 194 KB | Load testing a service. | No licence file. |
 
 ## Integrations and media
 
@@ -286,6 +295,7 @@ Payments, email, auth, image and video generation, audio and transcription. Thes
 | `integrations/l4r-s-xdevplatform-skills` | https://github.com/l4r-s/xdevplatform-skills | One skill for the X API using the official TypeScript and Python XDKs: setup, auth, pagination, streaming. | Apache-2.0 | 32 KB | Posting to or reading from X from an app. |
 | `integrations/mapmapai-mapmap-agent-skills` | https://github.com/Mapmapai/mapmap-agent-skills | 11 MapMap skills: truck and ADR routing, web maps, offline territories, fleet sync and optimisation, MCP setup, migration from Google Maps or Mapbox. | MIT | 134 KB | Routing, fleet or self-hosted map work. |
 | `integrations/yeston463-map-aesthetic` | https://github.com/yeston463/map-aesthetic | One cartographic design skill for Leaflet, ArcGIS, Mapbox, AMap and Baidu Maps: styling and visual refinement. | MIT | 32 MB | A map that has to look designed. |
+| `integrations/atlas-authorization-atlas-claude-skills` | https://github.com/Atlas-Authorization/atlas-claude-skills | Six skills for Atlas auth: sign-in, B2B SSO and SCIM, organizations, migration, verification. | MIT | 17 KB | Adding enterprise auth and SSO. |
 
 Linked only:
 
@@ -317,12 +327,15 @@ The web design links (impeccable, hallmark, taste-skill) under Web also apply he
 | `testing/jaktestowac-awesome-copilot-for-testers` | https://github.com/jaktestowac/awesome-copilot-for-testers | 104 skills and plugins for testers: quality gates, regression scope, exploratory testing, change coverage, manual verification, creating skills and hooks. | MIT | 7 MB | Setting up a testing process, not just tests. |
 | `testing/fishzjp-qa-skills` | https://github.com/fishzjp/qa-skills | 14 QA skills: test strategy, executable cases, Playwright and API testing, regression, exploratory testing, bug analysis, AI system testing. | MIT | 10 MB | Testing an app end to end. |
 | `testing/testland-qa` | https://github.com/testland/qa | 329 reviewed QA skills and agents: test automation, API and load testing, security, accessibility gates, Appium, Allure reports, chaos runs, spec coverage. | MIT | 20 MB | You want a wide QA toolbox rather than one framework. |
+| `testing/dynobox-dynobox` | https://github.com/dynobox/dynobox | Cross-harness testing framework for agent skills and workflows, with commit and release skills. | Apache-2.0 | 3 MB | Checking that a skill behaves the same across harnesses. |
+| `testing/sx4im-skillcheck` | https://github.com/sx4im/skillcheck | Blind A/B testing for skills, rules files and system prompts, with canaries that detect placebo or harmful instructions. | MIT | 10 MB | Before trusting a skill you did not write. |
 
 Linked only:
 
 | Source | What it is | Licence | Size | Use when | Why linked |
 | --- | --- | --- | --- | --- | --- |
 | https://github.com/hyhmrright/brooks-lint | Portable code quality review skills for Codex, Cursor, Copilot: architecture, tech debt. | MIT | 393 MB | A review pass over a whole codebase. | 403 MB. |
+| https://github.com/zernie/testbud | 71 skills that grade a Claude Code setup (CLAUDE.md, skills, hooks, subagents) and prove each guard actually fires. | MIT | 46 MB | Auditing your own agent configuration. | 46 MB. |
 
 ## Release and CI
 
@@ -405,12 +418,14 @@ Linked only:
 | `data-ml/marcinmiklitz-jupyter-notebooks-skill` | https://github.com/marcinmiklitz/jupyter-notebooks-skill | Two skills for building, executing and version-controlling Jupyter notebooks programmatically. | MIT | 47 KB | An agent has to work inside a notebook. |
 | `data-ml/datalayer-jupyter-ai-agents` | https://github.com/datalayer/jupyter-ai-agents | JupyterLab extension that gives notebooks MCP tools and skills, so an agent can chat with and run a notebook. | BSD-3-Clause | 1.5 MB | Running an agent inside JupyterLab. |
 | `data-ml/monte-carlo-data-mc-agent-toolkit` | https://github.com/monte-carlo-data/mc-agent-toolkit | Official Monte Carlo skills: data and agent observability, root-cause analysis, incident response, asset health, validation notebooks. | Apache-2.0 | 4 MB | Data quality or agent observability work with Monte Carlo. |
+| `data-ml/langfuse-skills` | https://github.com/langfuse/skills | Three skills for Langfuse: tracing, prompt management and evals, plus migrating to it and a skill creator. | MIT | 2 MB | Instrumenting an LLM feature, or comparing prompt versions. |
 
 Linked only:
 
 | Source | What it is | Licence | Size | Use when | Why linked |
 | --- | --- | --- | --- | --- | --- |
 | https://github.com/Unknown-333/awesome-data-engineering-skills | 36 data engineering skills: dbt, Airflow, Dagster, Prefect, Spark, Snowflake, BigQuery, Iceberg, Kafka. | NOASSERTION | 2 MB | A second set of pipeline skills when the first misses your tool. | Custom licence. |
+| https://github.com/ContextJet-ai/awesome-llm-observability | 50+ LLM observability tools plus 26 skills: evals, guardrails, fallbacks, tracing review, model comparison, debugging an agent from traces. | NOASSERTION | 239 KB | Making an LLM feature measurable. | Custom licence. |
 
 ## Security
 
