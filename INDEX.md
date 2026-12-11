@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 366 entries: 292 copied into this repo, 74 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 382 entries: 307 copied into this repo, 75 linked.
 
-- 292 repos are copied into this repo, each with its own LICENSE file. 90 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 74 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 307 repos are copied into this repo, each with its own LICENSE file. 91 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 75 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -42,6 +42,7 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Generate images or video | `integrations/black-forest-labs-skills`, `integrations/dojocodinglabs-remotion-superpowers` |
 | Transcribe or clean up audio | `integrations/kajisho5-transcription-skill`, `integrations/ai-coustics-skills` |
 | Take an app live | `release-ci/mikehasa-golive-skill` |
+| Build on AWS | `devops/itsmostafa-aws-agent-skills` |
 | Build on Cloudflare | `devops/cloudflare-skills` |
 | Work a CTF or do OSINT recon | `security/ljagiello-ctf-skills`, `security/elementalsouls-claude-osint` |
 | Analyse a stock or portfolio | `data-ml/himself65-finance-skills`, `data-ml/alphagbm-skills` |
@@ -76,7 +77,9 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Work with MongoDB or Neon Postgres | `databases/mongodb-agent-skills`, `databases/neondatabase-agent-skills` |
 | Work on Vue, Rails, Django or Wagtail | `languages/vuejs-ai-skills`, `languages/thibautbaissac-rails-ai-agents`, `languages/viewflow-seedkit`, `languages/wagtail-agent-skills` |
 | Measure an LLM feature | `data-ml/langfuse-skills`, https://github.com/ContextJet-ai/awesome-llm-observability |
-| Check a skill before trusting it | `testing/sx4im-skillcheck` |
+| Check a skill before trusting it | `testing/sx4im-skillcheck`, https://github.com/cisco-ai-defense/skill-scanner |
+| Run marketing with depth | `general/aaron-he-zhu-aaron-marketing-skills`, `integrations/sergebulaev-instagram-skills` |
+| Check a skill before trusting it again | `testing/sx4im-skillcheck` |
 | Add tenancy or enterprise SSO | `backend/dolevhayut-saasify`, `integrations/atlas-authorization-atlas-claude-skills` |
 | Load test a service | https://github.com/rcampos09/performance-testing-skills |
 | Set reliability targets or cut alert noise | https://github.com/mawero83/google-sre-skills |
@@ -188,6 +191,12 @@ Some packs keep their skills one level down (`skills/<name>/SKILL.md`, `.github/
 | `general/lennney-stop-that-shit` | https://github.com/lennney/stop-that-shit | Four skills and hooks that block an agent from inventing work: unrequested hashes, checksums and scope creep. | MIT | 1 MB | The agent keeps adding things nobody asked for. |
 | `general/nanako0129-sepia` | https://github.com/Nanako0129/sepia | Six de-AI writing skills: rewrite, review, refactor, recreate, a Hemingway mode, and plain writing. | MIT | 1 MB | Text that should read like a person wrote it. |
 | `general/openraiser-nanoresearch` | https://github.com/OpenRaiser/NanoResearch | 16 skills for autonomous research: idea generation, training recipes, LM evaluation harness, academic plotting, paper writing, experiments. | MIT | 24 MB | Running a research project end to end. |
+| `general/jezweb-claude-skills` | https://github.com/jezweb/claude-skills | 63 skills for Cloudflare Workers, React, Tailwind v4, D1 and Drizzle, AI integrations, code review and docs. | MIT | 11 MB | Cloudflare or React stack work. |
+| `general/phuryn-product-engineering` | https://github.com/phuryn/product-engineering | 38 skills from shipping four live products: decide what to build, build it, harden it, document it, derive tests, embed agents. | MIT | 13 MB | Taking a product from decision to production. |
+| `general/softaworks-agent-toolkit` | https://github.com/softaworks/agent-toolkit | 86 skills: C4 architecture, database schema designer, backend to frontend handoff docs, commit work, Datadog CLI, README craft, meeting updates. | MIT | 781 KB | Everyday engineering chores. |
+| `general/yaojingang-yao-meta-skill` | https://github.com/yaojingang/yao-meta-skill | One rigorous meta-skill for engineering, evaluating, governing and porting reusable skills. | MIT | 10 MB | You are running skills at scale. |
+| `general/coreyhaines31-makerskills` | https://github.com/coreyhaines31/makerskills | 26 skills for a solo operator: decisions, research, second brain, content rotation, company CFO, CI audit, dispute evidence. | MIT | 1 MB | Running a one-person operation. |
+| `general/aaron-he-zhu-aaron-marketing-skills` | https://github.com/aaron-he-zhu/aaron-marketing-skills | 120 marketing skills across seven disciplines: ad accounts, creative, audience mapping, attribution, brand language, advocacy. | Apache-2.0 | 11 MB | Marketing work with real depth. |
 
 Linked only:
 
@@ -320,6 +329,7 @@ Linked only:
 | `web/nateherkai-scroll-craft` | https://github.com/nateherkai/scroll-craft | One skill for premium, immersive, scroll-driven websites. | MIT | 10 MB | A site that has to feel immersive as you scroll. |
 | `web/anysearch-ai-anysearch-skill` | https://github.com/anysearch-ai/anysearch-skill | One real-time search skill: general web search, vertical domain search, parameterised queries. | Apache-2.0 | 289 KB | The agent needs live search. |
 | `web/plannotator-effective-html` | https://github.com/plannotator/effective-html | Eight skills for useful HTML artifacts: wireframes, prototypes, plans, diagrams, one-pagers, big-picture explainers. | MIT | 20 MB | You need a visual artifact rather than a document. |
+| `web/rampstackco-claude-skills` | https://github.com/rampstackco/claude-skills | 330 stack-agnostic skills across the whole website lifecycle: brand, art direction, design, content, SEO, dev, ops, analytics, ads, backup and disaster recovery. | MIT | 9 MB | A website from brand to growth. |
 
 Linked only:
 
@@ -416,6 +426,7 @@ Infrastructure, cloud CLIs, Kubernetes, CI/CD and cost. Several of these are ope
 | `devops/modulestf-modulestf` | https://github.com/modulestf/modulestf | Eight skills that review, change and create reusable Terraform modules by the rules, including PR review and issue triage. | Apache-2.0 | 4 MB | Maintaining Terraform modules rather than one stack. |
 | `devops/lukasniessen-terrashark` | https://github.com/LukasNiessen/terrashark | One Terraform skill built to stop hallucinated resources and arguments. | MIT | 552 KB | Terraform work where the agent invents resources. |
 | `devops/cloudflare-skills` | https://github.com/cloudflare/skills | 25 official Cloudflare skills: Workers, Durable Objects, Agents SDK, email service, Cloudflare One and its migrations, CLI, artifacts, basin. | Apache-2.0 | 2 MB | Building on Cloudflare. |
+| `devops/itsmostafa-aws-agent-skills` | https://github.com/itsmostafa/aws-agent-skills | 18 AWS skills: EC2, ECS, EKS, DynamoDB, API Gateway, Bedrock, CloudFormation, CloudWatch, Cognito, EventBridge and more. | MIT | 9 MB | Building on AWS. |
 
 Linked only:
 
@@ -456,6 +467,8 @@ Payments, email, auth, image and video generation, audio and transcription. Thes
 | `integrations/google-gemini-gemini-skills` | https://github.com/google-gemini/gemini-skills | Five official Gemini skills: API CLI, API development, Live API, Omni Flash, Genie live world. | Apache-2.0 | 440 KB | Building on the Gemini API. |
 | `integrations/haidrrrry-claude-remotion-skill` | https://github.com/haidrrrry/claude-remotion-skill | One skill for professional motion graphics and video editing with Remotion. | MIT | 15 MB | Programmatic video with Remotion. |
 | `integrations/gabberflast-academic-pptx-skill` | https://github.com/Gabberflast/academic-pptx-skill | One skill for academic presentations: conference talks, seminar slides, thesis defences, grant briefings. | MIT | 210 KB | An academic deck. |
+| `integrations/agricidaniel-claude-blog` | https://github.com/AgriciDaniel/claude-blog | 33 blog skills: research, briefs, answer-first posts for Google and AI answers, audio, charts, calendars, cannibalisation checks. | MIT | 8 MB | Writing a blog that ranks. |
+| `integrations/sergebulaev-instagram-skills` | https://github.com/sergebulaev/instagram-skills | 20 Instagram skills: captions, carousels, hooks, hashtags, audience insights, repurposing, weekly planning. | MIT | 4 MB | Running an Instagram account. |
 
 Linked only:
 
@@ -494,6 +507,9 @@ The web design links (impeccable, hallmark, taste-skill) under Web also apply he
 | `design/rohitg00-awesome-claude-design` | https://github.com/rohitg00/awesome-claude-design | DESIGN.md prompts by aesthetic family, remix recipes and teardowns. | MIT | 1 MB | Choosing an aesthetic direction. |
 | `design/mankidev-antialgorithm` | https://github.com/mankidev/antialgorithm | One skill that steers the model away from its first, most average answer in creative work: names, ideas, logos, posters. | MIT | 2 MB | Output that keeps coming out generic. |
 | `design/sergiobanhos-generate-icons` | https://github.com/sergiobanhos/generate-icons | One skill that draws an original icon library matching a design system, for React, Vue, Svelte and React Native. | MIT | 2 MB | A project needs its own icons. |
+| `design/superdesigndev-superdesign-skill` | https://github.com/superdesigndev/superdesign-skill | One design skill that turns AI-slop UI into something shippable. | MIT | 1 MB | The UI looks generated. |
+| `design/felipebasurto-unslop-ui` | https://github.com/felipebasurto/unslop-ui | One skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decorative clutter. | MIT | 3 MB | Dashboards and copy that smell like AI. |
+| `design/charlie947-motion-graphics-skills` | https://github.com/charlie947/motion-graphics-skills | 15 skills for launch-grade motion graphics written as code: launch films, animated charts, loops, milestone reveals, motion briefs. | MIT | 12 MB | Launch videos without After Effects. |
 
 Linked only:
 
@@ -625,6 +641,8 @@ Linked only:
 | `data-ml/himself65-finance-skills` | https://github.com/himself65/finance-skills | 26 financial analysis skills: valuation, earnings preview and recap, estimate analysis, ETF premium, sentiment, Fintel data. | MIT | 2 MB | Analysing a company or a portfolio. |
 | `data-ml/alphagbm-skills` | https://github.com/AlphaGBM/skills | 28 stock and options skills: backtests, greeks, hedge advice, dividend and grid strategies, causal research, earnings plays. | MIT | 642 KB | Options or systematic trading research. |
 | `data-ml/muxuuu-serenity-skill` | https://github.com/muxuuu/serenity-skill | One skill for supply-chain bottleneck stock research. | MIT | 80 KB | Researching a supply-chain angle on a company. |
+| `data-ml/rkiding-awesome-finance-skills` | https://github.com/RKiding/Awesome-finance-skills | 10 finance analysis skills: news, sentiment, signals, prediction, reporting, logic visualisation. | Apache-2.0 | 2 MB | Quick financial analysis. |
+| `data-ml/llmquant-awesome-trading-agents` | https://github.com/LLMQuant/awesome-trading-agents | A curated list of LLM trading agents, MCP servers and skills for market research and strategy. | CC0-1.0 | 3 MB | Looking for trading tooling. |
 
 Linked only:
 
@@ -654,6 +672,7 @@ Linked only:
 | Source | What it is | Licence | Size | Use when | Why linked |
 | --- | --- | --- | --- | --- | --- |
 | https://github.com/trailofbits/skills | 100 Trail of Bits security skills: audit prep and context, fuzzing with AFL++ and Atheris, address sanitizer, Burp project parsing, agentic action auditing. | CC-BY-SA-4.0 | 8 MB | Security research and audits. | Share-alike licence; linked. |
+| https://github.com/cisco-ai-defense/skill-scanner | Security scanner for agent skills with 38 attack fixtures: ascii smuggling, base64 payloads, environment exfiltration, config tunnels. | NOASSERTION | 6 MB | Checking a skill before running it. | Custom licence. |
 
 ## Game development
 

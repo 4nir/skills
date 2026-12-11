@@ -71,6 +71,7 @@ PICK = """| I am about to | Start with |
 | Generate images or video | `integrations/black-forest-labs-skills`, `integrations/dojocodinglabs-remotion-superpowers` |
 | Transcribe or clean up audio | `integrations/kajisho5-transcription-skill`, `integrations/ai-coustics-skills` |
 | Take an app live | `release-ci/mikehasa-golive-skill` |
+| Build on AWS | `devops/itsmostafa-aws-agent-skills` |
 | Build on Cloudflare | `devops/cloudflare-skills` |
 | Work a CTF or do OSINT recon | `security/ljagiello-ctf-skills`, `security/elementalsouls-claude-osint` |
 | Analyse a stock or portfolio | `data-ml/himself65-finance-skills`, `data-ml/alphagbm-skills` |
@@ -105,7 +106,9 @@ PICK = """| I am about to | Start with |
 | Work with MongoDB or Neon Postgres | `databases/mongodb-agent-skills`, `databases/neondatabase-agent-skills` |
 | Work on Vue, Rails, Django or Wagtail | `languages/vuejs-ai-skills`, `languages/thibautbaissac-rails-ai-agents`, `languages/viewflow-seedkit`, `languages/wagtail-agent-skills` |
 | Measure an LLM feature | `data-ml/langfuse-skills`, https://github.com/ContextJet-ai/awesome-llm-observability |
-| Check a skill before trusting it | `testing/sx4im-skillcheck` |
+| Check a skill before trusting it | `testing/sx4im-skillcheck`, https://github.com/cisco-ai-defense/skill-scanner |
+| Run marketing with depth | `general/aaron-he-zhu-aaron-marketing-skills`, `integrations/sergebulaev-instagram-skills` |
+| Check a skill before trusting it again | `testing/sx4im-skillcheck` |
 | Add tenancy or enterprise SSO | `backend/dolevhayut-saasify`, `integrations/atlas-authorization-atlas-claude-skills` |
 | Load test a service | https://github.com/rcampos09/performance-testing-skills |
 | Set reliability targets or cut alert noise | https://github.com/mawero83/google-sre-skills |
