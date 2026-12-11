@@ -2,8 +2,8 @@
 
 Agent skills (SKILL.md packs) collected from GitHub on Dec 11, 2026, so they can be reused on any build without hunting for links again.
 
-- 59 repos are copied into this repo, each with its own LICENSE file. 26 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 19 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 66 repos are copied into this repo, each with its own LICENSE file. 26 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 25 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API on Dec 11, 2026 (repo exists, licence, SKILL.md present). `sources.tsv` pins the exact commit of each copy.
 
 Folder names are `<owner>-<repo>`, lowercased. That is the GitHub repo the copy came from.
@@ -31,6 +31,9 @@ Folder names are `<owner>-<repo>`, lowercased. That is the GitHub repo the copy 
 | Make a game | `gamedev/gamedev-skills-awesome-gamedev-agent-skills`, `gamedev/jame581-godotprompter` |
 | Build a desktop app | `desktop/fxckcode-tauri-skills`, `desktop/agmmnn-desktop-feel` |
 | Work with data or a model | `data-ml/aiopshwang-data-analysis-ml-agent-skills`, `data-ml/ml4t-skills` |
+| Find a public API for something | `apis/public-apis-public-apis`, `apis/marcelscruz-public-apis` |
+| Pick a service with a free tier | `apis/255kb-stack-on-a-budget` |
+| Give an agent a real API to call | `apis/neutree-ai-openapi-to-skills`, `apis/speakeasy-api-sdk-generation-skills` |
 
 ## How to use a skill
 
@@ -227,6 +230,31 @@ These packs document offensive techniques. Use them only on systems you own or a
 | --- | --- | --- | --- | --- |
 | `desktop/fxckcode-tauri-skills` | https://github.com/fxckcode/tauri-skills | Nine skills for Tauri: architecture, frontend, mobile targets, security. | MIT | Building a Tauri desktop app. |
 | `desktop/agmmnn-desktop-feel` | https://github.com/agmmnn/desktop-feel | 11 skills that stop Electron and Tauri apps from feeling like websites: density, native conventions, a desktop-feel audit. | MIT | The app works but looks like a web page in a window. |
+
+## APIs and API collections
+
+Directories of public APIs, lists of services with free tiers, and agent skills for working with an API of your own. The three big lists are plain markdown, so a grep is the fastest way in: `grep -i -A2 "weather" apis/public-apis-public-apis/README.md`.
+
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `apis/public-apis-public-apis` | https://github.com/public-apis/public-apis | The canonical free API list: 2,809 entries across dozens of categories, each row showing auth type, HTTPS and CORS support. Updated daily. | MIT | 3,200-line README, 1 MB copy | You need any public API and want auth and CORS at a glance. Start here. |
+| `apis/marcelscruz-public-apis` | https://github.com/marcelscruz/public-apis | Second collaborative list with 2,338 entries, refreshed the same day it was collected. Different curation from the one above. | MIT | 2,700-line README, 2 MB | The main list has no category for your domain. |
+| `apis/public-api-lists-public-api-lists` | https://github.com/public-api-lists/public-api-lists | Community list of 851 free APIs, grouped by category and kept searchable. | MIT | 1,200-line README, 1 MB | Cross-checking what already exists for a domain. |
+| `apis/255kb-stack-on-a-budget` | https://github.com/255kb/stack-on-a-budget | 235 services with usable free tiers across 34 pages: auth, database, CI, monitoring, storage, email. | MIT | 838 KB | Choosing a backend service that stays free while the app is small. |
+| `apis/postman-devrel-agent-skills` | https://github.com/Postman-Devrel/agent-skills | Postman's own agent skills: sync an API collection, generate code from it. | MIT | 2 skills | Driving Postman collections from an agent. |
+| `apis/neutree-ai-openapi-to-skills` | https://github.com/neutree-ai/openapi-to-skills | Turns an OpenAPI document into a compact agent skill, so an agent can call the API without loading the whole spec into context. | Apache-2.0 | 7 skills | You have an OpenAPI spec and want an agent to use that API reliably. |
+| `apis/speakeasy-api-sdk-generation-skills` | https://github.com/speakeasy-api/sdk-generation-skills | 14 skills for SDK generation and OpenAPI tooling around the Speakeasy CLI. | Apache-2.0 | 14 skills | Generating typed clients from a spec. |
+
+Linked only:
+
+| Source | What it is | Licence | Size | Use when | Why linked |
+| --- | --- | --- | --- | --- | --- |
+| https://github.com/APIs-guru/openapi-directory | 4,141 real OpenAPI documents for public APIs, the data behind apis.guru. | CC0-1.0 | 784 MB | You need an actual spec to generate a client, mock a service or diff an API. | Too large to copy. |
+| https://github.com/cporter202/API-mega-list | Large curated API list with per-API notes, plus two skills. | No licence file | 28 MB | You want a third opinion on the same APIs. | No licence to copy. |
+| https://github.com/yosriady/awesome-api-devtools | Resources for building HTTP+JSON APIs: design, docs, testing, gateways. | No licence file | 138 KB | Designing or documenting an API of your own. | No licence to copy. |
+| https://github.com/arainho/awesome-api-security | API security tools and resources: testing, fuzzing, auth, gateways. | GPL-3.0 | 255 KB | Security-testing an API you own. | Copyleft. |
+| https://github.com/Lap-Platform/LAP | "Agent-Native API" spec plus two skills: describe an API so agents can call it. | Apache-2.0 | 7.6 MB | You want an API your own agent can consume. | Large example specs; kept linked. |
+| https://github.com/apifox/apifox-cli-skills | Eight skills for the Apifox CLI: API projects, tests, environments. | No licence file | 8 skills | You already use Apifox. | No licence to copy. |
 
 ## What is not here
 

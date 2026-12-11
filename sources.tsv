@@ -77,3 +77,16 @@ desktop	agmmnn/desktop-feel	vendored	MIT	e70bff15684f
 desktop	fxckcode/tauri-skills	vendored	MIT	4b1eae04966c
 data-ml	aiopshwang/data-analysis-ml-agent-skills	vendored	MIT	82a1dc2c7a9f
 data-ml	ml4t/skills	vendored	Apache-2.0	d15f42f23df7
+apis	public-apis/public-apis	vendored	MIT	56ee422da066
+apis	public-api-lists/public-api-lists	vendored	MIT	6491e2fb2bc3
+apis	255kb/stack-on-a-budget	vendored	MIT	23ebd820b737
+apis	Postman-Devrel/agent-skills	vendored	MIT	12ffd82180d8
+apis	neutree-ai/openapi-to-skills	vendored	Apache-2.0	dd3bedcab932
+apis	speakeasy-api/sdk-generation-skills	vendored	Apache-2.0	d2eab5991ef8
+apis	marcelscruz/public-apis	vendored	MIT	2000ec24dc4c
+apis	APIs-guru/openapi-directory	link-only	CC0-1.0	f04b8d0bcd39
+apis	cporter202/API-mega-list	link-only	None	67659c9679e4
+apis	yosriady/awesome-api-devtools	link-only	None	3df480f29a82
+apis	arainho/awesome-api-security	link-only	GPL-3.0	ae0ec7832f0d
+apis	Lap-Platform/LAP	link-only	Apache-2.0	28649a16232b
+apis	apifox/apifox-cli-skills	link-only	None	8a98f5f17b80
