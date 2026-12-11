@@ -1,9 +1,9 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 288 entries: 229 copied into this repo, 59 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 311 entries: 250 copied into this repo, 61 linked.
 
-- 229 repos are copied into this repo, each with its own LICENSE file. 72 files carry redacted example credentials; see LOCAL-CHANGES.md.
-- 59 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
+- 250 repos are copied into this repo, each with its own LICENSE file. 79 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 61 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
 
@@ -48,6 +48,11 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Build a React Native or Expo app | `languages/zakariaf-reactnative-skills` |
 | Turn a Figma file into code | `design/cosmefae-design-skills`, `design/uladluch-figma-to-swiftui` |
 | Work on Firebase | `backend/firebase-agent-skills` |
+| Work in .NET with Microsoft own skills | https://github.com/dotnet/skills |
+| Run a full spec-to-code process | `general/levnikolaevich-claude-code-skills`, `general/tzachbon-smart-ralph` |
+| Audit web quality | `web/addyosmani-web-quality-skills` |
+| Build a design system | `design/plugin87-ux-ui-agent-skills`, `design/zanwei-design-dna` |
+| Make motion graphics | `design/iart-ai-motion-skills`, `design/oil-oil-oil-motion` |
 | Work in .NET | `languages/managedcode-dotnet-skills`, `languages/aaronontheweb-dotnet-skills` |
 | Work in Elixir or Symfony | `languages/georgeguimaraes-elixir-agent-tools`, `languages/smnandre-symfony-ux-skills` |
 | Instrument a service | `devops/ollygarden-opentelemetry-agent-skills`, `devops/datadog-labs-agent-skills` |
@@ -146,6 +151,14 @@ Some packs keep their skills one level down (`skills/<name>/SKILL.md`, `.github/
 | `general/appllama-appllama-skills` | https://github.com/Appllama/appllama-skills | Two skills that turn top-grossing app patterns into native-quality mobile design. | MIT | 118 KB | Designing an app that has to feel premium. |
 | `general/jakeschincariol-founder-skill` | https://github.com/Jakeschincariol/founder-skill | 11 skills that test a business before launch: board, CFO, competitors, consumer, offer, plan, marketing, ops, launch, brand. | MIT | 51 KB | Validating a product idea. |
 | `general/wondelai-skills` | https://github.com/wondelai/skills | 199 skills drawn from business and engineering books: the 37signals way, blue ocean, clean architecture, continuous discovery, conversion optimisation. | MIT | 3 MB | Frameworks for product and business decisions. |
+| `general/antfu-skills` | https://github.com/antfu/skills | 17 skills from Anthony Fu: PR creation, issue triage, review, simplification, dependency upgrades, plus Nuxt and Nitro skills. | MIT | 1 MB | Nuxt or Nitro work, and a maintainer workflow. |
+| `general/levnikolaevich-claude-code-skills` | https://github.com/levnikolaevich/claude-code-skills | 41 numbered skills covering product discovery, requirements, interaction design, system design, architecture decisions and diagrams, delivery planning, implementation. | MIT | 10 MB | A project that needs the full spec-to-code chain. |
+| `general/kharmanskyi-open-steps` | https://github.com/kharmanskyi/open-steps | Eight plain-language skills: big picture, step by step, what could go wrong, check the work, done or not, say it simply, ask simply, what is next. | MIT | 892 KB | You want honest plain explanations instead of jargon. |
+| `general/coldteadotai-pr-lens` | https://github.com/coldteadotai/pr-lens | Three skills for understanding unfamiliar code fast, including an ELI5 mode. | MIT | 11 MB | Reading a codebase or PR you did not write. |
+| `general/tzachbon-smart-ralph` | https://github.com/tzachbon/smart-ralph | 32 skills for spec-driven development with smart compaction, plugin structure, hooks, MCP integration and interview frameworks. | MIT | 4 MB | Long spec-driven builds. |
+| `general/eugeniughelbur-obsidian-second-brain` | https://github.com/eugeniughelbur/obsidian-second-brain | Persistent memory for several agents, stored as plain markdown in an Obsidian vault. | MIT | 34 MB | You want memory you own in files. |
+| `general/heilcheng-awesome-agent-skills` | https://github.com/heilcheng/awesome-agent-skills | Tutorials, guides and directories of agent skills. | MIT | 2 MB | Learning the ecosystem. |
+| `general/microsoft-skill-recorder` | https://github.com/microsoft/skill-recorder | A desktop app that records an on-screen work session and reconstructs it as an installable skill using the Copilot SDK. | MIT | 6 MB | Turning a manual process you already do into a skill. |
 
 Linked only:
 
@@ -167,6 +180,8 @@ Linked only:
 | https://github.com/uxuiprinciples/agent-skills | Five UX skills: interface auditor, UX-smell flow checker, AI interface reviewer, UX/UI evaluator, vibe-coding advisor. | None | 36 KB | A UX review without a designer. | No licence file. |
 | https://github.com/ConardLi/garden-skills | Seven skills for web design engineering, article writing, figure studio, image generation, knowledge retrieval, motion showreels and web video presentations. | MIT | 80 MB | Design and content production skills. | 80 MB. |
 | https://github.com/rebelytics/one-skill-to-rule-them-all | One meta-skill that improves other skills from corrections and judgement calls, including itself. | CC-BY-4.0 | 6 MB | Your skills keep repeating the same mistakes. | Attribution licence; linked. |
+| https://github.com/mxyhi/ok-skills | Curated skills and AGENTS.md playbooks for several harnesses, including agent browser and agent desktop skills. | Apache-2.0 | 46 MB | Desktop and browser agent skills. | 46 MB. |
+| https://github.com/dotnet/skills | 98 official .NET and C# skills: Aspire, Blazor, build parallelism, binlog analysis, performance analysis, crash symbolication, GitHub workflow authoring. | MIT | 667 MB | .NET work where you want Microsoft own guidance. | 667 MB. |
 
 ## Android and Kotlin
 
@@ -263,6 +278,9 @@ Linked only:
 | `web/stareezy-1-frontend-architecture-skill` | https://github.com/stareezy-1/frontend-architecture-skill | Six framework-agnostic frontend skills: architecture, data contracts, Lighthouse, observability, optimistic mutations, SEO. | MIT | 64 KB | Frontend structure decisions for React or React Native. |
 | `web/nowork-studio-notfair-plugin` | https://github.com/nowork-studio/notfair-plugin | 46 SEO, GEO and marketing skills: audits, backlinks, competitor pages, content planning and writing, e-commerce SEO, Google Ads, analytics. | MIT | 22 MB | Marketing a site you own. |
 | `web/jcodesmore-ai-website-cloner-template` | https://github.com/JCodesMore/ai-website-cloner-template | One skill that clones a website with a single command using a coding agent. | MIT | 2 MB | Rebuilding a site look quickly. |
+| `web/addyosmani-web-quality-skills` | https://github.com/addyosmani/web-quality-skills | Six skills based on Lighthouse and Core Web Vitals: performance, accessibility, best practices, SEO, and a combined quality audit. | MIT | 86 KB | A web quality pass. |
+| `web/nateherkai-scroll-craft` | https://github.com/nateherkai/scroll-craft | One skill for premium, immersive, scroll-driven websites. | MIT | 10 MB | A site that has to feel immersive as you scroll. |
+| `web/anysearch-ai-anysearch-skill` | https://github.com/anysearch-ai/anysearch-skill | One real-time search skill: general web search, vertical domain search, parameterised queries. | Apache-2.0 | 289 KB | The agent needs live search. |
 
 Linked only:
 
@@ -301,6 +319,8 @@ Per-language and per-framework packs. These are the ones to install when the wor
 | `languages/georgeguimaraes-elixir-agent-tools` | https://github.com/georgeguimaraes/elixir-agent-tools | Five Elixir skills: Ecto, OTP, Phoenix, Oban, plus Mix checks and an Expert language server hook. | Apache-2.0 | 291 KB | Elixir or Phoenix work. |
 | `languages/danielbergholz-phoenix-ai-setup` | https://github.com/danielbergholz/phoenix-ai-setup | Six steps that make a new Phoenix app work well with coding agents: pinned toolchain, precommit hooks, conventions. | MIT | 37 KB | Starting a Phoenix app that an agent will work in. |
 | `languages/smnandre-symfony-ux-skills` | https://github.com/smnandre/symfony-ux-skills | 20 Symfony UX skills: Live Component, Twig Component, Turbo, Stimulus, Chart.js, icons, CSS, autocomplete. | MIT | 437 KB | Building interactive Symfony UIs. |
+| `languages/oliver-kriska-claude-elixir-phoenix` | https://github.com/oliver-kriska/claude-elixir-phoenix | Elixir and Phoenix LiveView plugin: 26 specialist agents, Iron Laws enforcement, Tidewave MCP. | MIT | 5 MB | LiveView work. |
+| `languages/decebals-claude-code-java` | https://github.com/decebals/claude-code-java | 18 Java skills: code review, architecture review, concurrency review, design patterns, migration, changelog, issue triage. | MIT | 90 KB | Java code review and maintenance. |
 
 ## Backend, data and platform
 
@@ -352,6 +372,7 @@ Infrastructure, cloud CLIs, Kubernetes, CI/CD and cost. Several of these are ope
 | `devops/ollygarden-opentelemetry-agent-skills` | https://github.com/ollygarden/opentelemetry-agent-skills | 21 vendor-neutral OpenTelemetry skills: collector and collector builder, declarative config, OTTL, browser, CI/CD, and per-language instrumentation for .NET, Go, Java and JS. | Apache-2.0 | 2 MB | Instrumenting a service with OpenTelemetry. |
 | `devops/datadog-labs-agent-skills` | https://github.com/datadog-labs/agent-skills | 104 official Datadog skills: agent install, OpenTelemetry adaptation, agent observability experiments, eval pipelines, trace replay, dashboards. | MIT | 4 MB | Observability on Datadog, including LLM observability. |
 | `devops/modulestf-modulestf` | https://github.com/modulestf/modulestf | Eight skills that review, change and create reusable Terraform modules by the rules, including PR review and issue triage. | Apache-2.0 | 4 MB | Maintaining Terraform modules rather than one stack. |
+| `devops/lukasniessen-terrashark` | https://github.com/LukasNiessen/terrashark | One Terraform skill built to stop hallucinated resources and arguments. | MIT | 552 KB | Terraform work where the agent invents resources. |
 
 Linked only:
 
@@ -387,6 +408,7 @@ Payments, email, auth, image and video generation, audio and transcription. Thes
 | `integrations/juneyaoo-gpt-image2-ppt-skills` | https://github.com/JuneYaooo/gpt-image2-ppt-skills | One skill that clones any .pptx layout into your own deck with gpt-image-2, plus 10 bundled styles. | Apache-2.0 | 38 MB | A deck that has to match a template. |
 | `integrations/oldcircle-geo-sleuth` | https://github.com/Oldcircle/geo-sleuth | One skill that finds where a photo was taken: OpenStreetMap geometry, elevation skylines, satellite imagery. | MIT | 18 MB | Geolocating an image. |
 | `integrations/jakeschincariol-linkedin-agent-skill` | https://github.com/Jakeschincariol/linkedin-agent-skill | 11 skills that run a LinkedIn account: posts from hook formulas, comments, replies, profile audit, DMs, inbox and planning. | MIT | 80 KB | Running LinkedIn content. |
+| `integrations/bitwize-music-studio-claude-ai-music-skills` | https://github.com/bitwize-music-studio/claude-ai-music-skills | 63 skills for music production with Suno: album concepts, art direction, takes, uploads. | CC0-1.0 | 14 MB | Making music with AI tools. |
 
 Linked only:
 
@@ -412,6 +434,11 @@ The web design links (impeccable, hallmark, taste-skill) under Web also apply he
 | `design/agents365-ai-drawio-skill` | https://github.com/Agents365-ai/drawio-skill | Two skills that turn natural language, code, Terraform, Kubernetes, SQL, OpenAPI, AsyncAPI, Protobuf or GraphQL into draw.io diagrams. | MIT | 7 MB | Diagramming an existing system. |
 | `design/ibelick-ui-skills` | https://github.com/ibelick/ui-skills | Design-engineer skills from ibelick: UI craft for people who build interfaces. | MIT | 3 MB | You want design-engineer level UI detail. |
 | `design/oil-oil-oil-ui` | https://github.com/oil-oil/oil-ui | Two skills: explore distinct UI directions and compare them, plus a motion effect skill. | MIT | 6 MB | Choosing a visual direction before building. |
+| `design/plugin87-ux-ui-agent-skills` | https://github.com/plugin87/ux-ui-agent-skills | 27 design-system skills: DTCG tokens, WCAG 2.2 AA to AAA, design doctrine, component and dashboard design, critique, design QA. | MIT | 26 MB | A design system rather than one screen. |
+| `design/zanwei-design-dna` | https://github.com/zanwei/design-dna | Turns reference UIs (images, screenshots, URLs) into quantified design DNA JSON: tokens, style, visual rules. | MIT | 672 KB | Reverse-engineering a look into tokens. |
+| `design/iart-ai-motion-skills` | https://github.com/iart-ai/motion-skills | 56 motion skills: kinetic typography, chart animation, explainer video, lower thirds, Remotion, motion art direction. | MIT | 11 MB | Motion graphics and video from code. |
+| `design/oil-oil-oil-motion` | https://github.com/oil-oil/oil-motion | One web animation skill for scroll-driven and mouse-driven motion. | MIT | 3 MB | Scroll and cursor driven animation. |
+| `design/caru-ini-stack-diagram` | https://github.com/caru-ini/stack-diagram | One skill that turns a sentence about your stack into an architecture diagram with official logos. | MIT | 4 MB | A quick architecture diagram. |
 
 ## Testing and QA
 
@@ -452,6 +479,7 @@ Linked only:
 | `release-ci/capta1nraj-goshipit` | https://github.com/Capta1nRaj/goshipit | One skill that audits a codebase before every deploy: 210 checks across 15 categories. | Apache-2.0 | 159 KB | A pre-deploy gate. |
 | `release-ci/sudais-khalid-vibe-ship` | https://github.com/sudais-khalid/vibe-ship | One skill that makes any codebase deployable with docker compose: Dockerfile, compose file, environment, run steps. | MIT | 297 KB | Getting a project runnable and shippable. |
 | `release-ci/glitternetwork-pinme` | https://github.com/glitternetwork/pinme | Seven skills for pinme: deploy a frontend in one command, auth, email, LLM, R2 storage, sharing, payments. | MIT | 786 KB | Shipping a static frontend fast. |
+| `release-ci/parthjadhav-app-store-screenshots` | https://github.com/ParthJadhav/app-store-screenshots | One skill for end-to-end App Store screenshot creation. | MIT | 32 MB | App Store listing images. |
 
 Linked only:
 

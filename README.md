@@ -5,8 +5,8 @@
 A working library of agent skills (SKILL.md packs) for building apps and software: Android and Kotlin, iOS and Swift, Flutter, web, backend, design, testing, release and CI, data and ML, security, game dev, desktop, and a directory of public APIs. Every pack here is a copy of a public GitHub repo, kept so a build can start from good guidance instead of a blank chat.
 
 - **Start at [INDEX.md](INDEX.md).** [CONTRIBUTING.md](CONTRIBUTING.md) explains how an entry is added and how to continue the catalogue from `catalog.tsv`. It lists every pack with its source, licence and when to use it, plus a "pick by task" table.
-- 229 packs are copied into this repo, each with its own LICENSE. 72 files carry redacted example credentials, listed in [LOCAL-CHANGES.md](LOCAL-CHANGES.md).
-- 59 more are linked in INDEX.md only, because their licence does not allow copying or the repo is too big.
+- 250 packs are copied into this repo, each with its own LICENSE. 79 files carry redacted example credentials, listed in [LOCAL-CHANGES.md](LOCAL-CHANGES.md).
+- 61 more are linked in INDEX.md only, because their licence does not allow copying or the repo is too big.
 
 ## Before you run anything from here
 

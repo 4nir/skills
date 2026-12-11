@@ -77,6 +77,11 @@ PICK = """| I am about to | Start with |
 | Build a React Native or Expo app | `languages/zakariaf-reactnative-skills` |
 | Turn a Figma file into code | `design/cosmefae-design-skills`, `design/uladluch-figma-to-swiftui` |
 | Work on Firebase | `backend/firebase-agent-skills` |
+| Work in .NET with Microsoft own skills | https://github.com/dotnet/skills |
+| Run a full spec-to-code process | `general/levnikolaevich-claude-code-skills`, `general/tzachbon-smart-ralph` |
+| Audit web quality | `web/addyosmani-web-quality-skills` |
+| Build a design system | `design/plugin87-ux-ui-agent-skills`, `design/zanwei-design-dna` |
+| Make motion graphics | `design/iart-ai-motion-skills`, `design/oil-oil-oil-motion` |
 | Work in .NET | `languages/managedcode-dotnet-skills`, `languages/aaronontheweb-dotnet-skills` |
 | Work in Elixir or Symfony | `languages/georgeguimaraes-elixir-agent-tools`, `languages/smnandre-symfony-ux-skills` |
 | Instrument a service | `devops/ollygarden-opentelemetry-agent-skills`, `devops/datadog-labs-agent-skills` |
