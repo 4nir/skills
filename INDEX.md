@@ -1,8 +1,8 @@
 # Skills library, index
 
-Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 91 entries: 66 copied into this repo, 25 linked.
+Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. 106 entries: 81 copied into this repo, 25 linked.
 
-- 66 repos are copied into this repo, each with its own LICENSE file. 26 files carry redacted example credentials; see LOCAL-CHANGES.md.
+- 81 repos are copied into this repo, each with its own LICENSE file. 33 files carry redacted example credentials; see LOCAL-CHANGES.md.
 - 25 more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.
 - Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.
 - Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.
@@ -20,6 +20,16 @@ Agent skills (SKILL.md packs), API collections and reference lists collected fro
 | Ship to the App Store | `release-ci/rorkai-app-store-connect-cli-skills` |
 | Ship to Google Play | `release-ci/erberkk-mobile-app-launch-skills`, `release-ci/saizul-play-store-publishing-skills` |
 | Build a Flutter app | `flutter/zakariaf-flutter-skills`, `flutter/evanca-flutter-ai-rules` |
+| Build a Python backend | `languages/full-stack-skills-python-skills`, `languages/vivekshevale-eight-eye` |
+| Build a Node or TypeScript backend | `languages/hasaneks-node-craft` |
+| Write or review Rust | `languages/morganlinton-beautifulrust`, `languages/leonardomso-rust-skills` |
+| Write or review Go | `languages/samber-cc-skills-golang` |
+| Work on Java or Spring Boot | `languages/zander-zyx-java-development-skill`, `languages/dancan254-spring-boot-skills` |
+| Work on Laravel or PHP | `languages/asyrafhussin-agent-skills` |
+| Work below the app layer (C, C++, Zig, assembly) | `languages/mohitmishra786-low-level-dev-skills` |
+| Design or audit a SQL schema | `databases/chris-graffagnino-database-design`, `databases/reylosql-database-deslop` |
+| Add vector search or RAG | `databases/qdrant-skills` |
+| Work with GraphQL | `backend/apollographql-skills`, `backend/wundergraph-graphql-federation-skill` |
 | Build a web front end (React, Next.js) | `web/pymodel-react-frontend-skills`, `web/aurorascharff-nextjs-app-architecture-skill` |
 | Make a web UI move and feel right | `web/emilkowalski-skills`, `web/justinebijupaul-frontend-ai-skills` |
 | Work on a backend, database or Supabase | `backend/supabase-agent-skills`, `backend/naimsulejmani-agent-skills-backend` |
@@ -142,6 +152,23 @@ Linked only:
 | https://github.com/Nutlope/hallmark | Anti-AI-slop design skill for Claude Code, Cursor and Codex. | MIT | 228 MB | A page that should not look AI-generated. | 233 MB. |
 | https://github.com/Leonxlnx/taste-skill | Art direction, reference images, browser check for taste. | MIT | 182 MB | Art direction for a product or landing page. | 186 MB. |
 
+## Languages and frameworks
+
+Per-language and per-framework packs. These are the ones to install when the work is in one stack rather than one app type.
+
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `languages/full-stack-skills-python-skills` | https://github.com/full-stack-skills/python-skills | 31 skills for Python backends: Django, FastAPI, Flask, FastAPI project templates, architecture patterns, Python anti-patterns, plus an OpenSpec change workflow. | Apache-2.0 | 201 KB | Starting a Python web backend, or reviewing one for anti-patterns. |
+| `languages/vivekshevale-eight-eye` | https://github.com/VivekShevale/eight-eye | Nine backend standards skills: FastAPI, Flask, Django, Express, MongoDB, SQL and RAG, each auditing a service against production rules. | MIT | 178 KB | Auditing a Python or Node backend against production standards. |
+| `languages/hasaneks-node-craft` | https://github.com/hasaneks/node-craft | Seven skills for Node.js and TypeScript backends: project setup, architecture, API contracts, fixes, ops and performance. | MIT | 3 MB | Building or hardening a Node or TypeScript service. |
+| `languages/morganlinton-beautifulrust` | https://github.com/morganlinton/BeautifulRust | Three skills (best practices, port, review) that teach an agent idiomatic Rust, plus a tested clippy config. | MIT | 3 MB | Writing, reviewing or porting Rust. |
+| `languages/leonardomso-rust-skills` | https://github.com/leonardomso/rust-skills | One skill holding 265 Rust rules across 26 categories. | MIT | 495 KB | You want a compact Rust rulebook rather than a course. |
+| `languages/mohitmishra786-low-level-dev-skills` | https://github.com/mohitmishra786/low-level-dev-skills | 150 skills for systems work: C, C++, Rust and Zig toolchains, assembly for x86, ARM and RISC-V, ABI and calling conventions, bare-metal startup, AF_XDP, Bazel. | MIT | 735 KB | C, C++, Rust or Zig work, embedded targets, or anything below the app layer. |
+| `languages/samber-cc-skills-golang` | https://github.com/samber/cc-skills-golang | 46 Go skills: concurrency, context, code style, benchmarks, CLI, database, dependency injection, CI, data structures. | MIT | 3 MB | Writing or reviewing Go services and CLIs. |
+| `languages/zander-zyx-java-development-skill` | https://github.com/zander-zyx/java-development-skill | One Java and Spring Boot skill: conventions, code review, testing and JVM troubleshooting, covering Java 8 through 25 and Spring Boot 2.7 through 3.4. | MIT | 4 MB | Java or Spring Boot work on any version. |
+| `languages/dancan254-spring-boot-skills` | https://github.com/Dancan254/spring-boot-skills | 17 Spring Boot skills: API design, Kafka, RabbitMQ, Redis, OpenTelemetry setup, HTTP resilience, legacy migration, an MCP server, a pentest audit. | MIT | 254 KB | Wiring Spring Boot infrastructure, or moving an old service forward. |
+| `languages/asyrafhussin-agent-skills` | https://github.com/AsyrafHussin/agent-skills | 37 skills around Laravel and PHP, plus Go, Rust, Inertia with React, TypeScript, Tailwind, databases and Playwright testing. | MIT | 4 MB | Laravel or PHP work, or a PHP to Go/Rust migration. |
+
 ## Backend, data and platform
 
 | Folder | Source | What it is | Licence | Size | Use when |
@@ -151,12 +178,22 @@ Linked only:
 | `backend/sanjay3290-ai-skills` | https://github.com/sanjay3290/ai-skills | 25 cross-platform skills: MySQL and Postgres, Telegram, Gmail, Drive, Calendar, Slides, NotebookLM, ElevenLabs and Google TTS, Manus, Jules. | Apache-2.0 | 2 MB | Hooking an agent to a database or a Google or messaging API. |
 | `backend/open-mercato-skills` | https://github.com/open-mercato/skills | 77 enterprise engineering skills: PR review, issue fix, QA scenarios, synthetic users, harness setup, Figma with a design system, commit checks. | MIT | 10 MB | A large codebase where the agent needs process, not just knowledge. |
 | `backend/nitinjain999-platform-skills` | https://github.com/nitinjain999/platform-skills | 106 platform engineering skills: Kubernetes, GitOps, progressive delivery, Datadog, observability, Checkov, triage, debug, commit. Skills sit under `plugins/platform-skills/skills/`. | Apache-2.0 | 20 MB | Deploying or debugging services on Kubernetes. |
+| `backend/apollographql-skills` | https://github.com/apollographql/skills | 15 Apollo GraphQL skills: client, server, federation, router and router plugins, connectors, GraphOS, plus the Apollo iOS and Apollo Kotlin clients. | MIT | 1.2 MB | Any GraphQL work, including the iOS and Android Apollo clients. |
+| `backend/wundergraph-graphql-federation-skill` | https://github.com/wundergraph/graphql-federation-skill | One skill for GraphQL federation and Apollo Federation subgraph design. | Apache-2.0 | 50 KB | Splitting a GraphQL API into subgraphs. |
 
 Linked only:
 
 | Source | What it is | Licence | Size | Use when | Why linked |
 | --- | --- | --- | --- | --- | --- |
 | https://github.com/jabrena/plinth | 126 skills for Java enterprise work: commands, agents and skills around a Java SDLC. | Apache-2.0 | 142 MB | Java or Spring backend work. | 145 MB. |
+
+## Databases and search
+
+| Folder | Source | What it is | Licence | Size | Use when |
+| --- | --- | --- | --- | --- | --- |
+| `databases/reylosql-database-deslop` | https://github.com/reylosql/database-deslop | One skill that audits and designs SQL schemas, migrations, queries and the TypeScript ORM layer on top of them. | MIT | 950 KB | A schema or query layer that has grown messy. |
+| `databases/chris-graffagnino-database-design` | https://github.com/Chris-Graffagnino/database-design | Relational design and SQL best practices for Postgres and MySQL in one portable skill. | MIT | 46 KB | Designing tables from scratch, or reviewing a schema you inherited. |
+| `databases/qdrant-skills` | https://github.com/qdrant/skills | 38 Qdrant skills: hybrid search, combining searches, indexing and memory tuning, horizontal scaling, latency, monitoring, deployment and diagnosis. | Apache-2.0 | 1.3 MB | Building vector search or RAG over embeddings. |
 
 ## Design and UI
 

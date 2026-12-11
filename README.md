@@ -5,7 +5,7 @@
 A working library of agent skills (SKILL.md packs) for building apps and software: Android and Kotlin, iOS and Swift, Flutter, web, backend, design, testing, release and CI, data and ML, security, game dev, desktop, and a directory of public APIs. Every pack here is a copy of a public GitHub repo, kept so a build can start from good guidance instead of a blank chat.
 
 - **Start at [INDEX.md](INDEX.md).** It lists every pack with its source, licence and when to use it, plus a "pick by task" table.
-- 66 packs are copied into this repo, each with its own LICENSE. 26 files carry redacted example credentials, listed in [LOCAL-CHANGES.md](LOCAL-CHANGES.md).
+- 81 packs are copied into this repo, each with its own LICENSE. 33 files carry redacted example credentials, listed in [LOCAL-CHANGES.md](LOCAL-CHANGES.md).
 - 25 more are linked in INDEX.md only, because their licence does not allow copying or the repo is too big.
 
 ## Layout
@@ -15,6 +15,8 @@ android/    Kotlin, Jetpack Compose, Gradle, Android release
 ios/        SwiftUI, UIKit, SwiftData, macOS apps
 flutter/    Flutter and Dart
 web/        React, Next.js, TypeScript, motion, front end performance
+languages/  Python, Node, Rust, Go, Java, PHP, C and C++
+databases/  SQL design and audits, vector search
 backend/    Supabase, databases, services, Kubernetes
 design/     UI/UX and diagram design systems
 testing/    Playwright, QA process, accessibility testing
@@ -26,6 +28,8 @@ gamedev/    Godot, Unity, Unreal craft skills
 desktop/    Tauri and Electron
 general/    planning, review, context engineering
 sources.tsv area, repo, vendored or linked, licence, pinned commit
+catalog.tsv one row per entry: area, mode, source, licence, size, what, when, why
+build-index.py  regenerates INDEX.md from catalog.tsv
 LOCAL-CHANGES.md  the seven files whose example credentials were redacted
 sync.sh     refresh the copies from upstream
 ```

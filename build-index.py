@@ -22,7 +22,9 @@ AREAS = [
     ("ios", "iOS and Apple platforms", ""),
     ("flutter", "Flutter and Dart", ""),
     ("web", "Web and front end", ""),
+    ("languages", "Languages and frameworks", "Per-language and per-framework packs. These are the ones to install when the work is in one stack rather than one app type."),
     ("backend", "Backend, data and platform", ""),
+    ("databases", "Databases and search", ""),
     ("design", "Design and UI", "The web design links (impeccable, hallmark, taste-skill) under Web also apply here. `4nir/design-skills` keeps the original standalone copy of the first two entries."),
     ("testing", "Testing and QA", ""),
     ("release-ci", "Release and CI", ""),
@@ -44,6 +46,16 @@ PICK = """| I am about to | Start with |
 | Ship to the App Store | `release-ci/rorkai-app-store-connect-cli-skills` |
 | Ship to Google Play | `release-ci/erberkk-mobile-app-launch-skills`, `release-ci/saizul-play-store-publishing-skills` |
 | Build a Flutter app | `flutter/zakariaf-flutter-skills`, `flutter/evanca-flutter-ai-rules` |
+| Build a Python backend | `languages/full-stack-skills-python-skills`, `languages/vivekshevale-eight-eye` |
+| Build a Node or TypeScript backend | `languages/hasaneks-node-craft` |
+| Write or review Rust | `languages/morganlinton-beautifulrust`, `languages/leonardomso-rust-skills` |
+| Write or review Go | `languages/samber-cc-skills-golang` |
+| Work on Java or Spring Boot | `languages/zander-zyx-java-development-skill`, `languages/dancan254-spring-boot-skills` |
+| Work on Laravel or PHP | `languages/asyrafhussin-agent-skills` |
+| Work below the app layer (C, C++, Zig, assembly) | `languages/mohitmishra786-low-level-dev-skills` |
+| Design or audit a SQL schema | `databases/chris-graffagnino-database-design`, `databases/reylosql-database-deslop` |
+| Add vector search or RAG | `databases/qdrant-skills` |
+| Work with GraphQL | `backend/apollographql-skills`, `backend/wundergraph-graphql-federation-skill` |
 | Build a web front end (React, Next.js) | `web/pymodel-react-frontend-skills`, `web/aurorascharff-nextjs-app-architecture-skill` |
 | Make a web UI move and feel right | `web/emilkowalski-skills`, `web/justinebijupaul-frontend-ai-skills` |
 | Work on a backend, database or Supabase | `backend/supabase-agent-skills`, `backend/naimsulejmani-agent-skills-backend` |
@@ -83,7 +95,8 @@ def main():
     out = []
     out.append("# Skills library, index\n")
     out.append(f"Agent skills (SKILL.md packs), API collections and reference lists collected from GitHub so they can be reused on any build without hunting for links again. {vend + link} entries: {vend} copied into this repo, {link} linked.\n")
-    out.append(f"- {vend} repos are copied into this repo, each with its own LICENSE file. 26 files carry redacted example credentials; see LOCAL-CHANGES.md.")
+    redacted = sum(1 for l in open("LOCAL-CHANGES.md", encoding="utf-8") if l.startswith("| `"))
+    out.append(f"- {vend} repos are copied into this repo, each with its own LICENSE file. {redacted} files carry redacted example credentials; see LOCAL-CHANGES.md.")
     out.append(f"- {link} more are linked but not copied, because their licence does not allow redistribution or the repo is too large to keep here.")
     out.append("- Every entry was checked against the GitHub API when it was added: repo resolves, licence read, size measured, last push date read, SKILL.md or collection content counted. `sources.tsv` pins the exact commit of each copy.")
     out.append("- Folder names are `<owner>-<repo>`, lowercased, which is the GitHub repo the copy came from.\n")

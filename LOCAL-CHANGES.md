@@ -1,10 +1,10 @@
 # Local changes
 
-Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 26 files that were edited before publishing.
+Everything here is a copy of a public GitHub repo at the commit pinned in `sources.tsv`, except 33 files that were edited before publishing.
 
 GitHub refuses a push that contains strings shaped like live API keys, and these upstream files use real-looking example credentials in their documentation, tests and secret-scanning fixtures. Only the credential-shaped literal was replaced, with a placeholder (`sk_live_EXAMPLE_REDACTED`, `AKIAEXAMPLEREDACT`, `ghp_EXAMPLE_REDACTED`, `github_pat_EXAMPLE_REDACTED`, `xoxb-EXAMPLE-REDACTED`). Nothing else in those files changed. Diff against upstream to confirm.
 
-Most of them are in the security packs, which is expected: a secret scanner has to contain fake secrets to test itself.
+Most of them are in the security and backend packs, which is expected: a secret scanner, or a skill about secret handling, has to contain fake secrets to illustrate the rule.
 
 | File | What was replaced |
 | --- | --- |
@@ -15,6 +15,13 @@ Most of them are in the security packs, which is expected: a secret scanner has 
 | `design/cathrynlavery-diagram-design/scripts/test-report-issue.py` | AWS-shaped access key id, GitHub fine-grained token, Slack-shaped bot token |
 | `ios/ivan-magda-swift-security-skill/swift-security-expert/references/compliance-owasp-mapping.md` | Stripe-shaped example key |
 | `ios/ivan-magda-swift-security-skill/swift-security-expert/references/credential-storage-patterns.md` | Stripe-shaped example key |
+| `languages/asyrafhussin-agent-skills/skills/api-design-patterns/AGENTS.md` | Stripe-shaped example key |
+| `languages/asyrafhussin-agent-skills/skills/api-design-patterns/rules/sec-sensitive-data.md` | Stripe-shaped example key |
+| `languages/asyrafhussin-agent-skills/skills/react-vite-best-practices/AGENTS.md` | Stripe-shaped example key |
+| `languages/asyrafhussin-agent-skills/skills/react-vite-best-practices/rules/env-sensitive-data.md` | Stripe-shaped example key |
+| `languages/asyrafhussin-agent-skills/skills/technical-debt/AGENTS.md` | AWS-shaped access key id, Stripe-shaped example key |
+| `languages/asyrafhussin-agent-skills/skills/technical-debt/rules/security-secrets-in-code.md` | AWS-shaped access key id, Stripe-shaped example key |
+| `languages/samber-cc-skills-golang/skills/golang-security/references/secrets.md` | AWS-shaped access key id |
 | `security/elementalsouls-claude-bughunter/docs/verification/phase2j-cloud-localstack.md` | AWS-shaped access key id, Stripe-shaped example key |
 | `security/elementalsouls-claude-bughunter/engine/test_verifier.py` | AWS-shaped access key id |
 | `security/elementalsouls-claude-bughunter/engine/test_verifier_redaction.py` | AWS-shaped access key id |
